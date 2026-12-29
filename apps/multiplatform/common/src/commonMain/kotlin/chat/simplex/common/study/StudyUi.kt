@@ -139,7 +139,7 @@ fun intervalText(days: Int): String = when (days) {
 @Composable
 fun StudyForm(title: String, fields: List<String>, close: () -> Unit, optional: Int = 0, send: (List<String>) -> Unit) {
   val values = remember { fields.map { mutableStateOf("") } }
-  Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(bottom = 24.dp)) {
+  ColumnWithScrollBar(Modifier.padding(horizontal = 16.dp)) {
     Text(title, Modifier.padding(vertical = 16.dp), style = MaterialTheme.typography.h2, fontWeight = FontWeight.Bold)
     fields.forEachIndexed { i, label ->
       OutlinedTextField(

@@ -77,7 +77,9 @@ function draw(dir, re, make) {
 
 const mp = "apps/multiplatform/", images = mp + "common/src/commonMain/moko-resources/images", res = mp + "android/src/main/res/"
 draw(images, /^wallpaper_\w+@4x\.png$/, (w, h, f) => wallpapers[f.match(/_(\w+)@/)[1]])
-draw(images, /^(logo|logo_light|vertical_logo)@/, (w, h) => at(w, h, mark, 1.7))
+// the app icon's tile, centred in a wide picture
+const tile = (w, h) => { const s = Math.min(w, h), m = at(w, h, mark, 1.35), l = (w - s) / 2, t = (h - s) / 2; return (x, y) => box(x, y, l, t, l + s, t + s, s * .22) ? m(x, y) ?? C.blue : undefined }
+draw(images, /^(logo|logo_light|vertical_logo)@/, tile)
 draw(images, /^icon_foreground_common@/, (w, h) => at(w, h, mark))
 draw(images, /^ic_simplex_light@/, (w, h) => { const m = at(w, h, mark, 1.45); return (x, y) => box(x, y, 0, 0, w, h, w * 0.22) ? m(x, y) ?? C.blue : undefined })
 draw(images, /^ic_simplex_dark@/, (w, h) => { const m = at(w, h, mark, 1.45); return (x, y) => box(x, y, 0, 0, w, h, w * 0.22) ? m(x, y) ?? C.night : undefined })
@@ -86,7 +88,7 @@ draw(images, /^(decentralized|flux_logo)_light@/, (w, h) => at(w, h, server(rgb(
 draw(images, /^(privacy|shield)@/, (w, h) => at(w, h, shield, 1.4))
 draw(res + "drawable-hdpi", /^icon\.png$/, (w, h) => at(w, h, mark, 1.35))
 draw(mp + "common/src/androidMain/res/drawable", /^icon_foreground_android_common\.png$/, (w, h) => at(w, h, mark))
-draw(res + "drawable", /^logo(_light)?\.png$/, (w, h) => at(w, h, mark, 1.7))
+draw(res + "drawable", /^logo(_light)?\.png$/, tile)
 for (const d of ["mdpi", "hdpi", "xhdpi", "xxhdpi", "xxxhdpi"]) {
   for (const [suffix, bg] of [["", C.blue], ["_dark_blue", C.night]]) {
     draw(res + "mipmap-" + d, new RegExp(`^icon${suffix}_foreground\\.png$`), (w, h) => at(w, h, mark))
@@ -102,7 +104,7 @@ draw(ios + "DarkAppIcon.appiconset", /\.png$/, (w, h) => { const m = at(w, h, ma
 const rounded = (bg, zoom) => (w, h) => { const m = at(w, h, mark, zoom); return (x, y) => box(x, y, 0, 0, w, h, w * 0.22) ? m(x, y) ?? bg : undefined }
 for (const [name, make] of Object.entries({
   "icon-light": rounded(C.blue, 1.35), "icon-dark": rounded(C.night, 1.35), "icon-transparent": (w, h) => at(w, h, mark, 1.5),
-  "logo": (w, h) => at(w, h, mark, 1.7), "logo-light": (w, h) => at(w, h, mark, 1.7), "vertical_logo": (w, h) => at(w, h, mark, 1.7),
+  "logo": tile, "logo-light": tile, "vertical_logo": tile,
   "decentralized": (w, h) => at(w, h, server(C.blue), 1.5), "decentralized-light": (w, h) => at(w, h, server(rgb(tokens.dark.action)), 1.5),
   "flux_logo": (w, h) => at(w, h, server(C.blue), 1.5), "flux_logo-light": (w, h) => at(w, h, server(rgb(tokens.dark.action)), 1.5), "flux_logo_symbol": (w, h) => at(w, h, server(C.blue), 1.5),
   "privacy": (w, h) => at(w, h, shield, 1.4), "shield": (w, h) => at(w, h, shield, 1.4)

@@ -50,6 +50,9 @@ class Problem extends Error {}
 const cut = (s: string, n: number) => { const c = [...s]; return c.length > n ? c.slice(0, n - 1).join("") + "…" : s }
 const plural = (n: number, one: string, many = one + "s") => `${n} ${n === 1 ? one : many}`
 
+/** SimpleX makes /'a B' tappable only in a direct chat with a bot. A group would show the quote marks. */
+const forTarget = (to: Target, text: string) => "group" in to ? text.replace(/\/'([^'\n]+)'/g, "/$1") : text
+
 export class Engine {
   state: State
   private opts: Options
@@ -150,10 +153,10 @@ export class Engine {
     this.say({contact: c.contact}, "Linked. Try /deck, then /'review <deck>'. Quiz answers such as /'a B' work here too.")
   }
 
-  say(to: Target, text: string) { this.out.push({to, content: {type: "text", text}}) }
+  say(to: Target, text: string) { this.out.push({to, content: {type: "text", text: forTarget(to, text)}}) }
   ack(to: Target) { this.out.push({to, ack: true}) }
   study(g: Group, to: Target, kind: Kind, id: string, body: Record<string, unknown>, text: string) {
-    this.out.push({to, content: encode(kind, id, ++g.rev, this.now, body, text)})
+    this.out.push({to, content: encode(kind, id, ++g.rev, this.now, body, forTarget(to, text))})
   }
 
   names(g: Group, ids: string[]): string[] {
@@ -355,8 +358,9 @@ class Command {
     const g = this.c.g
     const goal = g.goalDay === this.today() ? g.goal : ""
     const studying = this.e.names(g, g.studying)
+    const active = this.e.names(g, [...new Set([...g.studying, ...g.timer.people])])
     const text = [lead, `Topic: ${g.topic || "not set, use /topic"}`, `Today's goal: ${goal || "not set, use /goal"}`,
-      studying.length ? `Studying now: ${studying.join(", ")}` : "Nobody is studying right now. Join with /in"].filter(Boolean).join("\n")
+      active.length ? `Studying now: ${active.join(", ")}` : "Nobody is studying right now. Join with /in"].filter(Boolean).join("\n")
     this.e.study(g, this.c.to, "room", "room", {topic: g.topic, goal, studying}, text)
   }
 

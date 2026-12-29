@@ -84,16 +84,17 @@ struct StudyRoomView: View {
         let s = StudyChat(chat: chat)
         let room = store.latest(s.key, .room)?.room
         let studying = room?.studying ?? []
+        let active = studying + (store.latest(s.key, .timer)?.timer.people ?? []).filter { !studying.contains($0) }
         let topic = room?.topic ?? ""
         ScrollView {
             VStack(alignment: .leading, spacing: 8) {
                 (topic.isEmpty ? Text("No topic yet") : Text(verbatim: topic)).font(.title).bold().padding(.top, 24).accessibilityAddTraits(.isHeader)
                 if let goal = room?.goal, !goal.isEmpty { Highlighted(text: goal, lines: 3) }
-                studyingText(studying, 8).font(.subheadline).foregroundColor(theme.stationery.inkSoft)
+                studyingText(active, 8).font(.subheadline).foregroundColor(theme.stationery.inkSoft)
                 if s.canSend {
                     StudyButtons {
                         if studying.contains(s.me) { StudyButton(title: "I'm done for now", quiet: true) { s.send("/out") } }
-                        else { StudyButton(title: "I'm studying") { s.send("/in") } }
+                        else if !active.contains(s.me) { StudyButton(title: "I'm studying") { s.send("/in") } }
                         StudyButton(title: "Set topic", quiet: true) { form = StudyForm(title: "Topic", fields: ["Topic"]) { s.send("/topic \($0[0])") } }
                         StudyButton(title: "Set goal", quiet: true) { form = StudyForm(title: "Today's goal", fields: ["Today's goal"]) { s.send("/goal \($0[0])") } }
                     }
@@ -560,7 +561,7 @@ struct AboutAppView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
-                Image(theme.colors.isLight ? "logo" : "logo-light").resizable().scaledToFit().frame(width: 96).accessibilityHidden(true)
+                Image("icon-light").resizable().scaledToFit().frame(width: 72, height: 72).accessibilityHidden(true)
                 Text(verbatim: StudyBrand.name).font(.title).bold()
                 Text(verbatim: "Based on SimpleX Chat").bold()
                 SoftText("This app is an independent, modified version of SimpleX Chat. It is not made or endorsed by SimpleX Chat Ltd.")

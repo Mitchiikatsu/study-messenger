@@ -216,3 +216,13 @@ test("local times around clock changes", () => {
   assert.equal(dateTime(fromLocal("2027-11-07", "03:00", "America/New_York")!, "America/New_York"), "2027-11-07 03:00")
   assert.equal(dayNumber(Date.UTC(2027, 0, 4, 20), "Asia/Kolkata"), dayNumber(Date.UTC(2027, 0, 5, 1), "Asia/Kolkata"))
 })
+
+test("commands are quoted for tapping in direct chats only", () => {
+  const {e, send} = setup()
+  send(mia, "/timer start")
+  assert.match(text(send(ben, "/timer start")), /Join it: \/timer join$/)
+  assert.match(text(send(ben, "/room")), /Studying now: Mia$/)
+  const code = /\/link (\S+)/.exec(text(checked(e.handle({contact: 5, name: "Mia"}, "/link", T0))))![1]
+  const linked = send(mia, "/link " + code)
+  assert.ok(linked.some(o => "contact" in o.to && "content" in o && o.content.text.includes("/'a B'")))
+})

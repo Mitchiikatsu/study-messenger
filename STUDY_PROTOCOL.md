@@ -48,7 +48,7 @@ Times are Unix milliseconds. Strings are at most 500 characters unless stated.
 
 | `kind` | `body` |
 | --- | --- |
-| `room` | `topic`, `goal`, `studying`: up to 50 names |
+| `room` | `topic`, `goal`, `studying`: up to 50 names who sent `/in`. Apps also count the people on a running timer |
 | `timer` | `phase`: `idle`/`focus`/`break`/`long`; `round`; `startedAt`; `endsAt`; `pausedMs`: remaining ms or `null`; `focusMin`; `breakMin`; `people`: up to 50 names |
 | `deck` | `name`; `total`; `part`; `parts`; `cards`: list of `{id, front, back}` |
 | `due` | `items`: list of `{id, title, at, done}`; `remind`: id of the item this message is a reminder for, or `null` |

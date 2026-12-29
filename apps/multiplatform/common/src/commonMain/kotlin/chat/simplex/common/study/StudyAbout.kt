@@ -7,6 +7,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -17,8 +18,8 @@ import chat.simplex.common.platform.ColumnWithScrollBar
 import chat.simplex.common.platform.chatModel
 import chat.simplex.common.ui.theme.*
 import chat.simplex.common.views.helpers.*
-import chat.simplex.common.views.onboarding.SimpleXLogo
 import chat.simplex.res.*
+import dev.icerock.moko.resources.compose.painterResource
 import dev.icerock.moko.resources.compose.stringResource
 import kotlin.math.abs
 
@@ -26,7 +27,7 @@ import kotlin.math.abs
 fun AboutAppView() {
   val uriHandler = LocalUriHandler.current
   ColumnWithScrollBar(Modifier.padding(horizontal = 16.dp)) {
-    Box(Modifier.padding(top = 24.dp).width(96.dp)) { SimpleXLogo() }
+    Image(painterResource(MR.images.logo), null, Modifier.padding(top = 24.dp, bottom = 12.dp).size(72.dp), contentScale = ContentScale.Crop)
     Text(stringResource(MR.strings.app_name), style = MaterialTheme.typography.h1, fontSize = StationerySize.title)
     Text(stringResource(MR.strings.about_based_on), Modifier.padding(top = 4.dp), fontWeight = FontWeight.Bold)
     SoftText(stringResource(MR.strings.about_not_affiliated), Modifier.padding(vertical = 12.dp))

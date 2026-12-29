@@ -12,6 +12,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.*
+import androidx.compose.ui.state.ToggleableState
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -96,11 +97,12 @@ fun StudyScreen(s: StudyChat) {
     Text(room?.topic?.ifEmpty { null } ?: stringResource(MR.strings.study_no_topic), Modifier.padding(top = 8.dp), style = MaterialTheme.typography.h1, fontSize = StationerySize.title)
     if (!room?.goal.isNullOrEmpty()) Highlighted(room!!.goal, Modifier.padding(top = 8.dp), maxLines = 3)
     val studying = room?.studying.orEmpty()
-    SoftText(if (studying.isEmpty()) stringResource(MR.strings.study_nobody) else String.format(stringResource(MR.strings.study_studying_now), namesText(studying, 8)), Modifier.padding(vertical = 8.dp))
+    val active = (studying + timer?.people.orEmpty()).distinct()
+    SoftText(if (active.isEmpty()) stringResource(MR.strings.study_nobody) else String.format(stringResource(MR.strings.study_studying_now), namesText(active, 8)), Modifier.padding(vertical = 8.dp))
     if (s.canSend) {
       ButtonRow {
         if (s.me in studying) StudyButton(stringResource(MR.strings.study_i_stopped), { s.send("/out") }, quiet = true)
-        else StudyButton(stringResource(MR.strings.study_i_am_studying), { s.send("/in") })
+        else if (s.me !in active) StudyButton(stringResource(MR.strings.study_i_am_studying), { s.send("/in") })
         StudyButton(stringResource(MR.strings.study_set_topic), { openForm(topic, listOf(topic)) { s.send("/topic ${it[0]}") } }, quiet = true)
         StudyButton(stringResource(MR.strings.study_set_goal), { openForm(goal, listOf(goal)) { s.send("/goal ${it[0]}") } }, quiet = true)
       }
@@ -222,7 +224,7 @@ private fun DueRow(s: StudyChat, item: DueItem) {
       IconButton({
         StudyStore.setReminder(s.key, item, !on)
         setStudyReminder("${s.key}/${item.id}", if (on) null else item.at - STUDY_REMINDER_MS, item.title)
-      }) {
+      }, Modifier.semantics { toggleableState = ToggleableState(on) }) {
         Icon(painterResource(if (on) MR.images.ic_notifications else MR.images.ic_notifications_off), String.format(stringResource(MR.strings.study_remind_me), item.title), tint = if (on) c.action else c.inkSoft)
       }
     }
