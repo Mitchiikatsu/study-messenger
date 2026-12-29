@@ -661,6 +661,7 @@ func deleteChatAsync() async throws {
     _ = kcDatabasePassword.remove()
     storeDBPassphraseGroupDefault.set(true)
     deleteAppDatabaseAndFiles()
+    DispatchQueue.main.async { StudyStore.shared.wipe() } // STUDY
     // Clean state so when creating new user the app will start chat automatically (see CreateProfile:createProfile())
     DispatchQueue.main.async {
         ChatModel.shared.users = []

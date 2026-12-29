@@ -17,12 +17,18 @@ struct ChatInfoImage: View {
 
     var body: some View {
         let iconColor = if case .local = chat.chatInfo { theme.appColors.primaryVariant2 } else { color }
-        return ProfileImage(
-            imageStr: chat.chatInfo.image,
-            icon: chatIcon(chat.chatInfo),
-            size: size,
-            color: iconColor
-        )
+        return Group {
+            if LetterAvatar.letter(chat.chatInfo) != nil { // STUDY
+                LetterAvatar(name: chat.chatInfo.displayName, size: size)
+            } else {
+                ProfileImage(
+                    imageStr: chat.chatInfo.image,
+                    icon: chatIcon(chat.chatInfo),
+                    size: size,
+                    color: iconColor
+                )
+            }
+        }
     }
 }
 

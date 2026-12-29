@@ -29,6 +29,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.*
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.*
+import chat.simplex.common.study.* // STUDY
 import chat.simplex.common.model.*
 import chat.simplex.common.model.CIDirection.GroupRcv
 import chat.simplex.common.model.ChatController.appPrefs
@@ -1130,6 +1131,11 @@ fun ChatLayout(
         }
         val reportsCount = reportsCount(chatInfo?.id)
         val supportUnreadCount = supportUnreadCount(chatInfo?.id)
+        // STUDY: the pinned study bar, under the top bar or alone when the bar is at the bottom
+        val studyHeader = chat != null && hasStudyHeader(chatsCtx, chat.chatInfo, remoteHostId)
+        if (chat != null) {
+          LaunchedEffect(chat.id, chatsCtx.chatItems.value.size) { StudyStore.onItems(remoteHostId, chat.chatInfo, chatsCtx.chatItems.value) }
+        }
         if (oneHandUI.value && chatBottomBar.value) {
           if (
             chatInfo is ChatInfo.Group
@@ -1139,6 +1145,10 @@ fun ChatLayout(
             SupportChatsCountToolbar(chatInfo, reportsCount, supportUnreadCount, withStatusBar = true, showReports, showSupportChats)
           } else {
             StatusBarBackground()
+          }
+          if (studyHeader) { // STUDY
+            val support = if (reportsCount > 0 || supportUnreadCount > 0) AppBarHeight * fontSizeSqrtMultiplier else 0.dp
+            Box(Modifier.padding(top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + support)) { StudyHeader(chatsCtx, chat!!) }
           }
         } else {
           NavigationBarBackground(true, oneHandUI.value, noAlpha = true)
@@ -1201,6 +1211,7 @@ fun ChatLayout(
               ) {
                 SupportChatsCountToolbar(chatInfo, reportsCount, supportUnreadCount, withStatusBar = false, showReports, showSupportChats)
               }
+              if (studyHeader && (!oneHandUI.value || !chatBottomBar.value)) StudyHeader(chatsCtx, chat!!) // STUDY
             }
           }
         }
@@ -1838,7 +1849,7 @@ fun BoxScope.ChatItemsList(
   val topPaddingToContent = topPaddingToContent(
     chatView = chatsCtx.secondaryContextFilter == null,
     additionalTopBar = chatsCtx.secondaryContextFilter == null && (reportsCount > 0 || supportUnreadCount > 0)
-  )
+  ) + if (hasStudyHeader(chatsCtx, chatInfo, remoteHostId)) studyHeaderHeight else 0.dp // STUDY
   val topPaddingToContentPx = rememberUpdatedState(with(LocalDensity.current) { topPaddingToContent.roundToPx() })
   val numberOfBottomAppBars = numberOfBottomAppBars()
 

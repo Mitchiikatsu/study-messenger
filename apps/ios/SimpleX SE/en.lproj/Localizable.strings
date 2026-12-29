@@ -5,3 +5,7 @@
   Created by EP on 30/07/2024.
   Copyright © 2024 SimpleX Chat. All rights reserved.
 */
+
+/* Added by study/scripts/rebrand.mjs */
+"Please create a profile in the SimpleX app" = "Please create a profile in the Study Messenger app";
+"You can allow sharing in Your privacy / SimpleX Lock settings." = "You can allow sharing in Your privacy / App lock settings.";

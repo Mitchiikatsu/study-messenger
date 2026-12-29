@@ -1,0 +1,17 @@
+{
+  "name": "study-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "description": "Study features for a SimpleX group, through ordinary messages and commands",
+  "engines": {"node": ">=22.18"},
+  "scripts": {
+    "start": "node src/main.ts",
+    "test": "node --test test/*.test.ts",
+    "check": "tsc --noEmit",
+    "e2e": "node test/e2e.ts"
+  },
+  "dependencies": {"simplex-chat": "7.1.4"},
+  "devDependencies": {"@types/node": "^25.0.5", "typescript": "^5.9.3"}
+}

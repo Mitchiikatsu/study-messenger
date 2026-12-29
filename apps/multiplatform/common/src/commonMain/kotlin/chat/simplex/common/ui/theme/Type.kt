@@ -10,17 +10,17 @@ val Typography = Typography(
   h1 = TextStyle(
     fontFamily = Inter,
     fontWeight = FontWeight.Bold,
-    fontSize = 33.5.sp,
+    fontSize = 26.sp, // STUDY
   ),
   h2 = TextStyle(
     fontFamily = Inter,
     fontWeight = FontWeight.Normal,
-    fontSize = 24.sp
+    fontSize = 21.sp // STUDY
   ),
   h3 = TextStyle(
     fontFamily = Inter,
     fontWeight = FontWeight.Normal,
-    fontSize = 18.5.sp
+    fontSize = 19.sp // STUDY
   ),
   h4 = TextStyle(
     fontFamily = Inter,

@@ -4202,7 +4202,7 @@ public struct ChatItem: Identifiable, Decodable, Hashable {
     public var textAtItemTop: Bool {
         let textContent = switch content.msgContent {
         case .text: true
-        case .unknown: file == nil
+        case .unknown, .study: file == nil
         default: false
         }
         return textContent && !hasQuoteOrHeader
@@ -5446,6 +5446,7 @@ public enum MsgContent: Equatable, Hashable {
     case file(String)
     case report(text: String, reason: ReportReason)
     case chat(text: String, chatLink: MsgChatLink, ownerSig: LinkOwnerSig?)
+    case study(text: String, json: StudyJSON) // STUDY: keeps the whole message
     // TODO include original JSON, possibly using https://github.com/zoul/generic-json-swift
     case unknown(type: String, text: String)
 
@@ -5463,6 +5464,7 @@ public enum MsgContent: Equatable, Hashable {
         case let .file(text): return text
         case let .report(text, _): return text
         case let .chat(text, _, _): return text
+        case let .study(text, _): return text // STUDY
         case let .unknown(_, text): return text
         }
     }
@@ -5538,6 +5540,7 @@ public enum MsgContent: Equatable, Hashable {
         case let (.file(lf), .file(rf)): return lf == rf
         case let (.report(lt, lr), .report(rt, rr)): return lt == rt && lr == rr
         case let (.chat(lt, ll, ls), .chat(rt, rl, rs)): return lt == rt && ll == rl && ls == rs
+        case let (.study(_, l), .study(_, r)): return l == r // STUDY
         case let (.unknown(lType, lt), .unknown(rType, rt)): return lType == rType && lt == rt
         default: return false
         }
@@ -5582,6 +5585,9 @@ extension MsgContent: Decodable {
                 let chatLink = try container.decode(MsgChatLink.self, forKey: CodingKeys.chatLink)
                 let ownerSig = try container.decodeIfPresent(LinkOwnerSig.self, forKey: CodingKeys.ownerSig)
                 self = .chat(text: text, chatLink: chatLink, ownerSig: ownerSig)
+            case studyType: // STUDY
+                let text = try container.decode(String.self, forKey: CodingKeys.text)
+                self = .study(text: text, json: try StudyJSON(from: decoder))
             default:
                 let text = try? container.decode(String.self, forKey: CodingKeys.text)
                 self = .unknown(type: type, text: text ?? "unknown message format")
@@ -5628,6 +5634,8 @@ extension MsgContent: Encodable {
             try container.encode(text, forKey: .text)
             try container.encode(chatLink, forKey: .chatLink)
             try container.encodeIfPresent(ownerSig, forKey: .ownerSig)
+        case let .study(_, json): // STUDY
+            try json.encode(to: encoder)
         // TODO use original JSON and type
         case let .unknown(_, text):
             try container.encode("text", forKey: .type)

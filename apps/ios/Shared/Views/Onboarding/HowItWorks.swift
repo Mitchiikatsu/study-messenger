@@ -72,19 +72,14 @@ struct WhySimpleX: View {
         VStack(alignment: .leading) {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
-                    Text("You were born without an account")
+                    Text("How your privacy works") // STUDY: the same text as on Android
                         .font(.title)
                         .bold()
                         .foregroundColor(titleColor)
                         .padding(.top)
-                    Text("Nobody tracked your conversations. No one drew a map of where you'd been. Privacy was never a feature - it was the way of life.")
-                    Text("Then we moved online, and every platform asked for a piece of you - your name, your number, your friends. We accepted that the price of talking to others is letting someone know who we talk to. Every generation, people and tech, had it this way - telephone, email, messengers, social media. It seemed the only way possible.")
-                    Text("There is another way. A network with no phone numbers. No usernames. No accounts. No user identities of any kind. A network that connects people and carries encrypted messages without knowing who is connected.")
-                    Text("Not a better lock on someone else's door. Not a nicer landlord that respects your privacy, but still keeps the record of all visitors. You are not a guest. You are home. No king can enter it - you are sovereign.")
-                    Text("Your conversations belong to you, as it had always been before the Internet. The network is not a place you visit. It is a place you create and own. And nobody can take it from you, whether you make it private or public.")
-                    Text("The oldest human freedom - to speak to another person without being watched - built on infrastructure that cannot betray it.")
-                    Text("Because we destroyed the power to know who you are. So that your power can never be taken.")
-                    Text("Be free in your network.")
+                    Text("Your messages, files and calls are encrypted on your device. Only the people you talk to can read them, not the servers in between.")
+                    Text("There is no account, phone number or user ID. Your profile and contacts are stored on this device, so keep a backup: nobody can restore them for you.")
+                    Text("This app uses the open SimpleX network and its encryption, unchanged. You can talk to people who use the SimpleX Chat app too.")
                 }
             }
             .padding(.bottom, 16)

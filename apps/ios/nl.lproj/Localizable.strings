@@ -41,10 +41,10 @@
 "**e2e encrypted** video call" = "**e2e versleuteld** video gesprek";
 
 /* No comment provided by engineer. */
-"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**Meer privé**: bekijk elke 20 minuten nieuwe berichten. Apparaattoken wordt gedeeld met de SimpleX Chat-server, maar niet hoeveel contacten of berichten u heeft.";
+"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**Meer privé**: bekijk elke 20 minuten nieuwe berichten. Apparaattoken wordt gedeeld met de Study Messenger-server, maar niet hoeveel contacten of berichten u heeft.";
 
 /* No comment provided by engineer. */
-"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**Meest privé**: gebruik geen SimpleX Chat-notificatie server, controleer berichten regelmatig op de achtergrond (afhankelijk van hoe vaak u de app gebruikt).";
+"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**Meest privé**: gebruik geen Study Messenger-notificatie server, controleer berichten regelmatig op de achtergrond (afhankelijk van hoe vaak u de app gebruikt).";
 
 /* No comment provided by engineer. */
 "**Please note**: using the same database on two devices will break the decryption of messages from your connections, as a security protection." = "**Let op**: als u dezelfde database op twee apparaten gebruikt, wordt de decodering van berichten van uw verbindingen verbroken, als veiligheidsmaatregel.";
@@ -53,7 +53,7 @@
 "**Please note**: you will NOT be able to recover or change passphrase if you lose it." = "**Let op**: u kunt het wachtwoord NIET herstellen of wijzigen als u het kwijtraakt.";
 
 /* No comment provided by engineer. */
-"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**Aanbevolen**: apparaattoken en meldingen worden naar de SimpleX Chat-meldingsserver gestuurd, maar niet de berichtinhoud, -grootte of van wie het afkomstig is.";
+"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**Aanbevolen**: apparaattoken en meldingen worden naar de Study Messenger-meldingsserver gestuurd, maar niet de berichtinhoud, -grootte of van wie het afkomstig is.";
 
 /* No comment provided by engineer. */
 "**Scan / Paste link**: to connect via a link you received." = "**Link scannen/plakken**: om verbinding te maken via een link die u hebt ontvangen.";
@@ -272,7 +272,7 @@
 "`a + b`" = "\\`a + b`";
 
 /* email text */
-"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>Hoi!</p>\n<p><a href=\"%@\">Maak verbinding met mij via SimpleX Chat</a></p>";
+"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>Hoi!</p>\n<p><a href=\"%@\">Maak verbinding met mij via Study Messenger</a></p>";
 
 /* No comment provided by engineer. */
 "~strike~" = "\\~staking~";
@@ -359,7 +359,7 @@ time interval */
 "About operators" = "Over operatoren";
 
 /* No comment provided by engineer. */
-"About SimpleX Chat" = "Over SimpleX Chat";
+"About SimpleX Chat" = "Over Study Messenger";
 
 /* No comment provided by engineer. */
 "above, then choose:" = "hier boven, kies dan:";
@@ -612,7 +612,7 @@ swipe action */
 "Allow to send files and media." = "Sta toe om bestanden en media te verzenden.";
 
 /* No comment provided by engineer. */
-"Allow to send SimpleX links." = "Sta toe dat SimpleX-links worden verzonden.";
+"Allow to send SimpleX links." = "Sta toe dat Study Messenger-links worden verzonden.";
 
 /* No comment provided by engineer. */
 "Allow to send voice messages." = "Sta toe om spraak berichten te verzenden.";
@@ -1075,7 +1075,7 @@ set passcode view */
 "changing address…" = "adres wijzigen…";
 
 /* No comment provided by engineer. */
-"Channel SimpleX name" = "SimpleX naam van kanaal";
+"Channel SimpleX name" = "Study Messenger naam van kanaal";
 
 /* ledger entry field */
 "Charge ID" = "Afschrijvings-ID";
@@ -1308,7 +1308,7 @@ server test step */
 "Connect to desktop" = "Verbinden met desktop";
 
 /* No comment provided by engineer. */
-"connect to SimpleX Chat developers." = "maak verbinding met SimpleX Chat-ontwikkelaars.";
+"connect to SimpleX Chat developers." = "maak verbinding met Study Messenger-ontwikkelaars.";
 
 /* No comment provided by engineer. */
 "Connect to your friends faster." = "Maak sneller verbinding met je vrienden.";
@@ -1317,7 +1317,7 @@ server test step */
 "Connect to yourself?\nThis is your own one-time link!" = "Verbinding maken met jezelf?\nDit is uw eigen eenmalige link!";
 
 /* new chat sheet title */
-"Connect to yourself?\nThis is your own SimpleX address!" = "Verbinding maken met jezelf?\nDit is uw eigen SimpleX adres!";
+"Connect to yourself?\nThis is your own SimpleX address!" = "Verbinding maken met jezelf?\nDit is uw eigen Study Messenger adres!";
 
 /* new chat sheet title */
 "Connect via contact address" = "Verbinding maken via contactadres";
@@ -1476,7 +1476,7 @@ server test step */
 "Contact preferences" = "Contact voorkeuren";
 
 /* No comment provided by engineer. */
-"Contact SimpleX team" = "Neem contact op met het SimpleX team";
+"Contact SimpleX team" = "Neem contact op met het Study Messenger team";
 
 /* No comment provided by engineer. */
 "Contact will be deleted - this cannot be undone!" = "Het contact wordt verwijderd. Dit kan niet ongedaan worden gemaakt!";
@@ -1554,7 +1554,7 @@ server test step */
 "Create queue" = "Maak een wachtrij";
 
 /* No comment provided by engineer. */
-"Create SimpleX address" = "Maak een SimpleX adres aan";
+"Create SimpleX address" = "Maak een Study Messenger adres aan";
 
 /* No comment provided by engineer. */
 "Create your profile" = "Maak je profiel aan";
@@ -1899,10 +1899,10 @@ alert button */
 "Device" = "Apparaat";
 
 /* No comment provided by engineer. */
-"Device authentication is disabled. Turning off SimpleX Lock." = "Apparaatverificatie is uitgeschakeld. SimpleX Vergrendelen uitschakelen.";
+"Device authentication is disabled. Turning off SimpleX Lock." = "Apparaatverificatie is uitgeschakeld. Study Messenger Vergrendelen uitschakelen.";
 
 /* No comment provided by engineer. */
-"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "Apparaatverificatie is niet ingeschakeld. Je kunt SimpleX Vergrendelen inschakelen via Instellingen zodra je apparaatverificatie hebt ingeschakeld.";
+"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "Apparaatverificatie is niet ingeschakeld. Je kunt Study Messenger Vergrendelen inschakelen via Instellingen zodra je apparaatverificatie hebt ingeschakeld.";
 
 /* No comment provided by engineer. */
 "different migration in the app/database: %@ / %@" = "verschillende migratie in de app/database: %@ / %@";
@@ -1935,7 +1935,7 @@ alert button */
 "Disable for all" = "Uitschakelen voor iedereen";
 
 /* authentication reason */
-"Disable SimpleX Lock" = "SimpleX Vergrendelen uitschakelen";
+"Disable SimpleX Lock" = "Study Messenger Vergrendelen uitschakelen";
 
 /* No comment provided by engineer. */
 "disabled" = "uitgeschakeld";
@@ -1992,7 +1992,7 @@ alert button */
 "Do NOT use private routing." = "Gebruik GEEN privéroutering.";
 
 /* No comment provided by engineer. */
-"Do NOT use SimpleX for emergency calls." = "Gebruik SimpleX NIET voor noodoproepen.";
+"Do NOT use SimpleX for emergency calls." = "Gebruik Study Messenger NIET voor noodoproepen.";
 
 /* No comment provided by engineer. */
 "Documents:" = "Documenten:";
@@ -2107,7 +2107,7 @@ chat item action */
 "Enable self-destruct passcode" = "Zelfvernietigings wachtwoord inschakelen";
 
 /* authentication reason */
-"Enable SimpleX Lock" = "SimpleX Vergrendelen inschakelen";
+"Enable SimpleX Lock" = "Study Messenger Vergrendelen inschakelen";
 
 /* No comment provided by engineer. */
 "Enable TCP keep-alive" = "Schakel TCP keep-alive in";
@@ -2763,7 +2763,7 @@ servers warning */
 "Get notified when mentioned." = "Ontvang een melding als u vermeld wordt.";
 
 /* No comment provided by engineer. */
-"Get SimpleX name" = "SimpleX naam verkrijgen";
+"Get SimpleX name" = "Study Messenger naam verkrijgen";
 
 /* No comment provided by engineer. */
 "GIFs and stickers" = "GIF's en stickers";
@@ -2895,7 +2895,7 @@ servers warning */
 "How long?" = "Hoe lang?";
 
 /* No comment provided by engineer. */
-"How SimpleX works" = "Hoe SimpleX werkt";
+"How SimpleX works" = "Hoe Study Messenger werkt";
 
 /* No comment provided by engineer. */
 "How to" = "Hoe";
@@ -3036,7 +3036,7 @@ servers warning */
 "Initial role" = "Initiële rol";
 
 /* No comment provided by engineer. */
-"Install SimpleX Chat for terminal" = "Installeer SimpleX Chat voor terminal";
+"Install SimpleX Chat for terminal" = "Installeer Study Messenger voor terminal";
 
 /* No comment provided by engineer. */
 "Instant" = "Direct";
@@ -3288,13 +3288,13 @@ servers warning */
 "Legend: 5 GB files available for 21 days." = "Legende: bestanden tot 5 GB, 21 dagen beschikbaar.";
 
 /* No comment provided by engineer. */
-"Let people connect to you via name registered with your SimpleX address." = "Laat mensen verbinding met u maken via een naam die is geregistreerd met uw SimpleX adres.";
+"Let people connect to you via name registered with your SimpleX address." = "Laat mensen verbinding met u maken via een naam die is geregistreerd met uw Study Messenger adres.";
 
 /* No comment provided by engineer. */
 "Let people join via name registered with this channel link." = "Laat mensen deelnemen via een naam die is geregistreerd met deze kanaallink.";
 
 /* email subject */
-"Let's talk in SimpleX Chat" = "Laten we praten in SimpleX Chat";
+"Let's talk in SimpleX Chat" = "Let's talk privately";
 
 /* No comment provided by engineer. */
 "Light" = "Licht";
@@ -3435,7 +3435,7 @@ servers warning */
 "Members can send files and media." = "Groepsleden kunnen bestanden en media verzenden.";
 
 /* No comment provided by engineer. */
-"Members can send SimpleX links." = "Groepsleden kunnen SimpleX-links verzenden.";
+"Members can send SimpleX links." = "Groepsleden kunnen Study Messenger-links verzenden.";
 
 /* No comment provided by engineer. */
 "Members can send voice messages." = "Groepsleden kunnen spraak berichten verzenden.";
@@ -3846,7 +3846,7 @@ servers warning */
 "Nobody can link two different proofs to each other or to the purchase." = "Niemand kan twee verschillende bewijzen aan elkaar of aan de aankoop koppelen.";
 
 /* No comment provided by engineer. */
-"None of your servers are set to resolve SimpleX names. Configure servers, or use a connection link." = "Geen van uw servers is ingesteld om SimpleX namen om te zetten. Configureer servers of gebruik een verbindingslink.";
+"None of your servers are set to resolve SimpleX names. Configure servers, or use a connection link." = "Geen van uw servers is ingesteld om Study Messenger namen om te zetten. Configureer servers of gebruik een verbindingslink.";
 
 /* No comment provided by engineer. */
 "Not available" = "Niet beschikbaar";
@@ -4059,10 +4059,10 @@ alert button */
 "Other file errors:\n%@" = "Andere bestandsfouten:\n%@";
 
 /* No comment provided by engineer. */
-"Own a part of SimpleX Chat" = "Word mede-eigenaar van SimpleX Chat";
+"Own a part of SimpleX Chat" = "Word mede-eigenaar van Study Messenger";
 
 /* No comment provided by engineer. */
-"Own a part of SimpleX Chat! 🚀" = "Word mede-eigenaar van SimpleX Chat! 🚀";
+"Own a part of SimpleX Chat! 🚀" = "Word mede-eigenaar van Study Messenger! 🚀";
 
 /* member role */
 "owner" = "Eigenaar";
@@ -4311,7 +4311,7 @@ alert button */
 "Prohibit sending files and media." = "Verbied het verzenden van bestanden en media.";
 
 /* No comment provided by engineer. */
-"Prohibit sending SimpleX links." = "Verbied het verzenden van SimpleX-links";
+"Prohibit sending SimpleX links." = "Verbied het verzenden van Study Messenger-links";
 
 /* No comment provided by engineer. */
 "Prohibit sending voice messages." = "Verbieden het verzenden van spraak berichten.";
@@ -4804,7 +4804,7 @@ chat item action */
 "Save servers?" = "Servers opslaan?";
 
 /* alert title */
-"Save SimpleX name?" = "SimpleX naam opslaan?";
+"Save SimpleX name?" = "Study Messenger naam opslaan?";
 
 /* No comment provided by engineer. */
 "Save welcome message?" = "Welkom bericht opslaan?";
@@ -4864,7 +4864,7 @@ chat item action */
 "Search bar accepts invitation links." = "Zoekbalk accepteert uitnodigingslinks.";
 
 /* No comment provided by engineer. */
-"Search or paste SimpleX link" = "Zoeken of plak een SimpleX link";
+"Search or paste SimpleX link" = "Zoeken of plak een Study Messenger link";
 
 /* network option */
 "sec" = "sec";
@@ -5162,13 +5162,13 @@ chat item action */
 "Share profile" = "Profiel delen";
 
 /* No comment provided by engineer. */
-"Share SimpleX address on social media." = "Deel het SimpleX-adres op sociale media.";
+"Share SimpleX address on social media." = "Deel het Study Messenger-adres op sociale media.";
 
 /* No comment provided by engineer. */
 "Share this 1-time invite link" = "Deel deze eenmalige uitnodigingslink";
 
 /* No comment provided by engineer. */
-"Share to SimpleX" = "Delen op SimpleX";
+"Share to SimpleX" = "Delen op Study Messenger";
 
 /* No comment provided by engineer. */
 "Short link" = "Korte link";
@@ -5204,25 +5204,25 @@ chat item action */
 "shown on your profile" = "zichtbaar op uw profiel";
 
 /* No comment provided by engineer. */
-"SimpleX" = "SimpleX";
+"SimpleX" = "Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX address" = "SimpleX adres";
+"SimpleX address" = "Study Messenger adres";
 
 /* No comment provided by engineer. */
-"SimpleX Address" = "SimpleX adres";
+"SimpleX Address" = "Study Messenger adres";
 
 /* No comment provided by engineer. */
-"SimpleX address and 1-time links are safe to share via any messenger." = "SimpleX-adressen en eenmalige links kunnen veilig worden gedeeld via elke messenger.";
+"SimpleX address and 1-time links are safe to share via any messenger." = "Study Messenger-adressen en eenmalige links kunnen veilig worden gedeeld via elke messenger.";
 
 /* No comment provided by engineer. */
-"SimpleX address or 1-time link?" = "SimpleX adres of eenmalige link?";
+"SimpleX address or 1-time link?" = "Study Messenger adres of eenmalige link?";
 
 /* alert title */
 "SimpleX address settings" = "Instellingen automatisch accepteren";
 
 /* simplex link type */
-"SimpleX channel link" = "SimpleX channel link";
+"SimpleX channel link" = "Study Messenger channel link";
 
 /* No comment provided by engineer. */
 "SimpleX Chat and Flux made an agreement to include Flux-operated servers into the app." = "Simplex-chat en flux hebben een overeenkomst gemaakt om door flux geëxploiteerde servers in de app op te nemen.";
@@ -5231,52 +5231,52 @@ chat item action */
 "SimpleX Chat security was audited by Trail of Bits." = "De beveiliging van SimpleX Chat is gecontroleerd door Trail of Bits.";
 
 /* simplex link type */
-"SimpleX contact address" = "SimpleX contact adres";
+"SimpleX contact address" = "Study Messenger contact adres";
 
 /* notification */
-"SimpleX encrypted message or connection event" = "SimpleX versleuteld bericht of verbindingsgebeurtenis";
+"SimpleX encrypted message or connection event" = "Study Messenger versleuteld bericht of verbindingsgebeurtenis";
 
 /* simplex link type */
-"SimpleX group link" = "SimpleX groep link";
+"SimpleX group link" = "Study Messenger groep link";
 
 /* chat feature */
-"SimpleX links" = "SimpleX links";
+"SimpleX links" = "Study Messenger links";
 
 /* No comment provided by engineer. */
-"SimpleX links are prohibited." = "SimpleX-links zijn niet toegestaan.";
+"SimpleX links are prohibited." = "Study Messenger-links zijn niet toegestaan.";
 
 /* No comment provided by engineer. */
-"SimpleX links not allowed" = "SimpleX-links zijn niet toegestaan";
+"SimpleX links not allowed" = "Study Messenger-links zijn niet toegestaan";
 
 /* No comment provided by engineer. */
-"SimpleX Lock" = "SimpleX Vergrendelen";
+"SimpleX Lock" = "Study Messenger Vergrendelen";
 
 /* No comment provided by engineer. */
-"SimpleX Lock mode" = "SimpleX Vergrendel modus";
+"SimpleX Lock mode" = "Study Messenger Vergrendel modus";
 
 /* No comment provided by engineer. */
-"SimpleX Lock not enabled!" = "SimpleX vergrendeling niet ingeschakeld!";
+"SimpleX Lock not enabled!" = "Study Messenger vergrendeling niet ingeschakeld!";
 
 /* No comment provided by engineer. */
-"SimpleX Lock turned on" = "SimpleX Vergrendelen ingeschakeld";
+"SimpleX Lock turned on" = "Study Messenger Vergrendelen ingeschakeld";
 
 /* No comment provided by engineer. */
-"SimpleX name" = "SimpleX naam";
+"SimpleX name" = "Study Messenger naam";
 
 /* No comment provided by engineer. */
-"SimpleX name error" = "Fout in SimpleX naam";
+"SimpleX name error" = "Fout in Study Messenger naam";
 
 /* alert title */
-"SimpleX name not verified" = "SimpleX naam niet geverifieerd";
+"SimpleX name not verified" = "Study Messenger naam niet geverifieerd";
 
 /* simplex link type */
-"SimpleX one-time invitation" = "Eenmalige SimpleX uitnodiging";
+"SimpleX one-time invitation" = "Eenmalige Study Messenger uitnodiging";
 
 /* No comment provided by engineer. */
 "SimpleX protocols reviewed by Trail of Bits." = "SimpleX-protocollen beoordeeld door Trail of Bits.";
 
 /* No comment provided by engineer. */
-"SimpleX public names" = "Openbare SimpleX namen";
+"SimpleX public names" = "Openbare Study Messenger namen";
 
 /* No comment provided by engineer. */
 "Simplified incognito mode" = "Vereenvoudigde incognitomodus";
@@ -5385,7 +5385,7 @@ report reason */
 "Stop sharing address?" = "Stop met het delen van adres?";
 
 /* authentication reason */
-"Stop SimpleX" = "Stop SimpleX";
+"Stop SimpleX" = "Stop Study Messenger";
 
 /* No comment provided by engineer. */
 "Stopping chat" = "Chat stoppen";
@@ -5431,13 +5431,13 @@ report reason */
 
 /* alert button
 alert title */
-"Support SimpleX" = "Steun SimpleX";
+"Support SimpleX" = "Steun Study Messenger";
 
 /* No comment provided by engineer. */
-"Support SimpleX and get a badge." = "Steun SimpleX en krijg een badge.";
+"Support SimpleX and get a badge." = "Steun Study Messenger en krijg een badge.";
 
 /* No comment provided by engineer. */
-"Support SimpleX to send larger files that stay available longer" = "Steun SimpleX om grotere bestanden te verzenden die langer beschikbaar blijven";
+"Support SimpleX to send larger files that stay available longer" = "Steun Study Messenger om grotere bestanden te verzenden die langer beschikbaar blijven";
 
 /* badge type */
 "Supporter" = "Supporter";
@@ -5528,7 +5528,7 @@ server test failure */
 "Tests failed!" = "Testen mislukt!";
 
 /* No comment provided by engineer. */
-"Thank you for installing SimpleX Chat!" = "Bedankt voor het installeren van SimpleX Chat!";
+"Thank you for installing SimpleX Chat!" = "Bedankt voor het installeren van Study Messenger!";
 
 /* No comment provided by engineer. */
 "Thanks to the users – [contribute via Weblate](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)!" = "Dank aan de gebruikers - [draag bij via Weblate](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)!";
@@ -5591,7 +5591,7 @@ server test failure */
 "The code you scanned is not a badge code." = "De code die u heeft gescand is geen badgecode.";
 
 /* No comment provided by engineer. */
-"The code you scanned is not a SimpleX link QR code." = "De code die u heeft gescand is geen SimpleX link QR-code.";
+"The code you scanned is not a SimpleX link QR code." = "De code die u heeft gescand is geen Study Messenger link QR-code.";
 
 /* No comment provided by engineer. */
 "The connection reached the limit of undelivered messages, your contact may be offline." = "De verbinding heeft de limiet van niet-afgeleverde berichten bereikt. Uw contactpersoon is mogelijk offline.";
@@ -5654,16 +5654,16 @@ server test failure */
 "The servers for new files of your current chat profile **%@**." = "De servers voor nieuwe bestanden van uw huidige chatprofiel **%@**.";
 
 /* alert message */
-"The SimpleX name @%@ is registered without SimpleX address. Add your SimpleX address to the name via the registration page." = "De SimpleX naam @%@ is geregistreerd zonder SimpleX adres. Voeg uw SimpleX adres toe aan de naam via de registratiepagina.";
+"The SimpleX name @%@ is registered without SimpleX address. Add your SimpleX address to the name via the registration page." = "De Study Messenger naam @%@ is geregistreerd zonder Study Messenger adres. Voeg uw Study Messenger adres toe aan de naam via de registratiepagina.";
 
 /* alert message */
-"The SimpleX name #%@ is registered without channel link. Add channel link to the name via the registration page." = "De SimpleX naam #%@ is geregistreerd zonder kanaallink. Voeg de kanaallink toe aan de naam via de registratiepagina.";
+"The SimpleX name #%@ is registered without channel link. Add channel link to the name via the registration page." = "De Study Messenger naam #%@ is geregistreerd zonder kanaallink. Voeg de kanaallink toe aan de naam via de registratiepagina.";
 
 /* No comment provided by engineer. */
-"The SimpleX name %@ is registered, but it has no valid link." = "De SimpleX naam %@ is geregistreerd, maar heeft geen geldige link.";
+"The SimpleX name %@ is registered, but it has no valid link." = "De Study Messenger naam %@ is geregistreerd, maar heeft geen geldige link.";
 
 /* No comment provided by engineer. */
-"The SimpleX name %@ is registered, but not added to profile. If you registered it, please add it to your address or channel profile." = "De SimpleX naam %@ is geregistreerd, maar niet aan het profiel toegevoegd. Als u deze naam heeft geregistreerd, voeg deze dan toe aan uw adres- of kanaalprofiel.";
+"The SimpleX name %@ is registered, but not added to profile. If you registered it, please add it to your address or channel profile." = "De Study Messenger naam %@ is geregistreerd, maar niet aan het profiel toegevoegd. Als u deze naam heeft geregistreerd, voeg deze dan toe aan uw adres- of kanaalprofiel.";
 
 /* alert message */
 "The store could not be reached." = "De store kon niet worden bereikt.";
@@ -5675,7 +5675,7 @@ server test failure */
 "The store did not confirm this purchase." = "De store heeft deze aankoop niet bevestigd.";
 
 /* No comment provided by engineer. */
-"The text you pasted is not a SimpleX link." = "De tekst die u hebt geplakt is geen SimpleX link.";
+"The text you pasted is not a SimpleX link." = "De tekst die u hebt geplakt is geen Study Messenger link.";
 
 /* No comment provided by engineer. */
 "The uploaded database archive will be permanently removed from the servers." = "Het geüploade databasearchief wordt permanent van de servers verwijderd.";
@@ -5774,7 +5774,7 @@ server test failure */
 "This setting applies to messages in your current chat profile **%@**." = "Deze instelling is van toepassing op berichten in je huidige chatprofiel **%@**.";
 
 /* No comment provided by engineer. */
-"This SimpleX name is not registered. Please check the name." = "Deze SimpleX naam is niet geregistreerd. Controleer de naam.";
+"This SimpleX name is not registered. Please check the name." = "Deze Study Messenger naam is niet geregistreerd. Controleer de naam.";
 
 /* No comment provided by engineer. */
 "Title" = "Titel";
@@ -5798,13 +5798,13 @@ server test failure */
 "To protect timezone, image/voice files use UTC." = "Om de tijdzone te beschermen, gebruiken afbeeldings-/spraakbestanden UTC.";
 
 /* No comment provided by engineer. */
-"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "Schakel SimpleX Vergrendelen om uw informatie te beschermen.\nU wordt gevraagd de authenticatie te voltooien voordat deze functie wordt ingeschakeld.";
+"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "Schakel Study Messenger Vergrendelen om uw informatie te beschermen.\nU wordt gevraagd de authenticatie te voltooien voordat deze functie wordt ingeschakeld.";
 
 /* No comment provided by engineer. */
 "To protect your IP address, private routing uses your SMP servers to deliver messages." = "Om uw IP-adres te beschermen, gebruikt privéroutering uw SMP-servers om berichten te bezorgen.";
 
 /* No comment provided by engineer. */
-"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "Om de privacy te beschermen, heeft SimpleX in plaats van gebruikers-ID's die door alle andere platforms worden gebruikt, ID's voor berichten wachtrijen, afzonderlijk voor elk van uw contacten.";
+"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "Om de privacy te beschermen, heeft Study Messenger in plaats van gebruikers-ID's die door alle andere platforms worden gebruikt, ID's voor berichten wachtrijen, afzonderlijk voor elk van uw contacten.";
 
 /* No comment provided by engineer. */
 "To prove to a contact or a server that you have a badge, the app generates a new proof that reveals only the badge type and the expiry date, rounded to a week." = "Om aan een contact of server te bewijzen dat u een badge heeft, genereert de app een nieuw bewijs dat alleen het type badge en de vervaldatum, afgerond op een week, onthult.";
@@ -6122,7 +6122,7 @@ server test failure */
 "Verify security code" = "Controleer de beveiligingscode";
 
 /* No comment provided by engineer. */
-"Verify SimpleX names" = "SimpleX namen verifiëren";
+"Verify SimpleX names" = "Study Messenger namen verifiëren";
 
 /* No comment provided by engineer. */
 "Via browser" = "Via browser";
@@ -6263,7 +6263,7 @@ server test failure */
 "When you share an incognito profile with somebody, this profile will be used for the groups they invite you to." = "Wanneer je een incognito profiel met iemand deelt, wordt dit profiel gebruikt voor de groepen waarvoor ze je uitnodigen.";
 
 /* No comment provided by engineer. */
-"Why SimpleX is built." = "Waarom we SimpleX bouwen.";
+"Why SimpleX is built." = "How your privacy works";
 
 /* No comment provided by engineer. */
 "WiFi" = "Wifi";
@@ -6401,7 +6401,7 @@ server test failure */
 "You can hide or mute a user profile - swipe it to the right." = "U kunt een gebruikers profiel verbergen of dempen - veeg het naar rechts.";
 
 /* No comment provided by engineer. */
-"You can make it visible to your SimpleX contacts via Settings." = "Je kunt het via Instellingen zichtbaar maken voor je SimpleX contacten.";
+"You can make it visible to your SimpleX contacts via Settings." = "Je kunt het via Instellingen zichtbaar maken voor je Study Messenger contacten.";
 
 /* notification body */
 "You can now chat with %@" = "Je kunt nu berichten sturen naar %@";
@@ -6428,10 +6428,10 @@ server test failure */
 "You can still view conversation with %@ in the list of chats." = "Je kunt het gesprek met %@ nog steeds bekijken in de lijst met chats.";
 
 /* alert message */
-"You can support SimpleX later in Settings." = "U kunt SimpleX later steunen via Instellingen.";
+"You can support SimpleX later in Settings." = "U kunt Study Messenger later steunen via Instellingen.";
 
 /* No comment provided by engineer. */
-"You can turn on SimpleX Lock via Settings." = "Je kunt SimpleX Vergrendeling aanzetten via Instellingen.";
+"You can turn on SimpleX Lock via Settings." = "Je kunt Study Messenger Vergrendeling aanzetten via Instellingen.";
 
 /* No comment provided by engineer. */
 "You can use markdown to format messages:" = "U kunt markdown gebruiken voor opmaak in berichten:";
@@ -6653,10 +6653,10 @@ server test failure */
 "Your settings" = "Uw instellingen";
 
 /* No comment provided by engineer. */
-"Your SimpleX address" = "Uw SimpleX adres";
+"Your SimpleX address" = "Uw Study Messenger adres";
 
 /* No comment provided by engineer. */
-"Your SimpleX name" = "Uw SimpleX naam";
+"Your SimpleX name" = "Uw Study Messenger naam";
 
 /* alert title */
 "Your subscription ended" = "Uw abonnement is beëindigd";

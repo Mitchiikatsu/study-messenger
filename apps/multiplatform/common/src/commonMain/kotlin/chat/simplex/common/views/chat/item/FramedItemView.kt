@@ -18,6 +18,7 @@ import androidx.compose.ui.text.*
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.*
+import chat.simplex.common.study.* // STUDY
 import chat.simplex.common.model.*
 import chat.simplex.common.platform.*
 import chat.simplex.common.ui.theme.*
@@ -428,6 +429,7 @@ fun FramedItemView(
                 is MsgContent.MCFile -> ciFileView(ci, mc.text)
                 is MsgContent.MCUnknown ->
                   if (ci.file == null) {
+                    if (!StudyMessage(chatsCtx, chat, ci)) // STUDY
                     CIMarkdownText(chatsCtx, ci, chat, chatTTL, linkMode, uriHandler, onLinkLongClick, showViaProxy = showViaProxy, showTimestamp = showTimestamp)
                   } else {
                     ciFileView(ci, mc.text)

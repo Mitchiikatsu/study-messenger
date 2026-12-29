@@ -47,10 +47,10 @@
 "**e2e encrypted** video call" = "**e2e зашифрованный** видеозвонок";
 
 /* No comment provided by engineer. */
-"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**Более конфиденциально**: проверять новые сообщения каждые 20 минут. Только токен устройства будет отправлен на сервер уведомлений SimpleX Chat, но у сервера не будет информации о количестве контактов и какой либо информации о сообщениях.";
+"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**Более конфиденциально**: проверять новые сообщения каждые 20 минут. Только токен устройства будет отправлен на сервер уведомлений Study Messenger, но у сервера не будет информации о количестве контактов и какой либо информации о сообщениях.";
 
 /* No comment provided by engineer. */
-"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**Самый конфиденциальный**: не использовать сервер уведомлений SimpleX Chat. Сообщения проверяются в фоновом режиме, когда система позволяет, в зависимости от того, как часто Вы используете приложение.";
+"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**Самый конфиденциальный**: не использовать сервер уведомлений Study Messenger. Сообщения проверяются в фоновом режиме, когда система позволяет, в зависимости от того, как часто Вы используете приложение.";
 
 /* No comment provided by engineer. */
 "**Please note**: using the same database on two devices will break the decryption of messages from your connections, as a security protection." = "**Обратите внимание**: использование одной и той же базы данных на двух устройствах нарушит расшифровку сообщений от ваших контактов, как свойство защиты соединений.";
@@ -59,7 +59,7 @@
 "**Please note**: you will NOT be able to recover or change passphrase if you lose it." = "**Внимание**: Вы не сможете восстановить или поменять пароль, если потеряете его.";
 
 /* No comment provided by engineer. */
-"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**Рекомендовано**: токен устройства и уведомления отправляются на сервер SimpleX Chat, но сервер не получает сами сообщения, их размер или от кого они.";
+"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**Рекомендовано**: токен устройства и уведомления отправляются на сервер Study Messenger, но сервер не получает сами сообщения, их размер или от кого они.";
 
 /* No comment provided by engineer. */
 "**Scan / Paste link**: to connect via a link you received." = "**Сканировать / Вставить ссылку**: чтобы соединиться через полученную ссылку.";
@@ -337,7 +337,7 @@ channel relay bar */
 "`a + b`" = "\\`a + b`";
 
 /* email text */
-"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>Привет!</p>\n<p><a href=\"%@\">Соединитесь со мной в SimpleX Chat.</a></p>";
+"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>Привет!</p>\n<p><a href=\"%@\">Соединитесь со мной в Study Messenger.</a></p>";
 
 /* No comment provided by engineer. */
 "~strike~" = "\\~зачеркнуть~";
@@ -430,7 +430,7 @@ time interval */
 "About operators" = "Об операторах";
 
 /* No comment provided by engineer. */
-"About SimpleX Chat" = "Информация о SimpleX Chat";
+"About SimpleX Chat" = "Информация о Study Messenger";
 
 /* No comment provided by engineer. */
 "above, then choose:" = "наверху, затем выберите:";
@@ -509,7 +509,7 @@ swipe action */
 "Add" = "Добавить";
 
 /* No comment provided by engineer. */
-"Add address to your profile, so that your SimpleX contacts can share it with other people. Profile update will be sent to your SimpleX contacts." = "Добавьте адрес в свой профиль, чтобы Ваши SimpleX контакты могли поделиться им. Профиль будет отправлен Вашим SimpleX контактам.";
+"Add address to your profile, so that your SimpleX contacts can share it with other people. Profile update will be sent to your SimpleX contacts." = "Добавьте адрес в свой профиль, чтобы Ваши Study Messenger контакты могли поделиться им. Профиль будет отправлен Вашим Study Messenger контактам.";
 
 /* No comment provided by engineer. */
 "Add badge" = "Добавить значок";
@@ -749,7 +749,7 @@ swipe action */
 "Allow to send files and media." = "Разрешить посылать файлы и медиа.";
 
 /* No comment provided by engineer. */
-"Allow to send SimpleX links." = "Разрешить отправлять ссылки SimpleX.";
+"Allow to send SimpleX links." = "Разрешить отправлять ссылки Study Messenger.";
 
 /* No comment provided by engineer. */
 "Allow to send voice messages." = "Разрешить отправлять голосовые сообщения.";
@@ -992,7 +992,7 @@ swipe action */
 "Balance start" = "Начало баланса";
 
 /* No comment provided by engineer. */
-"Be free\nin your network" = "Будь свободен\nв своей сети";
+"Be free\nin your network" = "Study together,\nprivately";
 
 /* No comment provided by engineer. */
 "Be free in your network." = "Будь свободен в своей сети.";
@@ -1312,7 +1312,7 @@ alert subtitle */
 "Channel profile was changed. If you save it, the updated profile will be sent to channel subscribers." = "Профиль канала был изменен. Если Вы сохраните его, обновлённый профиль будет отправлен подписчикам канала.";
 
 /* No comment provided by engineer. */
-"Channel SimpleX name" = "SimpleX имя канала";
+"Channel SimpleX name" = "Study Messenger имя канала";
 
 /* alert title */
 "Channel temporarily unavailable" = "Канал временно недоступен";
@@ -1611,7 +1611,7 @@ server test step */
 "Connect to yourself?\nThis is your own one-time link!" = "Соединиться с самим собой?\nЭто ваша собственная одноразовая ссылка!";
 
 /* new chat sheet title */
-"Connect to yourself?\nThis is your own SimpleX address!" = "Соединиться с самим собой?\nЭто ваш собственный адрес SimpleX!";
+"Connect to yourself?\nThis is your own SimpleX address!" = "Соединиться с самим собой?\nЭто ваш собственный адрес Study Messenger!";
 
 /* new chat sheet title */
 "Connect via contact address" = "Соединиться через адрес";
@@ -1791,7 +1791,7 @@ server test step */
 "contact should accept…" = "контакт должен принять…";
 
 /* No comment provided by engineer. */
-"Contact SimpleX team" = "Связаться с командой SimpleX";
+"Contact SimpleX team" = "Связаться с командой Study Messenger";
 
 /* No comment provided by engineer. */
 "Contact will be deleted - this cannot be undone!" = "Контакт будет удалён - это нельзя отменить!";
@@ -1881,7 +1881,7 @@ server test step */
 "Create queue" = "Создание очереди";
 
 /* No comment provided by engineer. */
-"Create SimpleX address" = "Создать адрес SimpleX";
+"Create SimpleX address" = "Создать адрес Study Messenger";
 
 /* No comment provided by engineer. */
 "Create web preview." = "Создать веб-предпросмотр.";
@@ -2271,10 +2271,10 @@ alert button */
 "Device" = "Устройство";
 
 /* No comment provided by engineer. */
-"Device authentication is disabled. Turning off SimpleX Lock." = "Аутентификация устройства выключена. Отключение блокировки SimpleX Chat.";
+"Device authentication is disabled. Turning off SimpleX Lock." = "Аутентификация устройства выключена. Отключение блокировки Study Messenger.";
 
 /* No comment provided by engineer. */
-"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "Аутентификация устройства не включена. Вы можете включить блокировку SimpleX в Настройках после включения аутентификации.";
+"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "Аутентификация устройства не включена. Вы можете включить блокировку Study Messenger в Настройках после включения аутентификации.";
 
 /* No comment provided by engineer. */
 "different migration in the app/database: %@ / %@" = "разная миграция в приложении/базе данных: %@ / %@";
@@ -2313,7 +2313,7 @@ alert button */
 "Disable for all" = "Выключить для всех";
 
 /* authentication reason */
-"Disable SimpleX Lock" = "Отключить блокировку SimpleX";
+"Disable SimpleX Lock" = "Отключить блокировку Study Messenger";
 
 /* No comment provided by engineer. */
 "disabled" = "выключен";
@@ -2376,7 +2376,7 @@ alert button */
 "Do NOT use private routing." = "Не использовать конфиденциальную доставку.";
 
 /* No comment provided by engineer. */
-"Do NOT use SimpleX for emergency calls." = "Не используйте SimpleX для экстренных звонков.";
+"Do NOT use SimpleX for emergency calls." = "Не используйте Study Messenger для экстренных звонков.";
 
 /* No comment provided by engineer. */
 "Documents:" = "Документы:";
@@ -2521,7 +2521,7 @@ chat item action */
 "Enable self-destruct passcode" = "Включить код самоуничтожения";
 
 /* authentication reason */
-"Enable SimpleX Lock" = "Включить блокировку SimpleX";
+"Enable SimpleX Lock" = "Включить блокировку Study Messenger";
 
 /* No comment provided by engineer. */
 "Enable TCP keep-alive" = "Включить TCP keep-alive";
@@ -3265,7 +3265,7 @@ servers warning */
 "Get notified when mentioned." = "Уведомления, когда Вас упомянули.";
 
 /* No comment provided by engineer. */
-"Get SimpleX name" = "Зарегистрировать SimpleX имя";
+"Get SimpleX name" = "Зарегистрировать Study Messenger имя";
 
 /* No comment provided by engineer. */
 "Get started" = "Начать";
@@ -3415,7 +3415,7 @@ servers warning */
 "How long?" = "На какой срок?";
 
 /* No comment provided by engineer. */
-"How SimpleX works" = "Как SimpleX работает";
+"How SimpleX works" = "Как Study Messenger работает";
 
 /* No comment provided by engineer. */
 "How to" = "Инфо";
@@ -3565,7 +3565,7 @@ servers warning */
 "Initial role" = "Роль при вступлении";
 
 /* No comment provided by engineer. */
-"Install SimpleX Chat for terminal" = "SimpleX Chat для терминала";
+"Install SimpleX Chat for terminal" = "Study Messenger для терминала";
 
 /* No comment provided by engineer. */
 "Instant" = "Мгновенно";
@@ -3847,7 +3847,7 @@ servers warning */
 "Less traffic on mobile networks." = "Меньше трафик в мобильных сетях.";
 
 /* No comment provided by engineer. */
-"Let people connect to you via name registered with your SimpleX address." = "Позвольте людям соединяться с Вами через имя, зарегистрированное для Вашего SimpleX адреса.";
+"Let people connect to you via name registered with your SimpleX address." = "Позвольте людям соединяться с Вами через имя, зарегистрированное для Вашего Study Messenger адреса.";
 
 /* No comment provided by engineer. */
 "Let people join via name registered with this channel link." = "Позвольте людям вступать через имя, зарегистрированное для ссылки этого канала.";
@@ -3856,7 +3856,7 @@ servers warning */
 "Let someone connect to you" = "Дайте собеседнику Вашу ссылку";
 
 /* email subject */
-"Let's talk in SimpleX Chat" = "Давайте поговорим в SimpleX Chat";
+"Let's talk in SimpleX Chat" = "Let's talk privately";
 
 /* No comment provided by engineer. */
 "Light" = "Светлая";
@@ -4024,7 +4024,7 @@ servers warning */
 "Members can send files and media." = "Члены могут слать файлы и медиа.";
 
 /* No comment provided by engineer. */
-"Members can send SimpleX links." = "Члены группы могут отправлять ссылки SimpleX.";
+"Members can send SimpleX links." = "Члены группы могут отправлять ссылки Study Messenger.";
 
 /* No comment provided by engineer. */
 "Members can send voice messages." = "Члены группы могут отправлять голосовые сообщения.";
@@ -4369,7 +4369,7 @@ servers warning */
 "No" = "Нет";
 
 /* No comment provided by engineer. */
-"No account. No phone. No email. No ID.\nThe most secure encryption." = "Без аккаунта. Без номера. Без email. Без ID.\nСамое безопасное шифрование.";
+"No account. No phone. No email. No ID.\nThe most secure encryption." = "No account, phone number or email.\nEnd-to-end encrypted.";
 
 /* No comment provided by engineer. */
 "No active relays" = "Нет активных релеев";
@@ -4513,7 +4513,7 @@ servers warning */
 "Non-profit governance" = "Некоммерческое управление";
 
 /* No comment provided by engineer. */
-"None of your servers are set to resolve SimpleX names. Configure servers, or use a connection link." = "Ни один из Ваших серверов не настроен для разрешения SimpleX имён. Настройте серверы или используйте ссылку для соединения.";
+"None of your servers are set to resolve SimpleX names. Configure servers, or use a connection link." = "Ни один из Ваших серверов не настроен для разрешения Study Messenger имён. Настройте серверы или используйте ссылку для соединения.";
 
 /* No comment provided by engineer. */
 "Not a better lock on someone else's door. Not a nicer landlord that respects your privacy, but still keeps the record of all visitors. You are not a guest. You are home. No king can enter it - you are sovereign." = "Не более надёжный замок на чужой двери. Не более вежливый хозяин, который уважает вашу частную жизнь, но всё равно ведёт учёт всех посетителей. Вы не гость. Вы у себя дома. Ни один король не войдёт в ваш дом - вы суверенны.";
@@ -4786,10 +4786,10 @@ alert button */
 "Other file errors:\n%@" = "Другие ошибки файлов:\n%@";
 
 /* No comment provided by engineer. */
-"Own a part of SimpleX Chat" = "Станьте совладельцем SimpleX Chat";
+"Own a part of SimpleX Chat" = "Станьте совладельцем Study Messenger";
 
 /* No comment provided by engineer. */
-"Own a part of SimpleX Chat! 🚀" = "Станьте совладельцем SimpleX Chat! 🚀";
+"Own a part of SimpleX Chat! 🚀" = "Станьте совладельцем Study Messenger! 🚀";
 
 /* member role */
 "owner" = "владелец";
@@ -4996,7 +4996,7 @@ alert button */
 "Privacy: for owners and subscribers." = "Конфиденциальность: для владельцев и подписчиков.";
 
 /* No comment provided by engineer. */
-"Private and secure messaging." = "Конфиденциальный и безопасный обмен сообщениями.";
+"Private and secure messaging." = "Messages, flashcards and focus timers for your group.";
 
 /* No comment provided by engineer. */
 "Private filenames" = "Защищённые имена файлов";
@@ -5042,7 +5042,7 @@ alert button */
 
 /* alert message
 alert title */
-"Profile update will be sent to your SimpleX contacts." = "Обновление профиля будет отправлено Вашим SimpleX контактам.";
+"Profile update will be sent to your SimpleX contacts." = "Обновление профиля будет отправлено Вашим Study Messenger контактам.";
 
 /* No comment provided by engineer. */
 "Prohibit audio/video calls." = "Запретить аудио/видео звонки.";
@@ -5075,7 +5075,7 @@ alert title */
 "Prohibit sending files and media." = "Запретить отправлять файлы и медиа.";
 
 /* No comment provided by engineer. */
-"Prohibit sending SimpleX links." = "Запретить отправку ссылок SimpleX.";
+"Prohibit sending SimpleX links." = "Запретить отправку ссылок Study Messenger.";
 
 /* No comment provided by engineer. */
 "Prohibit sending voice messages." = "Запретить отправлять голосовые сообщения.";
@@ -5673,7 +5673,7 @@ chat item action */
 "Save servers?" = "Сохранить серверы?";
 
 /* alert title */
-"Save SimpleX name?" = "Сохранить SimpleX имя?";
+"Save SimpleX name?" = "Сохранить Study Messenger имя?";
 
 /* alert title */
 "Save webpage settings?" = "Сохранить настройки веб-страницы?";
@@ -5745,7 +5745,7 @@ chat item action */
 "Search links" = "Поиск ссылок";
 
 /* No comment provided by engineer. */
-"Search or paste SimpleX link" = "Искать или вставить ссылку SimpleX";
+"Search or paste SimpleX link" = "Искать или вставить ссылку Study Messenger";
 
 /* No comment provided by engineer. */
 "Search videos" = "Поиск видео";
@@ -5862,7 +5862,7 @@ chat item action */
 "Send request without message" = "Отправить запрос без сообщения";
 
 /* No comment provided by engineer. */
-"Send the link via any messenger - it's secure. Ask to paste into SimpleX." = "Отправьте ссылку через любой мессенджер - это безопасно. Попросите вставить её в SimpleX.";
+"Send the link via any messenger - it's secure. Ask to paste into SimpleX." = "Send the link via any messenger - it's secure. Ask them to paste it into the app.";
 
 /* No comment provided by engineer. */
 "Send them from gallery or custom keyboards." = "Отправьте из галереи или из дополнительных клавиатур.";
@@ -6076,7 +6076,7 @@ chat item action */
 "Share address publicly" = "Поделитесь адресом";
 
 /* alert title */
-"Share address with SimpleX contacts?" = "Поделиться адресом с контактами SimpleX?";
+"Share address with SimpleX contacts?" = "Поделиться адресом с контактами Study Messenger?";
 
 /* No comment provided by engineer. */
 "Share channel" = "Поделиться каналом";
@@ -6100,19 +6100,19 @@ chat item action */
 "Share relay address" = "Поделиться адресом релея";
 
 /* No comment provided by engineer. */
-"Share SimpleX address on social media." = "Поделитесь SimpleX адресом в социальных сетях.";
+"Share SimpleX address on social media." = "Поделитесь Study Messenger адресом в социальных сетях.";
 
 /* No comment provided by engineer. */
 "Share this 1-time invite link" = "Поделиться одноразовой ссылкой-приглашением";
 
 /* No comment provided by engineer. */
-"Share to SimpleX" = "Поделиться в SimpleX";
+"Share to SimpleX" = "Поделиться в Study Messenger";
 
 /* No comment provided by engineer. */
 "Share via chat" = "Поделиться в чате";
 
 /* No comment provided by engineer. */
-"Share with SimpleX contacts" = "Поделиться с контактами SimpleX";
+"Share with SimpleX contacts" = "Поделиться с контактами Study Messenger";
 
 /* No comment provided by engineer. */
 "Share your address" = "Поделитесь Вашим адресом";
@@ -6124,7 +6124,7 @@ chat item action */
 "Short link" = "Короткая ссылка";
 
 /* No comment provided by engineer. */
-"Short SimpleX address" = "Короткий адрес SimpleX";
+"Short SimpleX address" = "Короткий адрес Study Messenger";
 
 /* No comment provided by engineer. */
 "Show → on messages sent via private routing." = "Показать → на сообщениях доставленных конфиденциально.";
@@ -6179,25 +6179,25 @@ copied message info */
 "Signing proves you authored this message and can't be denied later." = "Подпись доказывает, что Вы — автор этого сообщения, и это нельзя будет отрицать.";
 
 /* No comment provided by engineer. */
-"SimpleX" = "SimpleX";
+"SimpleX" = "Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX address" = "Адрес SimpleX";
+"SimpleX address" = "Адрес Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX Address" = "Адрес SimpleX";
+"SimpleX Address" = "Адрес Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX address and 1-time links are safe to share via any messenger." = "Адрес SimpleX и одноразовые ссылки безопасно отправлять через любой мессенджер.";
+"SimpleX address and 1-time links are safe to share via any messenger." = "Адрес Study Messenger и одноразовые ссылки безопасно отправлять через любой мессенджер.";
 
 /* No comment provided by engineer. */
-"SimpleX address or 1-time link?" = "Адрес SimpleX или одноразовая ссылка?";
+"SimpleX address or 1-time link?" = "Адрес Study Messenger или одноразовая ссылка?";
 
 /* alert title */
 "SimpleX address settings" = "Настройки автоприёма";
 
 /* simplex link type */
-"SimpleX channel link" = "SimpleX ссылка канала";
+"SimpleX channel link" = "Study Messenger ссылка канала";
 
 /* No comment provided by engineer. */
 "SimpleX Chat and Flux made an agreement to include Flux-operated servers into the app." = "SimpleX Chat и Flux заключили соглашение добавить серверы под управлением Flux в приложение.";
@@ -6206,58 +6206,58 @@ copied message info */
 "SimpleX Chat security was audited by Trail of Bits." = "Безопасность SimpleX Chat была проверена Trail of Bits.";
 
 /* simplex link type */
-"SimpleX contact address" = "SimpleX ссылка-контакт";
+"SimpleX contact address" = "Study Messenger ссылка-контакт";
 
 /* notification */
-"SimpleX encrypted message or connection event" = "SimpleX: зашифрованное сообщение или соединение контакта";
+"SimpleX encrypted message or connection event" = "Study Messenger: зашифрованное сообщение или соединение контакта";
 
 /* simplex link type */
-"SimpleX group link" = "SimpleX ссылка группы";
+"SimpleX group link" = "Study Messenger ссылка группы";
 
 /* chat feature */
-"SimpleX links" = "Ссылки SimpleX";
+"SimpleX links" = "Ссылки Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX links are prohibited." = "Ссылки SimpleX запрещены в этой группе.";
+"SimpleX links are prohibited." = "Ссылки Study Messenger запрещены в этой группе.";
 
 /* No comment provided by engineer. */
-"SimpleX links not allowed" = "Ссылки SimpleX не разрешены";
+"SimpleX links not allowed" = "Ссылки Study Messenger не разрешены";
 
 /* No comment provided by engineer. */
-"SimpleX Lock" = "Блокировка SimpleX";
+"SimpleX Lock" = "Блокировка Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX Lock mode" = "Режим Блокировки SimpleX";
+"SimpleX Lock mode" = "Режим Блокировки Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX Lock not enabled!" = "Блокировка SimpleX не включена!";
+"SimpleX Lock not enabled!" = "Блокировка Study Messenger не включена!";
 
 /* No comment provided by engineer. */
-"SimpleX Lock turned on" = "Блокировка SimpleX включена";
+"SimpleX Lock turned on" = "Блокировка Study Messenger включена";
 
 /* No comment provided by engineer. */
-"SimpleX name" = "SimpleX имя";
+"SimpleX name" = "Study Messenger имя";
 
 /* No comment provided by engineer. */
-"SimpleX name error" = "Ошибка SimpleX имени";
+"SimpleX name error" = "Ошибка Study Messenger имени";
 
 /* alert title */
-"SimpleX name not verified" = "SimpleX имя не проверено";
+"SimpleX name not verified" = "Study Messenger имя не проверено";
 
 /* simplex link type */
-"SimpleX one-time invitation" = "SimpleX одноразовая ссылка";
+"SimpleX one-time invitation" = "Study Messenger одноразовая ссылка";
 
 /* No comment provided by engineer. */
 "SimpleX protocols reviewed by Trail of Bits." = "Аудит SimpleX протоколов от Trail of Bits.";
 
 /* No comment provided by engineer. */
-"SimpleX public names" = "Публичные SimpleX имена";
+"SimpleX public names" = "Публичные Study Messenger имена";
 
 /* No comment provided by engineer. */
-"SimpleX public names (BETA)" = "Публичные SimpleX имена (BETA)";
+"SimpleX public names (BETA)" = "Публичные Study Messenger имена (BETA)";
 
 /* simplex link type */
-"SimpleX relay address" = "Адрес релея SimpleX";
+"SimpleX relay address" = "Адрес релея Study Messenger";
 
 /* No comment provided by engineer. */
 "Simplified incognito mode" = "Упрощённый режим Инкогнито";
@@ -6366,7 +6366,7 @@ report reason */
 "Stop sharing address?" = "Прекратить делиться адресом?";
 
 /* authentication reason */
-"Stop SimpleX" = "Остановить SimpleX";
+"Stop SimpleX" = "Остановить Study Messenger";
 
 /* No comment provided by engineer. */
 "Stopping chat" = "Остановка чата";
@@ -6432,7 +6432,7 @@ report reason */
 "Subscribers can send files and media." = "Подписчики могут отправлять файлы и медиа.";
 
 /* No comment provided by engineer. */
-"Subscribers can send SimpleX links." = "Подписчики могут отправлять ссылки SimpleX.";
+"Subscribers can send SimpleX links." = "Подписчики могут отправлять ссылки Study Messenger.";
 
 /* No comment provided by engineer. */
 "Subscribers can send voice messages." = "Подписчики могут отправлять голосовые сообщения.";
@@ -6457,13 +6457,13 @@ report reason */
 
 /* alert button
 alert title */
-"Support SimpleX" = "Поддержать SimpleX";
+"Support SimpleX" = "Поддержать Study Messenger";
 
 /* No comment provided by engineer. */
-"Support SimpleX and get a badge." = "Поддержите SimpleX и получите значок.";
+"Support SimpleX and get a badge." = "Поддержите Study Messenger и получите значок.";
 
 /* No comment provided by engineer. */
-"Support SimpleX to send larger files that stay available longer" = "Поддержите SimpleX, чтобы отправлять файлы большего размера, которые доступны дольше";
+"Support SimpleX to send larger files that stay available longer" = "Поддержите Study Messenger, чтобы отправлять файлы большего размера, которые доступны дольше";
 
 /* No comment provided by engineer. */
 "Support the project" = "Поддержать проект";
@@ -6584,7 +6584,7 @@ server test failure */
 "Tests failed!" = "Ошибка тестов!";
 
 /* No comment provided by engineer. */
-"Thank you for installing SimpleX Chat!" = "Спасибо, что установили SimpleX Chat!";
+"Thank you for installing SimpleX Chat!" = "Спасибо, что установили Study Messenger!";
 
 /* No comment provided by engineer. */
 "Thanks to the users – [contribute via Weblate](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)!" = "Благодаря пользователям – [добавьте переводы через Weblate](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)!";
@@ -6653,7 +6653,7 @@ server test failure */
 "The code you scanned is not a badge code." = "Отсканированный код не является кодом значка.";
 
 /* No comment provided by engineer. */
-"The code you scanned is not a SimpleX link QR code." = "Этот QR-код не является SimpleX-ccылкой.";
+"The code you scanned is not a SimpleX link QR code." = "Этот QR-код не является Study Messenger-ccылкой.";
 
 /* conn error description */
 "The connection reached the limit of undelivered messages" = "Соединение достигло лимита недоставленных сообщений";
@@ -6674,7 +6674,7 @@ server test failure */
 "The encryption is working and the new encryption agreement is not required. It may result in connection errors!" = "Шифрование работает, и новое соглашение не требуется. Это может привести к ошибкам соединения!";
 
 /* No comment provided by engineer. */
-"The first network where you own\nyour contacts and groups." = "Первая сеть, в которой Вы владеете\nсвоими контактами и группами.";
+"The first network where you own\nyour contacts and groups." = "End-to-end encrypted. No phone number, no email, no account.";
 
 /* No comment provided by engineer. */
 "The hash of the previous message is different." = "Хэш предыдущего сообщения отличается.";
@@ -6728,16 +6728,16 @@ server test failure */
 "The servers for new files of your current chat profile **%@**." = "Серверы для новых файлов Вашего текущего профиля **%@**.";
 
 /* alert message */
-"The SimpleX name @%@ is registered without SimpleX address. Add your SimpleX address to the name via the registration page." = "SimpleX имя @%@ зарегистрировано без SimpleX адреса. Добавьте Ваш SimpleX адрес к имени на странице регистрации.";
+"The SimpleX name @%@ is registered without SimpleX address. Add your SimpleX address to the name via the registration page." = "Study Messenger имя @%@ зарегистрировано без Study Messenger адреса. Добавьте Ваш Study Messenger адрес к имени на странице регистрации.";
 
 /* alert message */
-"The SimpleX name #%@ is registered without channel link. Add channel link to the name via the registration page." = "SimpleX имя #%@ зарегистрировано без ссылки канала. Добавьте ссылку канала к имени на странице регистрации.";
+"The SimpleX name #%@ is registered without channel link. Add channel link to the name via the registration page." = "Study Messenger имя #%@ зарегистрировано без ссылки канала. Добавьте ссылку канала к имени на странице регистрации.";
 
 /* No comment provided by engineer. */
-"The SimpleX name %@ is registered, but it has no valid link." = "SimpleX имя %@ зарегистрировано, но не имеет действительной ссылки.";
+"The SimpleX name %@ is registered, but it has no valid link." = "Study Messenger имя %@ зарегистрировано, но не имеет действительной ссылки.";
 
 /* No comment provided by engineer. */
-"The SimpleX name %@ is registered, but not added to profile. If you registered it, please add it to your address or channel profile." = "SimpleX имя %@ зарегистрировано, но не добавлено в профиль. Если Вы его зарегистрировали, пожалуйста, добавьте его в профиль Вашего адреса или канала.";
+"The SimpleX name %@ is registered, but not added to profile. If you registered it, please add it to your address or channel profile." = "Study Messenger имя %@ зарегистрировано, но не добавлено в профиль. Если Вы его зарегистрировали, пожалуйста, добавьте его в профиль Вашего адреса или канала.";
 
 /* alert message */
 "The store could not be reached." = "Не удалось связаться с магазином.";
@@ -6749,7 +6749,7 @@ server test failure */
 "The store did not confirm this purchase." = "Магазин не подтвердил эту покупку.";
 
 /* No comment provided by engineer. */
-"The text you pasted is not a SimpleX link." = "Вставленный текст не является SimpleX-ссылкой.";
+"The text you pasted is not a SimpleX link." = "Вставленный текст не является Study Messenger-ссылкой.";
 
 /* No comment provided by engineer. */
 "The uploaded database archive will be permanently removed from the servers." = "Загруженный архив базы данных будет навсегда удалён с серверов.";
@@ -6761,7 +6761,7 @@ server test failure */
 "Then we moved online, and every platform asked for a piece of you - your name, your number, your friends. We accepted that the price of talking to others is letting someone know who we talk to. Every generation, people and tech, had it this way - telephone, email, messengers, social media. It seemed the only way possible." = "Потом мы вышли в интернет, и каждая платформа попросила частичку вас - ваше имя, ваш номер, ваших друзей. Мы смирились с тем, что за возможность общаться приходится отдавать информацию о том, с кем мы общаемся. Каждое поколение людей и технологий жило так - телефон, электронная почта, мессенджеры, социальные сети. Казалось, что другого пути нет.";
 
 /* No comment provided by engineer. */
-"There is another way. A network with no phone numbers. No usernames. No accounts. No user identities of any kind. A network that connects people and carries encrypted messages without knowing who is connected." = "Другой путь есть. Сеть без номеров телефонов. Без имён пользователей. Без аккаунтов. Без каких-либо идентификаторов пользователей. Сеть, которая соединяет людей и передаёт зашифрованные сообщения, не зная, кто с кем связан.";
+"There is another way. A network with no phone numbers. No usernames. No accounts. No user identities of any kind. A network that connects people and carries encrypted messages without knowing who is connected." = "This app uses the open SimpleX network and its encryption, unchanged. You can talk to people who use the SimpleX Chat app too.";
 
 /* No comment provided by engineer. */
 "These conditions will also apply for: **%@**." = "Эти условия также будут применены к: **%@**.";
@@ -6867,7 +6867,7 @@ alert subtitle */
 "This setting applies to messages in your current chat profile **%@**." = "Эта настройка применяется к сообщениям в Вашем текущем профиле чата **%@**.";
 
 /* No comment provided by engineer. */
-"This SimpleX name is not registered. Please check the name." = "Это SimpleX имя не зарегистрировано. Пожалуйста, проверьте имя.";
+"This SimpleX name is not registered. Please check the name." = "Это Study Messenger имя не зарегистрировано. Пожалуйста, проверьте имя.";
 
 /* No comment provided by engineer. */
 "Time to disappear is set only for new contacts." = "Время удаления устанавливается только для новых контактов.";
@@ -6897,13 +6897,13 @@ alert subtitle */
 "To protect timezone, image/voice files use UTC." = "Чтобы защитить Ваш часовой пояс, файлы картинок и голосовых сообщений используют UTC.";
 
 /* No comment provided by engineer. */
-"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "Чтобы защитить Вашу информацию, включите блокировку SimpleX Chat.\nВам будет нужно пройти аутентификацию для включения блокировки.";
+"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "Чтобы защитить Вашу информацию, включите блокировку Study Messenger.\nВам будет нужно пройти аутентификацию для включения блокировки.";
 
 /* No comment provided by engineer. */
 "To protect your IP address, private routing uses your SMP servers to deliver messages." = "Чтобы защитить Ваш IP-адрес, приложение использует Ваши SMP-серверы для конфиденциальной доставки сообщений.";
 
 /* No comment provided by engineer. */
-"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "Чтобы защитить Вашу конфиденциальность, SimpleX использует разные ID для каждого Вашего контакта.";
+"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "Чтобы защитить Вашу конфиденциальность, Study Messenger использует разные ID для каждого Вашего контакта.";
 
 /* No comment provided by engineer. */
 "To prove to a contact or a server that you have a badge, the app generates a new proof that reveals only the badge type and the expiry date, rounded to a week." = "Чтобы доказать контакту или серверу, что у Вас есть значок, приложение создаёт новое доказательство, которое раскрывает только тип значка и срок действия, округлённый до недели.";
@@ -7282,7 +7282,7 @@ alert title */
 "Verify security code" = "Подтвердить код безопасности";
 
 /* No comment provided by engineer. */
-"Verify SimpleX names" = "Проверять SimpleX имена";
+"Verify SimpleX names" = "Проверять Study Messenger имена";
 
 /* relay hostname */
 "via %@" = "через %@";
@@ -7450,7 +7450,7 @@ alert title */
 "When you share an incognito profile with somebody, this profile will be used for the groups they invite you to." = "Когда Вы соединены с контактом инкогнито, тот же самый профиль инкогнито будет использоваться для групп с этим контактом.";
 
 /* No comment provided by engineer. */
-"Why SimpleX is built." = "Зачем создан SimpleX.";
+"Why SimpleX is built." = "How your privacy works";
 
 /* No comment provided by engineer. */
 "WiFi" = "WiFi";
@@ -7606,7 +7606,7 @@ alert title */
 "You can hide or mute a user profile - swipe it to the right." = "Вы можете скрыть профиль или выключить уведомления - потяните его вправо.";
 
 /* No comment provided by engineer. */
-"You can make it visible to your SimpleX contacts via Settings." = "Вы можете сделать его видимым для ваших контактов в SimpleX через Настройки.";
+"You can make it visible to your SimpleX contacts via Settings." = "Вы можете сделать его видимым для ваших контактов в Study Messenger через Настройки.";
 
 /* notification body */
 "You can now chat with %@" = "Вы теперь можете общаться с %@";
@@ -7636,10 +7636,10 @@ alert title */
 "You can still view conversation with %@ in the list of chats." = "Вы по-прежнему можете просмотреть разговор с %@ в списке чатов.";
 
 /* alert message */
-"You can support SimpleX later in Settings." = "Вы можете поддержать SimpleX позже в Настройках.";
+"You can support SimpleX later in Settings." = "Вы можете поддержать Study Messenger позже в Настройках.";
 
 /* No comment provided by engineer. */
-"You can turn on SimpleX Lock via Settings." = "Вы можете включить Блокировку SimpleX через Настройки.";
+"You can turn on SimpleX Lock via Settings." = "Вы можете включить Блокировку Study Messenger через Настройки.";
 
 /* No comment provided by engineer. */
 "You can use markdown to format messages:" = "Вы можете форматировать сообщения:";
@@ -7912,10 +7912,10 @@ alert title */
 "Your settings" = "Настройки";
 
 /* No comment provided by engineer. */
-"Your SimpleX address" = "Ваш адрес SimpleX";
+"Your SimpleX address" = "Ваш адрес Study Messenger";
 
 /* No comment provided by engineer. */
-"Your SimpleX name" = "Ваше SimpleX имя";
+"Your SimpleX name" = "Ваше Study Messenger имя";
 
 /* alert title */
 "Your subscription ended" = "Ваша подписка закончилась";

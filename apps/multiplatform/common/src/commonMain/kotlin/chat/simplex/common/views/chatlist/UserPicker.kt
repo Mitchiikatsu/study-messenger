@@ -455,7 +455,7 @@ fun UserProfilePickerItem(
           ) {
             Text(
               unreadCountStr(unreadCount),
-              color = Color.White,
+              color = MaterialTheme.colors.onPrimary,
               fontSize = 10.sp,
               modifier = Modifier
                 .background(if (u.showNtfs) MaterialTheme.colors.primaryVariant else MaterialTheme.colors.secondary, shape = CircleShape)
@@ -664,7 +664,7 @@ fun HostDisconnectButton(onClick: (() -> Unit)?) {
 fun BoxScope.userUnreadBadge(unreadCount: Int, userMuted: Boolean, hasPadding: Boolean) {
   Text(
     if (unreadCount > 0) unreadCountStr(unreadCount) else "",
-    color = Color.White,
+    color = MaterialTheme.colors.onPrimary,
     fontSize = 10.sp,
     style = TextStyle(textAlign = TextAlign.Center),
     modifier = Modifier

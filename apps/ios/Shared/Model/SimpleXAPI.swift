@@ -2434,6 +2434,7 @@ func startChat(refreshInvitations: Bool = true, onboarding: Bool = false) throws
     }
     ChatReceiver.shared.start()
     m.chatRunning = true
+    useStudyServers() // STUDY
     chatLastStartGroupDefault.set(Date.now)
     Task { await BadgeStore.shared.presentUnfinished() }
     if shouldDeleteDatabaseBackupsDefault.get() {
@@ -2549,6 +2550,7 @@ private func getUserChatDataAsync(keepingChatId: String?) async throws {
             tm.activeFilter = nil
             tm.userTags = tags
             tm.updateChatTags(m.chats)
+            if m.chatRunning == true { useStudyServers() } // STUDY
         }
         await loadBadgeStateAsync(userId)
     } else {
@@ -2713,6 +2715,7 @@ func processReceivedMsg(_ res: ChatEvent) async {
             await MainActor.run {
                 if active(user) {
                     m.addChatItem(cInfo, cItem)
+                    StudyStore.shared.onItems(cInfo, [cItem]) // STUDY
                     if cItem.isActiveReport {
                         m.increaseGroupReportsCounter(cInfo.id)
                     }

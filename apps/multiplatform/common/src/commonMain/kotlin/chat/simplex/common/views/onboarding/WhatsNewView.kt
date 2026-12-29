@@ -1095,7 +1095,7 @@ fun setLastVersionDefault(m: ChatModel) {
 fun shouldShowWhatsNew(m: ChatModel): Boolean {
   val v = m.controller.appPrefs.whatsNewVersion.get()
   setLastVersionDefault(m)
-  return v != lastVersion
+  return false && v != lastVersion // STUDY: upstream's news is not shown in this app
 }
 
 val WEFUNDER_URL = "https://wefunder.com/simplex.chat?utm_source=$APP_UTM_SOURCE"
@@ -1136,6 +1136,7 @@ else
 // Google Play policy restricts promoting investments, so Play builds only show it in the US
 @Composable
 fun crowdfundingAvailable(): Boolean {
+  if (true) return false // STUDY: upstream's fundraising is not shown in this app
   if (!platform.androidIsPlayStoreBuild) return true
   if (androidPlayStoreCountry.value == null) {
     LaunchedEffect(Unit) {

@@ -41,10 +41,10 @@
 "**e2e encrypted** video call" = "**uçtan uca şifrelenmiş** görüntülü arama";
 
 /* No comment provided by engineer. */
-"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**Daha gizli**: her 20 dakikada yeni mesajlar için kontrol et. Cihaz jetonu SimpleX Chat sunucusuyla paylaşılacak, ama ne kadar kişi veya mesaja sahip olduğun paylaşılmayacak.";
+"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**Daha gizli**: her 20 dakikada yeni mesajlar için kontrol et. Cihaz jetonu Study Messenger sunucusuyla paylaşılacak, ama ne kadar kişi veya mesaja sahip olduğun paylaşılmayacak.";
 
 /* No comment provided by engineer. */
-"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**En gizli**: SimpleX Chat bildirim sunucusunu kullanma, arkaplanda mesajları periyodik olarak kontrol edin (uygulamayı ne sıklıkta kullandığınıza bağlıdır).";
+"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**En gizli**: Study Messenger bildirim sunucusunu kullanma, arkaplanda mesajları periyodik olarak kontrol edin (uygulamayı ne sıklıkta kullandığınıza bağlıdır).";
 
 /* No comment provided by engineer. */
 "**Please note**: using the same database on two devices will break the decryption of messages from your connections, as a security protection." = "**Lütfen dikkat**: Aynı veritabanını iki cihazda kullanmak, güvenlik koruması olarak bağlantılarınızdaki mesajların şifresinin çözülmesini engelleyecektir.";
@@ -53,7 +53,7 @@
 "**Please note**: you will NOT be able to recover or change passphrase if you lose it." = "**Lütfen aklınızda bulunsun**: eğer parolanızı kaybederseniz parolanızı değiştirme veya geri kurtarma ihtimaliniz YOKTUR.";
 
 /* No comment provided by engineer. */
-"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**Önerilen**: cihaz tokeni ve bildirimler SimpleX Chat bildirim sunucularına gönderilir, ama mesajın içeriği, boyutu veya kimden geldiği gönderilmez.";
+"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**Önerilen**: cihaz tokeni ve bildirimler Study Messenger bildirim sunucularına gönderilir, ama mesajın içeriği, boyutu veya kimden geldiği gönderilmez.";
 
 /* No comment provided by engineer. */
 "**Scan / Paste link**: to connect via a link you received." = "edindiğiniz bağlantı aracılığıyla bağlanmak için **Linki tarayın/yapıştırın**.";
@@ -316,7 +316,7 @@ channel relay bar */
 "`a + b`" = "\\`a + b`";
 
 /* email text */
-"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>Merhaba!</p>\n<p><a href=\"%@\">SimpleX Chat ile bana bağlanın</a></p>";
+"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>Merhaba!</p>\n<p><a href=\"%@\">Study Messenger ile bana bağlanın</a></p>";
 
 /* No comment provided by engineer. */
 "~strike~" = "\\~çizik~";
@@ -403,7 +403,7 @@ time interval */
 "About operators" = "Operatörler hakkında";
 
 /* No comment provided by engineer. */
-"About SimpleX Chat" = "SimpleX Chat hakkında";
+"About SimpleX Chat" = "Study Messenger hakkında";
 
 /* No comment provided by engineer. */
 "above, then choose:" = "yukarı çıkın, ardından seçin:";
@@ -665,7 +665,7 @@ swipe action */
 "Allow to send files and media." = "Dosya ve medya göndermeye izin ver.";
 
 /* No comment provided by engineer. */
-"Allow to send SimpleX links." = "SimpleX bağlantıları göndilmesine izin ver.";
+"Allow to send SimpleX links." = "Study Messenger bağlantıları göndilmesine izin ver.";
 
 /* No comment provided by engineer. */
 "Allow to send voice messages." = "Sesli mesaj göndermeye izin ver.";
@@ -1149,7 +1149,7 @@ set passcode view */
 "changing address…" = "adres değiştiriliyor…";
 
 /* No comment provided by engineer. */
-"Channel SimpleX name" = "Kanal SimpleX adı";
+"Channel SimpleX name" = "Kanal Study Messenger adı";
 
 /* ledger entry field */
 "Charge ID" = "Tahsilat kimliği";
@@ -1388,7 +1388,7 @@ server test step */
 "Connect to desktop" = "Bilgisayara bağlan";
 
 /* No comment provided by engineer. */
-"connect to SimpleX Chat developers." = "SimpleX Chat geliştiricilerine bağlan.";
+"connect to SimpleX Chat developers." = "Study Messenger geliştiricilerine bağlan.";
 
 /* No comment provided by engineer. */
 "Connect to your friends faster." = "Arkadaşlarınıza daha hızlı bağlanın.";
@@ -1397,7 +1397,7 @@ server test step */
 "Connect to yourself?\nThis is your own one-time link!" = "Kendine mi bağlanacaksın?\nBu senin kendi tek kullanımlık bağlantın!";
 
 /* new chat sheet title */
-"Connect to yourself?\nThis is your own SimpleX address!" = "Kendine mi bağlanacaksın?\nBu senin kendi SimpleX adresin!";
+"Connect to yourself?\nThis is your own SimpleX address!" = "Kendine mi bağlanacaksın?\nBu senin kendi Study Messenger adresin!";
 
 /* new chat sheet title */
 "Connect via contact address" = "Kişi adresi aracılığıyla bağlan";
@@ -1562,7 +1562,7 @@ server test step */
 "contact should accept…" = "kişi kabul etmeli…";
 
 /* No comment provided by engineer. */
-"Contact SimpleX team" = "SimpleX ekibiyle iletişime geç";
+"Contact SimpleX team" = "Study Messenger ekibiyle iletişime geç";
 
 /* No comment provided by engineer. */
 "Contact will be deleted - this cannot be undone!" = "Kişiler silinecek - bu geri alınamaz !";
@@ -1640,7 +1640,7 @@ server test step */
 "Create queue" = "Sıra oluştur";
 
 /* No comment provided by engineer. */
-"Create SimpleX address" = "SimpleX adresi oluştur";
+"Create SimpleX address" = "Study Messenger adresi oluştur";
 
 /* No comment provided by engineer. */
 "Create your address" = "Adresinizi oluşturun";
@@ -1994,10 +1994,10 @@ alert button */
 "Device" = "Cihaz";
 
 /* No comment provided by engineer. */
-"Device authentication is disabled. Turning off SimpleX Lock." = "Cihaz kimlik doğrulaması devre dışı. SimpleX Kilidi kapatılıyor.";
+"Device authentication is disabled. Turning off SimpleX Lock." = "Cihaz kimlik doğrulaması devre dışı. Study Messenger Kilidi kapatılıyor.";
 
 /* No comment provided by engineer. */
-"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "Cihaz kimlik doğrulaması etkin değil. Cihaz kimlik doğrulamasını etkinleştirdikten sonra SimpleX Kilidini Ayarlar üzerinden açabilirsiniz.";
+"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "Cihaz kimlik doğrulaması etkin değil. Cihaz kimlik doğrulamasını etkinleştirdikten sonra Study Messenger Kilidini Ayarlar üzerinden açabilirsiniz.";
 
 /* No comment provided by engineer. */
 "different migration in the app/database: %@ / %@" = "uygulamada/veritabanında farklı geçiş: %@ / %@";
@@ -2030,7 +2030,7 @@ alert button */
 "Disable for all" = "Herkes için devre dışı bırak";
 
 /* authentication reason */
-"Disable SimpleX Lock" = "SimpleX Kilidini devre dışı bırak";
+"Disable SimpleX Lock" = "Study Messenger Kilidini devre dışı bırak";
 
 /* No comment provided by engineer. */
 "disabled" = "devre dışı";
@@ -2087,7 +2087,7 @@ alert button */
 "Do NOT use private routing." = "Gizli yönlendirmeyi KULLANMA.";
 
 /* No comment provided by engineer. */
-"Do NOT use SimpleX for emergency calls." = "Acil aramalar için SimpleX'i KULLANMAYIN.";
+"Do NOT use SimpleX for emergency calls." = "Acil aramalar için Study Messenger'i KULLANMAYIN.";
 
 /* No comment provided by engineer. */
 "Documents:" = "Belgeler:";
@@ -2208,7 +2208,7 @@ chat item action */
 "Enable self-destruct passcode" = "Kendini imha şifresini etkinleştir";
 
 /* authentication reason */
-"Enable SimpleX Lock" = "SimpleX Kilidini etkinleştir";
+"Enable SimpleX Lock" = "Study Messenger Kilidini etkinleştir";
 
 /* No comment provided by engineer. */
 "Enable TCP keep-alive" = "TCP canlı tutmayı etkinleştir";
@@ -2879,7 +2879,7 @@ servers warning */
 "Get notified when mentioned." = "Bahsedildiğinde bildirim alın.";
 
 /* No comment provided by engineer. */
-"Get SimpleX name" = "SimpleX adı ekle";
+"Get SimpleX name" = "Study Messenger adı ekle";
 
 /* No comment provided by engineer. */
 "GIFs and stickers" = "GİFler ve çıkartmalar";
@@ -3017,7 +3017,7 @@ servers warning */
 "How long?" = "Ne kadar süre?";
 
 /* No comment provided by engineer. */
-"How SimpleX works" = "SimpleX nasıl çalışır";
+"How SimpleX works" = "Study Messenger nasıl çalışır";
 
 /* No comment provided by engineer. */
 "How to" = "Nasıl yapılır";
@@ -3158,7 +3158,7 @@ servers warning */
 "Initial role" = "Başlangıç rolü";
 
 /* No comment provided by engineer. */
-"Install SimpleX Chat for terminal" = "Terminal için SimpleX Chat'i indir";
+"Install SimpleX Chat for terminal" = "Terminal için Study Messenger'i indir";
 
 /* No comment provided by engineer. */
 "Instant" = "Anında";
@@ -3416,13 +3416,13 @@ servers warning */
 "Less traffic on mobile networks." = "Mobil ağlarda daha az trafik.";
 
 /* No comment provided by engineer. */
-"Let people connect to you via name registered with your SimpleX address." = "İnsanların SimpleX adresinize kayıtlı ad üzerinden size bağlanmasına izin verin.";
+"Let people connect to you via name registered with your SimpleX address." = "İnsanların Study Messenger adresinize kayıtlı ad üzerinden size bağlanmasına izin verin.";
 
 /* No comment provided by engineer. */
 "Let people join via name registered with this channel link." = "İnsanların bu kanal bağlantısıyla kayıtlı ad üzerinden katılmasına izin verin.";
 
 /* email subject */
-"Let's talk in SimpleX Chat" = "Hadi SimpleX Chat'te konuşalım";
+"Let's talk in SimpleX Chat" = "Let's talk privately";
 
 /* No comment provided by engineer. */
 "Light" = "Açık";
@@ -3572,7 +3572,7 @@ servers warning */
 "Members can send files and media." = "Grup üyeleri dosyalar ve medya gönderebilir.";
 
 /* No comment provided by engineer. */
-"Members can send SimpleX links." = "Grup üyeleri SimpleX bağlantıları gönderebilir.";
+"Members can send SimpleX links." = "Grup üyeleri Study Messenger bağlantıları gönderebilir.";
 
 /* No comment provided by engineer. */
 "Members can send voice messages." = "Grup üyeleri sesli mesajlar gönderebilir.";
@@ -3995,7 +3995,7 @@ servers warning */
 "Nobody can link two different proofs to each other or to the purchase." = "Hiç kimse iki farklı kanıtı birbirine veya satın alıma bağlayamaz.";
 
 /* No comment provided by engineer. */
-"None of your servers are set to resolve SimpleX names. Configure servers, or use a connection link." = "Sunucularınızın hiçbiri SimpleX adlarını çözümleyecek şekilde ayarlanmamış. Sunucuları yapılandırın veya bir bağlantı linki kullanın.";
+"None of your servers are set to resolve SimpleX names. Configure servers, or use a connection link." = "Sunucularınızın hiçbiri Study Messenger adlarını çözümleyecek şekilde ayarlanmamış. Sunucuları yapılandırın veya bir bağlantı linki kullanın.";
 
 /* No comment provided by engineer. */
 "Not available" = "Mevcut değil";
@@ -4235,10 +4235,10 @@ alert button */
 "Other file errors:\n%@" = "Diğer dosya hataları:\n%@";
 
 /* No comment provided by engineer. */
-"Own a part of SimpleX Chat" = "SimpleX Chat'in bir parçasına sahip olun";
+"Own a part of SimpleX Chat" = "Study Messenger'in bir parçasına sahip olun";
 
 /* No comment provided by engineer. */
-"Own a part of SimpleX Chat! 🚀" = "SimpleX Chat'in bir parçasına sahip olun! 🚀";
+"Own a part of SimpleX Chat! 🚀" = "Study Messenger'in bir parçasına sahip olun! 🚀";
 
 /* member role */
 "owner" = "sahip";
@@ -4490,7 +4490,7 @@ alert button */
 "Prohibit sending files and media." = "Dosyalar ve medya gönderimlerini yasakla.";
 
 /* No comment provided by engineer. */
-"Prohibit sending SimpleX links." = "SimpleX bağlantısı gönderimini yasakla.";
+"Prohibit sending SimpleX links." = "Study Messenger bağlantısı gönderimini yasakla.";
 
 /* No comment provided by engineer. */
 "Prohibit sending voice messages." = "Sesli mesajların gönderimini yasakla.";
@@ -5010,7 +5010,7 @@ chat item action */
 "Save servers?" = "Sunucular kaydedilsin mi?";
 
 /* alert title */
-"Save SimpleX name?" = "SimpleX adı kaydedilsin mi?";
+"Save SimpleX name?" = "Study Messenger adı kaydedilsin mi?";
 
 /* No comment provided by engineer. */
 "Save welcome message?" = "Hoşgeldin mesajı kaydedilsin mi?";
@@ -5070,7 +5070,7 @@ chat item action */
 "Search bar accepts invitation links." = "Arama çubuğu davet bağlantılarını kabul eder.";
 
 /* No comment provided by engineer. */
-"Search or paste SimpleX link" = "Ara veya SimpleX bağlantısını yapıştır";
+"Search or paste SimpleX link" = "Ara veya Study Messenger bağlantısını yapıştır";
 
 /* network option */
 "sec" = "sn";
@@ -5389,13 +5389,13 @@ chat item action */
 "Share profile" = "Profil paylaş";
 
 /* No comment provided by engineer. */
-"Share SimpleX address on social media." = "SimpleX adresini sosyal medyada paylaşın.";
+"Share SimpleX address on social media." = "Study Messenger adresini sosyal medyada paylaşın.";
 
 /* No comment provided by engineer. */
 "Share this 1-time invite link" = "Bu tek kullanımlık bağlantı davetini paylaş";
 
 /* No comment provided by engineer. */
-"Share to SimpleX" = "SimpleX ile paylaş";
+"Share to SimpleX" = "Study Messenger ile paylaş";
 
 /* No comment provided by engineer. */
 "Share your address" = "Adresini paylaş";
@@ -5407,7 +5407,7 @@ chat item action */
 "Short link" = "Kısa bağlantı";
 
 /* No comment provided by engineer. */
-"Short SimpleX address" = "Kısa SimpleX adresi";
+"Short SimpleX address" = "Kısa Study Messenger adresi";
 
 /* No comment provided by engineer. */
 "Show → on messages sent via private routing." = "Gizli yönlendirme yoluyla gönderilen mesajlarda → işaretini göster.";
@@ -5440,25 +5440,25 @@ chat item action */
 "shown on your profile" = "profilinizde gösterilir";
 
 /* No comment provided by engineer. */
-"SimpleX" = "SimpleX";
+"SimpleX" = "Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX address" = "SimpleX adresi";
+"SimpleX address" = "Study Messenger adresi";
 
 /* No comment provided by engineer. */
-"SimpleX Address" = "SimpleX Adresi";
+"SimpleX Address" = "Study Messenger Adresi";
 
 /* No comment provided by engineer. */
-"SimpleX address and 1-time links are safe to share via any messenger." = "SimpleX adresi ve 1 defaya mahsus bağlantılar, herhangi bir mesajlaşma uygulaması aracılığıyla paylaşmak için güvenlidir.";
+"SimpleX address and 1-time links are safe to share via any messenger." = "Study Messenger adresi ve 1 defaya mahsus bağlantılar, herhangi bir mesajlaşma uygulaması aracılığıyla paylaşmak için güvenlidir.";
 
 /* No comment provided by engineer. */
-"SimpleX address or 1-time link?" = "SimpleX adresi mi yoksa 1 defaya mahsus bağlantı mı?";
+"SimpleX address or 1-time link?" = "Study Messenger adresi mi yoksa 1 defaya mahsus bağlantı mı?";
 
 /* alert title */
 "SimpleX address settings" = "Ayarları otomatik olarak kabul et";
 
 /* simplex link type */
-"SimpleX channel link" = "SimpleX kanal bağlantısı";
+"SimpleX channel link" = "Study Messenger kanal bağlantısı";
 
 /* No comment provided by engineer. */
 "SimpleX Chat and Flux made an agreement to include Flux-operated servers into the app." = "SimpleX Chat ve Flux, Flux tarafından işletilen sunucuları uygulamaya dahil etmek için bir anlaşma yaptı.";
@@ -5467,52 +5467,52 @@ chat item action */
 "SimpleX Chat security was audited by Trail of Bits." = "SimpleX Chat güvenliği Trails of Bits tarafından denetlenmiştir.";
 
 /* simplex link type */
-"SimpleX contact address" = "SimpleX kişi adresi";
+"SimpleX contact address" = "Study Messenger kişi adresi";
 
 /* notification */
-"SimpleX encrypted message or connection event" = "SimpleX şifrelenmiş mesaj veya bağlantı etkinliği";
+"SimpleX encrypted message or connection event" = "Study Messenger şifrelenmiş mesaj veya bağlantı etkinliği";
 
 /* simplex link type */
-"SimpleX group link" = "SimpleX grup bağlantısı";
+"SimpleX group link" = "Study Messenger grup bağlantısı";
 
 /* chat feature */
-"SimpleX links" = "SimpleX bağlantıları";
+"SimpleX links" = "Study Messenger bağlantıları";
 
 /* No comment provided by engineer. */
-"SimpleX links are prohibited." = "SimpleX bağlantıları bu grupta yasaklandı.";
+"SimpleX links are prohibited." = "Study Messenger bağlantıları bu grupta yasaklandı.";
 
 /* No comment provided by engineer. */
-"SimpleX links not allowed" = "SimpleX bağlantılarına izin verilmiyor";
+"SimpleX links not allowed" = "Study Messenger bağlantılarına izin verilmiyor";
 
 /* No comment provided by engineer. */
-"SimpleX Lock" = "SimpleX Kilidi";
+"SimpleX Lock" = "Study Messenger Kilidi";
 
 /* No comment provided by engineer. */
-"SimpleX Lock mode" = "SimpleX Kilidi modu";
+"SimpleX Lock mode" = "Study Messenger Kilidi modu";
 
 /* No comment provided by engineer. */
-"SimpleX Lock not enabled!" = "SimpleX Kilidi etkinleştirilmedi!";
+"SimpleX Lock not enabled!" = "Study Messenger Kilidi etkinleştirilmedi!";
 
 /* No comment provided by engineer. */
-"SimpleX Lock turned on" = "SimpleX Kilidi açıldı";
+"SimpleX Lock turned on" = "Study Messenger Kilidi açıldı";
 
 /* No comment provided by engineer. */
-"SimpleX name" = "SimpleX adı";
+"SimpleX name" = "Study Messenger adı";
 
 /* No comment provided by engineer. */
-"SimpleX name error" = "SimpleX ad hatası";
+"SimpleX name error" = "Study Messenger ad hatası";
 
 /* alert title */
-"SimpleX name not verified" = "SimpleX adı doğrulanmadı";
+"SimpleX name not verified" = "Study Messenger adı doğrulanmadı";
 
 /* simplex link type */
-"SimpleX one-time invitation" = "SimpleX tek kullanımlık davet";
+"SimpleX one-time invitation" = "Study Messenger tek kullanımlık davet";
 
 /* No comment provided by engineer. */
 "SimpleX protocols reviewed by Trail of Bits." = "SimpleX protokolleri Trail of Bits tarafından incelenmiştir.";
 
 /* No comment provided by engineer. */
-"SimpleX public names" = "Herkese açık SimpleX adları";
+"SimpleX public names" = "Herkese açık Study Messenger adları";
 
 /* No comment provided by engineer. */
 "Simplified incognito mode" = "Basitleştirilmiş gizli mod";
@@ -5621,7 +5621,7 @@ report reason */
 "Stop sharing address?" = "Adresi paylaşmak durdurulsun mu?";
 
 /* authentication reason */
-"Stop SimpleX" = "SimpleX'i durdur";
+"Stop SimpleX" = "Study Messenger'i durdur";
 
 /* No comment provided by engineer. */
 "Stopping chat" = "Sohbeti durdurma";
@@ -5667,13 +5667,13 @@ report reason */
 
 /* alert button
 alert title */
-"Support SimpleX" = "SimpleX'i destekle";
+"Support SimpleX" = "Study Messenger'i destekle";
 
 /* No comment provided by engineer. */
-"Support SimpleX and get a badge." = "SimpleX'i destekleyin ve bir rozet alın.";
+"Support SimpleX and get a badge." = "Study Messenger'i destekleyin ve bir rozet alın.";
 
 /* No comment provided by engineer. */
-"Support SimpleX to send larger files that stay available longer" = "Daha uzun süre erişilebilir kalan daha büyük dosyalar göndermek için SimpleX'i destekleyin";
+"Support SimpleX to send larger files that stay available longer" = "Daha uzun süre erişilebilir kalan daha büyük dosyalar göndermek için Study Messenger'i destekleyin";
 
 /* badge type */
 "Supporter" = "Destekçi";
@@ -5779,7 +5779,7 @@ server test failure */
 "Tests failed!" = "Testler başarısız oldu!";
 
 /* No comment provided by engineer. */
-"Thank you for installing SimpleX Chat!" = "SimpleX Chat'i indirdiğin için teşekkürler!";
+"Thank you for installing SimpleX Chat!" = "Study Messenger'i indirdiğin için teşekkürler!";
 
 /* No comment provided by engineer. */
 "Thanks to the users – [contribute via Weblate](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)!" = "Kullanıcılar için teşekkürler - [Weblate aracılığıyla katkıda bulun](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)!";
@@ -5845,7 +5845,7 @@ server test failure */
 "The code you scanned is not a badge code." = "Taradığınız kod bir rozet kodu değil.";
 
 /* No comment provided by engineer. */
-"The code you scanned is not a SimpleX link QR code." = "Taradığınız kod bir SimpleX bağlantı QR kodu değildir.";
+"The code you scanned is not a SimpleX link QR code." = "Taradığınız kod bir Study Messenger bağlantı QR kodu değildir.";
 
 /* No comment provided by engineer. */
 "The connection reached the limit of undelivered messages, your contact may be offline." = "Bağlantı, teslim edilmemiş mesajlar limitine ulaştı, kişiniz çevrimdışı olabilir.";
@@ -5911,16 +5911,16 @@ server test failure */
 "The servers for new files of your current chat profile **%@**." = "Mevcut sohbet profiliniz için yeni dosyaların sunucuları **%@**.";
 
 /* alert message */
-"The SimpleX name @%@ is registered without SimpleX address. Add your SimpleX address to the name via the registration page." = "SimpleX adı @%@ SimpleX adresi olmadan kaydedildi. SimpleX adresinizi kayıt sayfası üzerinden ada ekleyin.";
+"The SimpleX name @%@ is registered without SimpleX address. Add your SimpleX address to the name via the registration page." = "Study Messenger adı @%@ Study Messenger adresi olmadan kaydedildi. Study Messenger adresinizi kayıt sayfası üzerinden ada ekleyin.";
 
 /* alert message */
-"The SimpleX name #%@ is registered without channel link. Add channel link to the name via the registration page." = "SimpleX adı #%@ kanal bağlantısı olmadan kaydedildi. Kayıt sayfası üzerinden ada kanal bağlantısı ekleyin.";
+"The SimpleX name #%@ is registered without channel link. Add channel link to the name via the registration page." = "Study Messenger adı #%@ kanal bağlantısı olmadan kaydedildi. Kayıt sayfası üzerinden ada kanal bağlantısı ekleyin.";
 
 /* No comment provided by engineer. */
-"The SimpleX name %@ is registered, but it has no valid link." = "SimpleX adı %@ kayıtlı, ancak geçerli bir bağlantısı yok.";
+"The SimpleX name %@ is registered, but it has no valid link." = "Study Messenger adı %@ kayıtlı, ancak geçerli bir bağlantısı yok.";
 
 /* No comment provided by engineer. */
-"The SimpleX name %@ is registered, but not added to profile. If you registered it, please add it to your address or channel profile." = "SimpleX adı %@ kayıtlı, ancak profile eklenmemiş. Eğer bu adı siz kaydettiyseniz, lütfen adresinize veya kanal profilinize ekleyin.";
+"The SimpleX name %@ is registered, but not added to profile. If you registered it, please add it to your address or channel profile." = "Study Messenger adı %@ kayıtlı, ancak profile eklenmemiş. Eğer bu adı siz kaydettiyseniz, lütfen adresinize veya kanal profilinize ekleyin.";
 
 /* alert message */
 "The store could not be reached." = "Mağazaya ulaşılamadı.";
@@ -5932,7 +5932,7 @@ server test failure */
 "The store did not confirm this purchase." = "Mağaza bu satın alımı onaylamadı.";
 
 /* No comment provided by engineer. */
-"The text you pasted is not a SimpleX link." = "Yapıştırdığın metin bir SimpleX bağlantısı değildir.";
+"The text you pasted is not a SimpleX link." = "Yapıştırdığın metin bir Study Messenger bağlantısı değildir.";
 
 /* No comment provided by engineer. */
 "The uploaded database archive will be permanently removed from the servers." = "Yüklenen veritabanı arşivi sunuculardan kalıcı olarak kaldırılacaktır.";
@@ -6031,7 +6031,7 @@ server test failure */
 "This setting applies to messages in your current chat profile **%@**." = "Bu ayar, geçerli sohbet profiliniz **%@** deki mesajlara uygulanır.";
 
 /* No comment provided by engineer. */
-"This SimpleX name is not registered. Please check the name." = "Bu SimpleX adı kayıtlı değil. Lütfen adı kontrol edin.";
+"This SimpleX name is not registered. Please check the name." = "Bu Study Messenger adı kayıtlı değil. Lütfen adı kontrol edin.";
 
 /* No comment provided by engineer. */
 "Time to disappear is set only for new contacts." = "Kaybolma süresi yalnızca yeni kişiler için ayarlanır.";
@@ -6058,13 +6058,13 @@ server test failure */
 "To protect timezone, image/voice files use UTC." = "Zaman bölgesini korumak için,fotoğraf/ses dosyaları UTC kullanır.";
 
 /* No comment provided by engineer. */
-"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "Bilgilerinizi korumak için SimpleX Lock özelliğini açın.\nBu özellik etkinleştirilmeden önce kimlik doğrulamayı tamamlamanız istenecektir.";
+"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "Bilgilerinizi korumak için Study Messenger Lock özelliğini açın.\nBu özellik etkinleştirilmeden önce kimlik doğrulamayı tamamlamanız istenecektir.";
 
 /* No comment provided by engineer. */
 "To protect your IP address, private routing uses your SMP servers to deliver messages." = "IP adresinizi korumak için,gizli yönlendirme mesajları iletmek için SMP sunucularınızı kullanır.";
 
 /* No comment provided by engineer. */
-"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "Gizliliği korumak için, diğer tüm platformlar gibi kullanıcı kimliği kullanmak yerine, SimpleX mesaj kuyrukları için kişilerinizin her biri için ayrı tanımlayıcılara sahiptir.";
+"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "Gizliliği korumak için, diğer tüm platformlar gibi kullanıcı kimliği kullanmak yerine, Study Messenger mesaj kuyrukları için kişilerinizin her biri için ayrı tanımlayıcılara sahiptir.";
 
 /* No comment provided by engineer. */
 "To prove to a contact or a server that you have a badge, the app generates a new proof that reveals only the badge type and the expiry date, rounded to a week." = "Bir kişiye veya sunucuya rozetiniz olduğunu kanıtlamak için uygulama, yalnızca rozet türünü ve haftaya yuvarlanmış bitiş tarihini gösteren yeni bir kanıt oluşturur.";
@@ -6410,7 +6410,7 @@ alert title */
 "Verify security code" = "Güvenlik kodunu doğrula";
 
 /* No comment provided by engineer. */
-"Verify SimpleX names" = "SimpleX adlarını doğrula";
+"Verify SimpleX names" = "Study Messenger adlarını doğrula";
 
 /* No comment provided by engineer. */
 "Via browser" = "Tarayıcı üzerinden";
@@ -6554,7 +6554,7 @@ alert title */
 "When you share an incognito profile with somebody, this profile will be used for the groups they invite you to." = "Biriyle gizli bir profil paylaştığınızda, bu profil sizi davet ettikleri gruplar için kullanılacaktır.";
 
 /* No comment provided by engineer. */
-"Why SimpleX is built." = "SimpleX'in yapılış amacı.";
+"Why SimpleX is built." = "How your privacy works";
 
 /* No comment provided by engineer. */
 "WiFi" = "WiFi";
@@ -6692,7 +6692,7 @@ alert title */
 "You can hide or mute a user profile - swipe it to the right." = "Bir kullanıcı profilini gizleyebilir veya sessize alabilirsiniz - sağa kaydırın.";
 
 /* No comment provided by engineer. */
-"You can make it visible to your SimpleX contacts via Settings." = "Ayarlardan SimpleX kişilerinize görünür yapabilirsiniz.";
+"You can make it visible to your SimpleX contacts via Settings." = "Ayarlardan Study Messenger kişilerinize görünür yapabilirsiniz.";
 
 /* notification body */
 "You can now chat with %@" = "Artık %@ adresine mesaj gönderebilirsin";
@@ -6719,10 +6719,10 @@ alert title */
 "You can still view conversation with %@ in the list of chats." = "Sohbet listesinde %@ ile konuşmayı görüntülemeye devam edebilirsiniz.";
 
 /* alert message */
-"You can support SimpleX later in Settings." = "SimpleX'i daha sonra Ayarlar'dan destekleyebilirsiniz.";
+"You can support SimpleX later in Settings." = "Study Messenger'i daha sonra Ayarlar'dan destekleyebilirsiniz.";
 
 /* No comment provided by engineer. */
-"You can turn on SimpleX Lock via Settings." = "SimpleX Kilidini Ayarlar üzerinden açabilirsiniz.";
+"You can turn on SimpleX Lock via Settings." = "Study Messenger Kilidini Ayarlar üzerinden açabilirsiniz.";
 
 /* No comment provided by engineer. */
 "You can use markdown to format messages:" = "Mesajları biçimlendirmek için markdown kullanabilirsiniz:";
@@ -6959,10 +6959,10 @@ alert title */
 "Your settings" = "Ayarlarınız";
 
 /* No comment provided by engineer. */
-"Your SimpleX address" = "SimpleX adresin";
+"Your SimpleX address" = "Study Messenger adresin";
 
 /* No comment provided by engineer. */
-"Your SimpleX name" = "SimpleX adınız";
+"Your SimpleX name" = "Study Messenger adınız";
 
 /* alert title */
 "Your subscription ended" = "Aboneliğiniz sona erdi";

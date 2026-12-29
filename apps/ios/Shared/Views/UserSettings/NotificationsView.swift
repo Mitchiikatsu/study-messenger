@@ -36,7 +36,14 @@ struct NotificationsView: View {
 
     private func viewBody() -> some View {
         List {
-            Section {
+            if !StudyBrand.push { // STUDY
+                Section {
+                    Text("Notifications arrive when iOS lets the app check for messages in the background. That can take from 20 minutes to several hours, and never happens after the app is swiped away. Timers and deadlines with a reminder are always on time.")
+                } header: {
+                    Text("Without push").foregroundColor(theme.colors.secondary)
+                }
+            }
+            if StudyBrand.push { Section { // STUDY
                 NavigationLink {
                     List {
                         Section {
@@ -77,7 +84,7 @@ struct NotificationsView: View {
                         .font(.callout)
                         .padding(.top, 1)
                 }
-            }
+            } }
         }
         .disabled(legacyDatabase)
         .onAppear {

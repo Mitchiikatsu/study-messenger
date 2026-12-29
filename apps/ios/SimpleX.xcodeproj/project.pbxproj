@@ -7,6 +7,17 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3261CDF0838F2941D6E21289 /* StudyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8E6AE2450122E070EB775A8 /* StudyTests.swift */; };
+		DF70A2DBDA644E43481419D5 /* StationeryTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88AC4AD8A00DD17285E7EC7D /* StationeryTokens.swift */; };
+		486C0A46EBF069E2F7DC62C7 /* StudyModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 705F79FC0BD301ADE6A15558 /* StudyModel.swift */; };
+		67DDE25A4052C8850A4CA546 /* AtkinsonHyperlegible-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5CD0468F7D36CE53CDDDBFE0 /* AtkinsonHyperlegible-BoldItalic.ttf */; };
+		0FC2101F5BC99A287AA4457D /* AtkinsonHyperlegible-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3591297E5EC474435BCD2423 /* AtkinsonHyperlegible-Italic.ttf */; };
+		0412C2EA7C907AC9C8BDDC5F /* AtkinsonHyperlegible-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F1C41E17CF0F9C63FBD8BF4B /* AtkinsonHyperlegible-Bold.ttf */; };
+		5048D4F481AE0AF5E5E833E2 /* AtkinsonHyperlegible-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1B4E47D9A67F45DD04F12EBD /* AtkinsonHyperlegible-Regular.ttf */; };
+		75BF5D7CB6A99DD4FDDCFFED /* StudyScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6357A87786A4821E367211C1 /* StudyScreens.swift */; };
+		2212D87BABE1A363740FC254 /* StudyUi.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD4E5CCC599F90F06E1E5E17 /* StudyUi.swift */; };
+		C0EB5A16FFD962E05DC7CC5E /* StudyServers.swift in Sources */ = {isa = PBXBuildFile; fileRef = A193BF5F91B4D34B128B63C3 /* StudyServers.swift */; };
+		C0B68954A500393EF375AD43 /* StudyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF8CB20DFE1ACAF1C542604 /* StudyStore.swift */; };
 		184152CEF68D2336FC2EBCB0 /* CallViewRenderers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18415B08031E8FB0F7FC27F9 /* CallViewRenderers.swift */; };
 		1841538E296606C74533367C /* UserPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18415835CBD939A9ABDC108A /* UserPicker.swift */; };
 		1841560FD1CD447955474C1D /* UserProfilesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18415845648CA4F5A8BCA272 /* UserProfilesView.swift */; };
@@ -364,6 +375,17 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		A8E6AE2450122E070EB775A8 /* StudyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StudyTests.swift; path = "SimpleX Snapshots/StudyTests.swift"; sourceTree = SOURCE_ROOT; };
+		88AC4AD8A00DD17285E7EC7D /* StationeryTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StationeryTokens.swift; path = "SimpleXChat/Theme/StationeryTokens.swift"; sourceTree = SOURCE_ROOT; };
+		705F79FC0BD301ADE6A15558 /* StudyModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StudyModel.swift; path = "SimpleXChat/StudyModel.swift"; sourceTree = SOURCE_ROOT; };
+		5CD0468F7D36CE53CDDDBFE0 /* AtkinsonHyperlegible-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = AtkinsonHyperlegible-BoldItalic.ttf; path = "Shared/Study/Fonts/AtkinsonHyperlegible-BoldItalic.ttf"; sourceTree = SOURCE_ROOT; };
+		3591297E5EC474435BCD2423 /* AtkinsonHyperlegible-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = AtkinsonHyperlegible-Italic.ttf; path = "Shared/Study/Fonts/AtkinsonHyperlegible-Italic.ttf"; sourceTree = SOURCE_ROOT; };
+		F1C41E17CF0F9C63FBD8BF4B /* AtkinsonHyperlegible-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = AtkinsonHyperlegible-Bold.ttf; path = "Shared/Study/Fonts/AtkinsonHyperlegible-Bold.ttf"; sourceTree = SOURCE_ROOT; };
+		1B4E47D9A67F45DD04F12EBD /* AtkinsonHyperlegible-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = AtkinsonHyperlegible-Regular.ttf; path = "Shared/Study/Fonts/AtkinsonHyperlegible-Regular.ttf"; sourceTree = SOURCE_ROOT; };
+		6357A87786A4821E367211C1 /* StudyScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StudyScreens.swift; path = "Shared/Study/StudyScreens.swift"; sourceTree = SOURCE_ROOT; };
+		FD4E5CCC599F90F06E1E5E17 /* StudyUi.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StudyUi.swift; path = "Shared/Study/StudyUi.swift"; sourceTree = SOURCE_ROOT; };
+		A193BF5F91B4D34B128B63C3 /* StudyServers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StudyServers.swift; path = "Shared/Study/StudyServers.swift"; sourceTree = SOURCE_ROOT; };
+		4FF8CB20DFE1ACAF1C542604 /* StudyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StudyStore.swift; path = "Shared/Study/StudyStore.swift"; sourceTree = SOURCE_ROOT; };
 		1841511920742C6E152E469F /* AnimatedImageView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AnimatedImageView.swift; sourceTree = "<group>"; };
 		1841516F0CE5992B0EDFB377 /* GroupWelcomeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GroupWelcomeView.swift; sourceTree = "<group>"; };
 		18415323A4082FC92887F906 /* WebRTCClient.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WebRTCClient.swift; sourceTree = "<group>"; };
@@ -1007,6 +1029,7 @@
 		E5AEC0C42F9C000100270665 /* SimpleX Snapshots */ = {
 			isa = PBXGroup;
 			children = (
+				A8E6AE2450122E070EB775A8 /* StudyTests.swift */,
 				E5AEC0C12F9C000100270665 /* SnapshotTests.swift */,
 			);
 			path = "SimpleX Snapshots";
@@ -1023,6 +1046,14 @@
 		5CB0BA8C282711BC00B3292C /* Onboarding */ = {
 			isa = PBXGroup;
 			children = (
+				5CD0468F7D36CE53CDDDBFE0 /* AtkinsonHyperlegible-BoldItalic.ttf */,
+				3591297E5EC474435BCD2423 /* AtkinsonHyperlegible-Italic.ttf */,
+				F1C41E17CF0F9C63FBD8BF4B /* AtkinsonHyperlegible-Bold.ttf */,
+				1B4E47D9A67F45DD04F12EBD /* AtkinsonHyperlegible-Regular.ttf */,
+				6357A87786A4821E367211C1 /* StudyScreens.swift */,
+				FD4E5CCC599F90F06E1E5E17 /* StudyUi.swift */,
+				A193BF5F91B4D34B128B63C3 /* StudyServers.swift */,
+				4FF8CB20DFE1ACAF1C542604 /* StudyStore.swift */,
 				B73EFE522CE5FA3500C778EA /* CreateSimpleXAddress.swift */,
 				5CB0BA8D2827126500B3292C /* OnboardingView.swift */,
 				5CB0BA8F282713D900B3292C /* SimpleXInfo.swift */,
@@ -1124,6 +1155,8 @@
 		5CE2BA692845308900EC33A6 /* SimpleXChat */ = {
 			isa = PBXGroup;
 			children = (
+				88AC4AD8A00DD17285E7EC7D /* StationeryTokens.swift */,
+				705F79FC0BD301ADE6A15558 /* StudyModel.swift */,
 				8C86EBE32C0DAE3700E12243 /* Theme */,
 				5CDCAD5228186F9500503DA2 /* AppGroup.swift */,
 				5CDCAD7228188CFF00503DA2 /* ChatTypes.swift */,
@@ -1557,6 +1590,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				67DDE25A4052C8850A4CA546 /* AtkinsonHyperlegible-BoldItalic.ttf in Resources */,
+				0FC2101F5BC99A287AA4457D /* AtkinsonHyperlegible-Italic.ttf in Resources */,
+				0412C2EA7C907AC9C8BDDC5F /* AtkinsonHyperlegible-Bold.ttf in Resources */,
+				5048D4F481AE0AF5E5E833E2 /* AtkinsonHyperlegible-Regular.ttf in Resources */,
 				5C55A92E283D0FDE00C4E99E /* sounds in Resources */,
 				5CA059EF279559F40002BEB4 /* Assets.xcassets in Resources */,
 				5CC2C0FC2809BF11000C35E3 /* Localizable.strings in Resources */,
@@ -1635,6 +1672,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				75BF5D7CB6A99DD4FDDCFFED /* StudyScreens.swift in Sources */,
+				2212D87BABE1A363740FC254 /* StudyUi.swift in Sources */,
+				C0EB5A16FFD962E05DC7CC5E /* StudyServers.swift in Sources */,
+				C0B68954A500393EF375AD43 /* StudyStore.swift in Sources */,
 				64C06EB52A0A4A7C00792D4D /* ChatItemInfoView.swift in Sources */,
 				8CC317442D4FEB9B00292A20 /* EndlessScrollView.swift in Sources */,
 				640417CE2B29B8C200CCB412 /* NewChatView.swift in Sources */,
@@ -1856,6 +1897,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3261CDF0838F2941D6E21289 /* StudyTests.swift in Sources */,
 				E5AEC0C22F9C000100270665 /* SnapshotTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -1874,6 +1916,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DF70A2DBDA644E43481419D5 /* StationeryTokens.swift in Sources */,
+				486C0A46EBF069E2F7DC62C7 /* StudyModel.swift in Sources */,
 				5CF937202B24DE8C00E1D781 /* SharedFileSubscriber.swift in Sources */,
 				CE3097FB2C4C0C9F00180898 /* ErrorAlert.swift in Sources */,
 				5C00168128C4FE760094D739 /* KeyChain.swift in Sources */,
@@ -2231,17 +2275,18 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 379;
 				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				ENABLE_PREVIEWS = YES;
 				GCC_OPTIMIZATION_LEVEL = s;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "SimpleX--iOS--Info.plist";
-				INFOPLIST_KEY_NSCameraUsageDescription = "SimpleX needs camera access to scan QR codes to connect to other users and for video calls.";
-				INFOPLIST_KEY_NSFaceIDUsageDescription = "SimpleX uses Face ID for local authentication";
-				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "SimpleX uses local network access to allow using user chat profile via desktop app on the same network.";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SimpleX needs microphone access for audio and video calls, and to record voice messages.";
-				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "SimpleX needs access to Photo Library for saving captured and received media";
+				INFOPLIST_KEY_CFBundleDisplayName = "Study Messenger";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Study Messenger needs camera access to scan QR codes to connect to other users and for video calls.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Study Messenger uses Face ID for local authentication";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Study Messenger uses local network access to allow using user chat profile via desktop app on the same network.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Study Messenger needs microphone access for audio and video calls, and to record voice messages.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Study Messenger needs access to Photo Library for saving captured and received media";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -2256,7 +2301,7 @@
 				LLVM_LTO = YES_THIN;
 				MARKETING_VERSION = 7.1.10;
 				OTHER_LDFLAGS = "-Wl,-stack_size,0x1000000";
-				PRODUCT_BUNDLE_IDENTIFIER = chat.simplex.app;
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder";
 				PRODUCT_NAME = SimpleX;
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -2281,17 +2326,18 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 379;
 				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				ENABLE_CODE_COVERAGE = NO;
 				ENABLE_PREVIEWS = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "SimpleX--iOS--Info.plist";
-				INFOPLIST_KEY_NSCameraUsageDescription = "SimpleX needs camera access to scan QR codes to connect to other users and for video calls.";
-				INFOPLIST_KEY_NSFaceIDUsageDescription = "SimpleX uses Face ID for local authentication";
-				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "SimpleX uses local network access to allow using user chat profile via desktop app on the same network.";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SimpleX needs microphone access for audio and video calls, and to record voice messages.";
-				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "SimpleX needs access to Photo Library for saving captured and received media";
+				INFOPLIST_KEY_CFBundleDisplayName = "Study Messenger";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Study Messenger needs camera access to scan QR codes to connect to other users and for video calls.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Study Messenger uses Face ID for local authentication";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Study Messenger uses local network access to allow using user chat profile via desktop app on the same network.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Study Messenger needs microphone access for audio and video calls, and to record voice messages.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Study Messenger needs access to Photo Library for saving captured and received media";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -2306,7 +2352,7 @@
 				LLVM_LTO = YES;
 				MARKETING_VERSION = 7.1.10;
 				OTHER_LDFLAGS = "-Wl,-stack_size,0x1000000";
-				PRODUCT_BUNDLE_IDENTIFIER = chat.simplex.app;
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder";
 				PRODUCT_NAME = SimpleX;
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -2322,11 +2368,11 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 379;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "chat.simplex.Tests-iOS";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.Tests-iOS";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -2342,11 +2388,11 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 379;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "chat.simplex.Tests-iOS";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.Tests-iOS";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -2362,10 +2408,10 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "chat.simplex.app.snapshots";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.snapshots";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -2380,10 +2426,10 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "chat.simplex.app.snapshots";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.snapshots";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -2404,12 +2450,12 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 379;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				GCC_OPTIMIZATION_LEVEL = s;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "SimpleX NSE/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "SimpleX NSE";
+				INFOPLIST_KEY_CFBundleDisplayName = "Study Messenger";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2022 SimpleX Chat. All rights reserved.";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -2419,7 +2465,7 @@
 				);
 				LLVM_LTO = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "chat.simplex.app.SimpleX-NSE";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleX-NSE";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
@@ -2441,12 +2487,12 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 379;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				ENABLE_CODE_COVERAGE = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "SimpleX NSE/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "SimpleX NSE";
+				INFOPLIST_KEY_CFBundleDisplayName = "Study Messenger";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2022 SimpleX Chat. All rights reserved.";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -2456,7 +2502,7 @@
 				);
 				LLVM_LTO = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "chat.simplex.app.SimpleX-NSE";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleX-NSE";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
@@ -2479,7 +2525,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 379;
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -2504,7 +2550,7 @@
 				);
 				LLVM_LTO = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = chat.simplex.SimpleXChat;
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleXChat";
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -2530,7 +2576,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 379;
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -2556,7 +2602,7 @@
 				);
 				LLVM_LTO = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = chat.simplex.SimpleXChat;
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleXChat";
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -2583,12 +2629,12 @@
 				CODE_SIGN_ENTITLEMENTS = "SimpleX SE/SimpleX SE.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 379;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "SimpleX SE/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "SimpleX SE";
+				INFOPLIST_KEY_CFBundleDisplayName = "Study Messenger";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2024 SimpleX Chat. All rights reserved.";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -2598,7 +2644,7 @@
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "chat.simplex.app.SimpleX-SE";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleX-SE";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -2617,12 +2663,12 @@
 				CODE_SIGN_ENTITLEMENTS = "SimpleX SE/SimpleX SE.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 379;
-				DEVELOPMENT_TEAM = 5NN7GUYB6T;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "SimpleX SE/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "SimpleX SE";
+				INFOPLIST_KEY_CFBundleDisplayName = "Study Messenger";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2024 SimpleX Chat. All rights reserved.";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -2632,7 +2678,7 @@
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "chat.simplex.app.SimpleX-SE";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleX-SE";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;

@@ -229,10 +229,14 @@ struct ChatView: View {
         .safeAreaInset(edge: .top) {
             VStack(spacing: .zero) {
                 if showSearch { searchToolbar() }
+                if im.secondaryIMFilter == nil && !showSearch { StudyHeader(chat: chat) } // STUDY
                 Divider()
             }
             .background(ToolbarMaterial.material(toolbarMaterial))
         }
+        .onChange(of: im.reversedChatItems.first?.id) { _ in readStudy() } // STUDY
+        .onChange(of: im.reversedChatItems.count) { _ in readStudy() }
+        .onAppear(perform: readStudy)
         .navigationTitle(
             memberSupportChat == nil
             ? cInfo.chatViewName
@@ -743,6 +747,11 @@ struct ChatView: View {
     }
 
     // Spec: spec/client/chat-view.md#initChatView
+    // STUDY: messages can arrive while the app is closed, so the ones on screen are read too
+    private func readStudy() {
+        if im.secondaryIMFilter == nil && chatModel.chatId == chat.id { StudyStore.shared.onItems(chat.chatInfo, im.reversedChatItems.reversed()) }
+    }
+
     private func initChatView() {
         let cInfo = chat.chatInfo
         // This check prevents the call to apiContactInfo after the app is suspended, and the database is closed.

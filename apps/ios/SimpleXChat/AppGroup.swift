@@ -66,7 +66,8 @@ public let GROUP_DEFAULT_PQ_EXPERIMENTAL_ENABLED = "pqExperimentalEnabled" // no
 public let GROUP_DEFAULT_ONE_HAND_UI = "oneHandUI"
 public let GROUP_DEFAULT_CHAT_BOTTOM_BAR = "chatBottomBar"
 
-public let APP_GROUP_NAME = "group.chat.simplex.app"
+// STUDY: tools that install without the App Store rename the group, and name it here
+public let APP_GROUP_NAME = (Bundle.main.object(forInfoDictionaryKey: "ALTAppGroups") as? [String])?.first ?? "group.\(StudyBrand.bundleId)"
 
 public let groupDefaults = UserDefaults(suiteName: APP_GROUP_NAME)!
 
@@ -106,8 +107,8 @@ public let groupAppDefaults: [String: Any] = [
     GROUP_DEFAULT_CONFIRM_DB_UPGRADES: false,
     GROUP_DEFAULT_CALL_KIT_ENABLED: true,
     GROUP_DEFAULT_PQ_EXPERIMENTAL_ENABLED: false,
-    GROUP_DEFAULT_ONE_HAND_UI: true,
-    GROUP_DEFAULT_CHAT_BOTTOM_BAR: true
+    GROUP_DEFAULT_ONE_HAND_UI: false, // STUDY
+    GROUP_DEFAULT_CHAT_BOTTOM_BAR: false
 ]
 
 public func registerGroupDefaults() {

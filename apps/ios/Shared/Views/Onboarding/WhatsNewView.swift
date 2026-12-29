@@ -48,10 +48,7 @@ private struct FeatureView {
     let view: () -> any View
 }
 
-let isInUS = {
-    let code = SKStorefront().countryCode
-    return code == "USA" || code == ""
-}()
+let isInUS = false // STUDY: no fundraising offers
 
 private let simplexNamesRegistrationStart = Calendar(identifier: .gregorian).date(from: DateComponents(timeZone: TimeZone(identifier: "UTC"), year: 2026, month: 12, day: 12, hour: 18))!
 
@@ -755,6 +752,7 @@ func setLastVersionDefault() {
 }
 
 func shouldShowWhatsNew() -> Bool {
+    return false // STUDY: the notes are about SimpleX Chat releases
     let v = UserDefaults.standard.string(forKey: DEFAULT_WHATS_NEW_VERSION)
     setLastVersionDefault()
     return v != lastVersion

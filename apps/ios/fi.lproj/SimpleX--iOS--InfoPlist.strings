@@ -1,15 +1,15 @@
 /* Bundle name */
-"CFBundleName" = "SimpleX";
+"CFBundleName" = "Study Messenger";
 
 /* Privacy - Camera Usage Description */
-"NSCameraUsageDescription" = "SimpleX tarvitsee pääsyn kameraan, jotta se voi skannata QR-koodeja muodostaakseen yhteyden muihin käyttäjiin ja videopuheluita varten.";
+"NSCameraUsageDescription" = "Study Messenger tarvitsee pääsyn kameraan, jotta se voi skannata QR-koodeja muodostaakseen yhteyden muihin käyttäjiin ja videopuheluita varten.";
 
 /* Privacy - Face ID Usage Description */
-"NSFaceIDUsageDescription" = "SimpleX käyttää Face ID:tä paikalliseen todennukseen";
+"NSFaceIDUsageDescription" = "Study Messenger käyttää Face ID:tä paikalliseen todennukseen";
 
 /* Privacy - Microphone Usage Description */
-"NSMicrophoneUsageDescription" = "SimpleX tarvitsee mikrofonia ääni- ja videopuheluita ja ääniviestien tallentamista varten.";
+"NSMicrophoneUsageDescription" = "Study Messenger tarvitsee mikrofonia ääni- ja videopuheluita ja ääniviestien tallentamista varten.";
 
 /* Privacy - Photo Library Additions Usage Description */
-"NSPhotoLibraryAddUsageDescription" = "SimpleX tarvitsee pääsyn valokuvakirjastoon kuvattujen ja vastaanotettujen medioiden tallentamista varten";
+"NSPhotoLibraryAddUsageDescription" = "Study Messenger tarvitsee pääsyn valokuvakirjastoon kuvattujen ja vastaanotettujen medioiden tallentamista varten";
 

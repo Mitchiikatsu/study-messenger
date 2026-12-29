@@ -1,0 +1,92 @@
+# Builds the iOS app on GitHub's Macs: runs the study tests in a simulator, and makes an unsigned .ipa for a phone.
+# The core is upstream's, built with upstream's own scripts. Signing happens elsewhere: see IOS_DISTRIBUTION.md.
+name: study-ios
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: study-ios-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GHC_VER: 9.6.3
+  CABAL_VER: 3.10.2.0
+  CORE_PKG: pkg-ios-aarch64-swift-json.zip
+  HOMEBREW_NO_AUTO_UPDATE: 1
+  HOMEBREW_NO_INSTALL_CLEANUP: 1
+  DEVELOPER_DIR: /Applications/Xcode.app/Contents/Developer
+
+jobs:
+  core:
+    runs-on: macos-26
+    timeout-minutes: 350
+    outputs:
+      name: ${{ steps.name.outputs.core }}
+      run: ${{ steps.find.outputs.run-id || github.run_id }}
+    steps:
+      - uses: actions/checkout@v6
+      - id: name
+        run: echo "core=ios-sim-core-${{ hashFiles('src/**', 'cabal.project', 'simplex-chat.cabal', 'scripts/ci/ios-sim/build-core.sh') }}" >> "$GITHUB_OUTPUT"
+      - name: Find an earlier build of the same core
+        id: find
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/ci/ios-sim/earlier-run.sh "${{ steps.name.outputs.core }}"
+      - if: steps.find.outputs.run-id == ''
+        run: scripts/ci/ios-sim/use-macos26-sdk.sh
+      - if: steps.find.outputs.run-id == ''
+        uses: simplex-chat/setup-haskell-action@v2
+        with:
+          ghc-version: ${{ env.GHC_VER }}
+          cabal-version: ${{ env.CABAL_VER }}
+      - if: steps.find.outputs.run-id == ''
+        run: brew install openssl@3 libffi gmp && scripts/ci/ios-sim/build-core.sh ~/Downloads/${{ env.CORE_PKG }}
+      - if: steps.find.outputs.run-id == ''
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ steps.name.outputs.core }}
+          path: ~/Downloads/${{ env.CORE_PKG }}
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+
+  app:
+    needs: core
+    runs-on: macos-26
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        what: [tests, ipa]
+    steps:
+      - uses: actions/checkout@v6
+      - run: scripts/ci/ios-sim/use-macos26-sdk.sh
+      - uses: actions/download-artifact@v8
+        with:
+          name: ${{ needs.core.outputs.name }}
+          path: ~/Downloads
+          run-id: ${{ needs.core.outputs.run }}
+          github-token: ${{ github.token }}
+      - name: Prepare libraries
+        run: |
+          scripts/ci/ios-sim/prepare-libs.sh
+          scripts/ios/update-pbxproj.sh
+      - name: Study tests
+        if: matrix.what == 'tests'
+        run: study/scripts/ci/ios.sh tests
+      - name: Unsigned app for a phone
+        if: matrix.what == 'ipa'
+        run: study/scripts/ci/ios.sh ipa
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: study-ios-${{ matrix.what }}
+          path: ${{ runner.temp }}/out
+          compression-level: 0
+          retention-days: 14
+          if-no-files-found: warn

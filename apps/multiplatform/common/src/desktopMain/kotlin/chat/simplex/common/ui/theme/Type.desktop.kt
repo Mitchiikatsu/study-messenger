@@ -5,13 +5,14 @@ import androidx.compose.ui.text.platform.Font
 import chat.simplex.common.platform.desktopPlatform
 import chat.simplex.res.*
 
+// STUDY: the app's typeface is Atkinson Hyperlegible. The name stays, as it is used all over upstream's code.
 actual val Inter: FontFamily = FontFamily(
-  Font(MR.fonts.inter_regular.file),
-  Font(MR.fonts.inter_italic.file, style = FontStyle.Italic),
-  Font(MR.fonts.inter_bold.file, FontWeight.Bold),
-  Font(MR.fonts.inter_semibold.file, FontWeight.SemiBold),
-  Font(MR.fonts.inter_medium.file, FontWeight.Medium),
-  Font(MR.fonts.inter_light.file, FontWeight.Light)
+  Font(MR.fonts.atkinsonhyperlegible_regular.file),
+  Font(MR.fonts.atkinsonhyperlegible_italic.file, style = FontStyle.Italic),
+  Font(MR.fonts.atkinsonhyperlegible_bold.file, FontWeight.Bold),
+  Font(MR.fonts.atkinsonhyperlegible_bold.file, FontWeight.SemiBold),
+  Font(MR.fonts.atkinsonhyperlegible_regular.file, FontWeight.Medium),
+  Font(MR.fonts.atkinsonhyperlegible_regular.file, FontWeight.Light)
 )
 
 actual val EmojiFont: FontFamily = if (desktopPlatform.isMac()) {

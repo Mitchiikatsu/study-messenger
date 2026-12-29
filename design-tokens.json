@@ -1,0 +1,29 @@
+{
+  "name": "Stationery",
+  "idea": "The things on a study desk: a highlighter for what you said, a ballpoint for what you can press, a tomato for focus time, index cards, and a ruler that measures the minutes left.",
+  "color": {
+    "light": {
+      "background": "#F1F4F3", "surface": "#FFFFFF", "ink": "#14201D", "inkSoft": "#55645F", "line": "#CDD6D2",
+      "action": "#2A46C8", "onAction": "#FFFFFF",
+      "sent": "#FBEA74", "onSent": "#1E1B00", "sentQuote": "#F0DA4C", "received": "#FFFFFF", "onReceived": "#14201D", "receivedQuote": "#E7ECEA",
+      "focus": "#C23A22", "onFocus": "#FFFFFF", "rest": "#1B7553", "onRest": "#FFFFFF", "danger": "#B3261E"
+    },
+    "dark": {
+      "background": "#0F1514", "surface": "#1A2220", "ink": "#E6ECEA", "inkSoft": "#9DABA6", "line": "#33403C",
+      "action": "#A3B4FF", "onAction": "#0D1A5C",
+      "sent": "#4B4510", "onSent": "#FBF3C0", "sentQuote": "#5E5718", "received": "#212B28", "onReceived": "#E6ECEA", "receivedQuote": "#2D3936",
+      "focus": "#FF8A72", "onFocus": "#3D0A00", "rest": "#6FD3A8", "onRest": "#00301D", "danger": "#FFB4AB"
+    }
+  },
+  "type": {
+    "family": "Atkinson Hyperlegible", "fallback": "system",
+    "size": {"title": 26, "heading": 19, "body": 16, "label": 14, "small": 12, "timer": 34},
+    "lineHeight": {"title": 1.15, "heading": 1.25, "body": 1.4, "label": 1.3, "small": 1.3, "timer": 1.0},
+    "weight": {"regular": 400, "bold": 700}
+  },
+  "space": {"xs": 4, "s": 8, "m": 12, "l": 16, "xl": 24},
+  "radius": {"bubble": 14, "bubbleTail": 4, "card": 10, "control": 10, "avatarPercent": 28},
+  "density": {"chatRow": 68, "touch": 48, "avatar": 46},
+  "icon": {"set": "Material Symbols Rounded", "weight": 400, "size": 24},
+  "motion": {"quickMs": 120, "standardMs": 200, "flipMs": 260, "easing": [0.2, 0, 0, 1], "reduced": "no flip or slide, fade only"}
+}

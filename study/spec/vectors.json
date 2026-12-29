@@ -1,0 +1,44 @@
+{
+  "review": [
+    {"card": [0, 0, 2500, 100], "grade": "good", "today": 100, "want": [1, 1, 2500, 101]},
+    {"card": [1, 1, 2500, 101], "grade": "good", "today": 101, "want": [2, 3, 2500, 104]},
+    {"card": [2, 3, 2500, 104], "grade": "good", "today": 104, "want": [3, 7, 2500, 111]},
+    {"card": [0, 0, 2500, 100], "grade": "easy", "today": 100, "want": [1, 4, 2650, 104]},
+    {"card": [3, 7, 2500, 111], "grade": "easy", "today": 111, "want": [4, 22, 2650, 133]},
+    {"card": [0, 0, 2500, 100], "grade": "hard", "today": 100, "want": [1, 1, 2350, 101]},
+    {"card": [3, 7, 2500, 111], "grade": "hard", "today": 115, "want": [4, 8, 2350, 123]},
+    {"card": [3, 7, 1400, 111], "grade": "again", "today": 111, "want": [0, 0, 1300, 111]},
+    {"card": [9, 300, 2950, 500], "grade": "easy", "today": 500, "want": [10, 365, 3000, 865]},
+    {"card": [2, 1, 1300, 50], "grade": "good", "today": 50, "want": [3, 2, 1300, 52]}
+  ],
+  "remaining": [
+    {"timer": {"phase": "focus", "startedAt": 1000, "endsAt": 1501000, "pausedMs": null}, "now": 601000, "want": 900000},
+    {"timer": {"phase": "focus", "startedAt": 1000, "endsAt": 1501000, "pausedMs": null}, "now": 9000000, "want": 0},
+    {"timer": {"phase": "break", "startedAt": 1000, "endsAt": 301000, "pausedMs": null}, "now": 0, "want": 300000},
+    {"timer": {"phase": "focus", "startedAt": 1000, "endsAt": 1501000, "pausedMs": 42000}, "now": 9000000, "want": 42000},
+    {"timer": {"phase": "idle", "startedAt": 0, "endsAt": 0, "pausedMs": null}, "now": 5, "want": 0}
+  ],
+  "score": [
+    {"correct": [0, 2], "answers": [{"name": "Mia", "answers": [0, 1]}, {"name": "Ben", "answers": [0, 2]}, {"name": "Ana", "answers": [0, null]}],
+      "want": [{"name": "Ben", "points": 2}, {"name": "Ana", "points": 1}, {"name": "Mia", "points": 1}]},
+    {"correct": [1], "answers": [], "want": []}
+  ],
+  "streak": [
+    {"days": [], "today": 10, "want": 0},
+    {"days": [8, 9, 10], "today": 10, "want": 3},
+    {"days": [8, 9], "today": 10, "want": 2},
+    {"days": [7, 8], "today": 10, "want": 0},
+    {"days": [5, 7, 8, 9, 10], "today": 10, "want": 4}
+  ],
+  "parse": [
+    {"name": "valid", "valid": true, "content": {"type": "x.study", "text": "Topic: Maths", "study": {"v": 1, "kind": "room", "id": "room", "rev": 1, "at": 5, "body": {"topic": "Maths", "goal": "", "studying": []}}}},
+    {"name": "extra fields are ignored", "valid": true, "content": {"type": "x.study", "text": "Hi", "new": 1, "study": {"v": 1, "kind": "notes", "id": "notes", "rev": 1, "at": 5, "extra": true, "body": {"items": []}}}},
+    {"name": "ordinary text", "valid": false, "content": {"type": "text", "text": "hello"}},
+    {"name": "newer version", "valid": false, "content": {"type": "x.study", "text": "Hi", "study": {"v": 2, "kind": "room", "id": "room", "rev": 1, "at": 5, "body": {}}}},
+    {"name": "unknown kind", "valid": false, "content": {"type": "x.study", "text": "Hi", "study": {"v": 1, "kind": "party", "id": "p", "rev": 1, "at": 5, "body": {}}}},
+    {"name": "no text", "valid": false, "content": {"type": "x.study", "study": {"v": 1, "kind": "room", "id": "room", "rev": 1, "at": 5, "body": {}}}},
+    {"name": "no body", "valid": false, "content": {"type": "x.study", "text": "Hi", "study": {"v": 1, "kind": "room", "id": "room", "rev": 1, "at": 5}}},
+    {"name": "negative revision", "valid": false, "content": {"type": "x.study", "text": "Hi", "study": {"v": 1, "kind": "room", "id": "room", "rev": -1, "at": 5, "body": {}}}},
+    {"name": "study is not an object", "valid": false, "content": {"type": "x.study", "text": "Hi", "study": "room"}}
+  ]
+}

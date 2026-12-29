@@ -633,52 +633,16 @@ public struct ThemeModeOverride: Codable, Equatable, Hashable {
         ThemeModeOverride(
             mode: mode,
             colors: ThemeOverrides(base: base).withFilledColors(base, nil, nil, nil, nil, nil),
-            wallpaper: ThemeWallpaper(preset: PresetWallpaper.school.filename)
+            wallpaper: ThemeWallpaper() // STUDY
         )
     }
 }
 
-public let DarkColorPalette = Colors(
-    primary: SimplexBlue,
-    primaryVariant: SimplexBlue,
-    secondary: HighOrLowlight,
-    secondaryVariant: DarkGray,
-    background: Color.black,
-    surface: Color(0xFF222222),
-    error: Color.red,
-    onBackground: Color.white,
-    onSurface: Color.white,
-    isLight: false
-)
-public let DarkColorPaletteApp = AppColors(
-    title: .white,
-    primaryVariant2: Color(0xFF18262E),
-    sentMessage: Color(0xFF18262E),
-    sentQuote: Color(0xFF1D3847),
-    receivedMessage: Color(0xff262627),
-    receivedQuote: Color(0xff373739)
-)
+public let DarkColorPalette = Stationery.dark.palette(isLight: false) // STUDY
+public let DarkColorPaletteApp = Stationery.dark.appPalette
 
-public let LightColorPalette = Colors (
-    primary: SimplexBlue,
-    primaryVariant: SimplexBlue,
-    secondary: HighOrLowlight,
-    secondaryVariant: LightGray,
-    background: Color.white,
-    surface: Color.white,
-    error: Color.red,
-    onBackground: Color.black,
-    onSurface: Color.black,
-    isLight: true
-)
-public let LightColorPaletteApp = AppColors(
-    title: .black,
-    primaryVariant2: Color(0xFFE9F7FF),
-    sentMessage: Color(0xFFE9F7FF),
-    sentQuote: Color(0xFFD6F0FF),
-    receivedMessage: Color(0xfff5f5f6),
-    receivedQuote: Color(0xffececee)
-)
+public let LightColorPalette = Stationery.light.palette(isLight: true) // STUDY
+public let LightColorPaletteApp = Stationery.light.appPalette
 
 public let SimplexColorPalette = Colors(
     primary: Color(0xFF70F0F9),

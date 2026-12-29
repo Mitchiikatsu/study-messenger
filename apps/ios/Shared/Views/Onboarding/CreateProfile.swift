@@ -243,7 +243,7 @@ struct CreateFirstProfile: View {
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
 
-                    Text("No account. No phone. No email. No ID.\nThe most secure encryption.")
+                    Text("No account, phone number or email.\nEnd-to-end encrypted.") // STUDY
                         .font(.footnote)
                         .foregroundColor(theme.colors.secondary)
                         .multilineTextAlignment(.center)

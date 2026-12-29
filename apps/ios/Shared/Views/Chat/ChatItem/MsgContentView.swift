@@ -155,7 +155,7 @@ struct MsgContentView: View {
         } else {
             t = Text(AttributedString(s))
         }
-        let bodyFont = UIFont.preferredFont(forTextStyle: textStyle)
+        let bodyFont = studyUIFont(textStyle) // STUDY
         let box = terminal ? terminalLineBox(font, messageColor.opacity(textAlpha), theme, capsOf: font.pointSize > bodyFont.pointSize ? bodyFont : nil) : nil
         return msgTextView(r, t, box)
     }
@@ -523,8 +523,8 @@ func messageText(
     let text = if let stripLink { stripTextLink(text, stripLink) } else { text }
     let formattedText = if let stripLink { stripFormattedTextLink(formattedText, stripLink) } else { formattedText }
     let res = NSMutableAttributedString()
-    let descr = baseFont?.fontDescriptor ?? UIFontDescriptor.preferredFontDescriptor(withTextStyle: textStyle)
-    let font = baseFont ?? UIFont.preferredFont(forTextStyle: textStyle)
+    let font = baseFont ?? studyUIFont(textStyle) // STUDY
+    let descr = font.fontDescriptor
     let plain: [NSAttributedString.Key: Any] = [
         .font: font,
         .foregroundColor: textColor
@@ -792,7 +792,7 @@ private struct BlocksLayout {
     let lastIsText: Bool
 
     init(_ fts: [FormattedText], _ blocks: [MarkdownBlock], _ textStyle: UIFont.TextStyle, text: String, terminal: Bool) {
-        font = UIFont.preferredFont(forTextStyle: textStyle)
+        font = studyUIFont(textStyle) // STUDY
         starts = blocks.reduce(into: [0]) { $0.append($0[$0.count - 1] + $1.textRanges.count) }
         secrets = fts.reduce(into: [0]) { $0.append($0[$0.count - 1] + ($1.isSecret ? 1 : 0)) }
         trailingEmptyLines = terminal ? 0 : emptyLines(fts, blocks.last?.endIndex ?? 0, fts.count, between: text.unicodeScalars.last != "\n")

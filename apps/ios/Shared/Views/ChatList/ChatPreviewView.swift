@@ -90,6 +90,7 @@ struct ChatPreviewView: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .padding(.trailing, 8)
 
+                    StudyChip(chat: chat).frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 8) // STUDY
                     Spacer()
                 }
                 .frame(maxHeight: .infinity)

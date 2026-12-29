@@ -9,6 +9,7 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.font.*
 import androidx.compose.ui.text.style.TextDecoration
 import chat.simplex.common.model.MsgFilter.*
+import chat.simplex.common.study.StudyStore // STUDY
 import chat.simplex.common.platform.*
 import chat.simplex.common.ui.theme.*
 import chat.simplex.common.views.call.*
@@ -314,6 +315,7 @@ object ChatModel {
     if (i != -1) {
       users.removeAt(i)
     }
+    StudyStore.forget(StudyStore.userKey(user.remoteHostId, user.userId)) // STUDY
   }
 
   fun updateChatTags(rhId: Long?) {
@@ -825,6 +827,7 @@ object ChatModel {
     }
 
     fun clearChat(rhId: Long?, cInfo: ChatInfo) {
+      if (cInfo.groupChatScope() == null) StudyStore.forget(StudyStore.chatKey(rhId, cInfo), progress = false) // STUDY
       // clear preview
       val i = getChatIndex(rhId, cInfo.id)
       if (i >= 0) {
@@ -966,6 +969,7 @@ object ChatModel {
     }
 
     fun removeChat(rhId: Long?, id: String) {
+      StudyStore.forget(StudyStore.chatKey(rhId, id)) // STUDY
       var groupId: Long? = null
       val i = getChatIndex(rhId, id)
       if (i != -1) {

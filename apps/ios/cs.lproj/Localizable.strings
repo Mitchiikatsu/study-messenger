@@ -47,10 +47,10 @@
 "**e2e encrypted** video call" = "**e2e šifrovaný** videohovor";
 
 /* No comment provided by engineer. */
-"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**Soukromější**: kontrolovat nové zprávy každých 20 minut. Token zařízení je sdílen se serverem SimpleX Chat, ale ne kolik máte kontaktů nebo zpráv.";
+"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**Soukromější**: kontrolovat nové zprávy každých 20 minut. Token zařízení je sdílen se serverem Study Messenger, ale ne kolik máte kontaktů nebo zpráv.";
 
 /* No comment provided by engineer. */
-"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**Nejsoukromější**: nepoužívejte server oznámení SimpleX Chat, pravidelně kontrolujte zprávy na pozadí (závisí na tom, jak často aplikaci používáte).";
+"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**Nejsoukromější**: nepoužívejte server oznámení Study Messenger, pravidelně kontrolujte zprávy na pozadí (závisí na tom, jak často aplikaci používáte).";
 
 /* No comment provided by engineer. */
 "**Please note**: using the same database on two devices will break the decryption of messages from your connections, as a security protection." = "**Čtěte prosím**: Jako ochrana zabezpečení, použití stejné databáze na dvou zařízeních rozbije dešifrování zpráv z vašich připojení.";
@@ -59,7 +59,7 @@
 "**Please note**: you will NOT be able to recover or change passphrase if you lose it." = "**Upozornění**: Pokud heslo ztratíte, NEBUDETE jej moci obnovit ani změnit.";
 
 /* No comment provided by engineer. */
-"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**Doporučeno**: Token zařízení a oznámení se odesílají na oznamovací server SimpleX Chat, ale nikoli obsah, velikost nebo od koho jsou zprávy.";
+"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**Doporučeno**: Token zařízení a oznámení se odesílají na oznamovací server Study Messenger, ale nikoli obsah, velikost nebo od koho jsou zprávy.";
 
 /* No comment provided by engineer. */
 "**Scan / Paste link**: to connect via a link you received." = "**Skenovat / Vložit odkaz**: pro připojení pomocí odkazu který jste obdrželi.";
@@ -315,7 +315,7 @@ channel relay bar */
 "`a + b`" = "\\`a + b`";
 
 /* email text */
-"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>Ahoj!</p>\n<p><a href=\"%@\"> Připojte se ke mne přes SimpleX Chat</a></p>";
+"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>Ahoj!</p>\n<p><a href=\"%@\"> Připojte se ke mne přes Study Messenger</a></p>";
 
 /* No comment provided by engineer. */
 "~strike~" = "\\~stávka~";
@@ -393,7 +393,7 @@ time interval */
 "About operators" = "O operátorech";
 
 /* No comment provided by engineer. */
-"About SimpleX Chat" = "O SimpleX chat";
+"About SimpleX Chat" = "O Study Messenger chat";
 
 /* No comment provided by engineer. */
 "above, then choose:" = "výše, pak vyberte:";
@@ -601,7 +601,7 @@ swipe action */
 "Allow to send files and media." = "Povolit odesílání souborů a médii.";
 
 /* No comment provided by engineer. */
-"Allow to send SimpleX links." = "Povolit odesílání SimpleX odkazů.";
+"Allow to send SimpleX links." = "Povolit odesílání Study Messenger odkazů.";
 
 /* No comment provided by engineer. */
 "Allow to send voice messages." = "Povolit odesílání hlasových zpráv.";
@@ -1043,7 +1043,7 @@ server test step */
 "Connect automatically" = "Připojit automaticky";
 
 /* No comment provided by engineer. */
-"connect to SimpleX Chat developers." = "připojit se k vývojářům SimpleX Chat.";
+"connect to SimpleX Chat developers." = "připojit se k vývojářům Study Messenger.";
 
 /* new chat sheet title */
 "Connect to yourself?\nThis is your own one-time link!" = "Připojit se k sobě?\nToto je váš vlastní jednorázový odkaz!";
@@ -1166,7 +1166,7 @@ server test step */
 "Create queue" = "Vytvořit frontu";
 
 /* No comment provided by engineer. */
-"Create SimpleX address" = "Vytvořit SimpleX adresu";
+"Create SimpleX address" = "Vytvořit Study Messenger adresu";
 
 /* No comment provided by engineer. */
 "Create your profile" = "Vytvořte si profil";
@@ -1388,10 +1388,10 @@ alert button */
 "Device" = "Zařízení";
 
 /* No comment provided by engineer. */
-"Device authentication is disabled. Turning off SimpleX Lock." = "Ověřování zařízení je zakázáno. Vypnutí zámku SimpleX Lock.";
+"Device authentication is disabled. Turning off SimpleX Lock." = "Ověřování zařízení je zakázáno. Vypnutí zámku Study Messenger Lock.";
 
 /* No comment provided by engineer. */
-"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "Ověřování zařízení není povoleno. Jakmile povolíte ověřování zařízení, můžete zámek SimpleX Lock zapnout prostřednictvím Nastavení.";
+"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "Ověřování zařízení není povoleno. Jakmile povolíte ověřování zařízení, můžete zámek Study Messenger Lock zapnout prostřednictvím Nastavení.";
 
 /* No comment provided by engineer. */
 "different migration in the app/database: %@ / %@" = "různé migrace v aplikaci/databázi: %@ / %@";
@@ -1415,7 +1415,7 @@ alert button */
 "Disable for all" = "Vypnout pro všechny";
 
 /* authentication reason */
-"Disable SimpleX Lock" = "Vypnutí zámku SimpleX";
+"Disable SimpleX Lock" = "Vypnutí zámku Study Messenger";
 
 /* No comment provided by engineer. */
 "disabled" = "vypnut";
@@ -1448,7 +1448,7 @@ alert button */
 "Do it later" = "Udělat později";
 
 /* No comment provided by engineer. */
-"Do NOT use SimpleX for emergency calls." = "NEpoužívejte SimpleX pro tísňová volání.";
+"Do NOT use SimpleX for emergency calls." = "NEpoužívejte Study Messenger pro tísňová volání.";
 
 /* No comment provided by engineer. */
 "Don't create address" = "Nevytvářet adresu";
@@ -1511,7 +1511,7 @@ alert button */
 "Enable self-destruct passcode" = "Povolit sebedestrukční heslo";
 
 /* authentication reason */
-"Enable SimpleX Lock" = "Zapnutí zámku SimpleX";
+"Enable SimpleX Lock" = "Zapnutí zámku Study Messenger";
 
 /* No comment provided by engineer. */
 "Enable TCP keep-alive" = "Povolit TCP keep-alive";
@@ -1953,7 +1953,7 @@ server test error */
 "hours" = "hodin";
 
 /* No comment provided by engineer. */
-"How SimpleX works" = "Jak SimpleX funguje";
+"How SimpleX works" = "Jak Study Messenger funguje";
 
 /* No comment provided by engineer. */
 "How to" = "Jak";
@@ -2055,7 +2055,7 @@ server test error */
 "Initial role" = "Počáteční role";
 
 /* No comment provided by engineer. */
-"Install SimpleX Chat for terminal" = "Nainstalujte SimpleX Chat pro terminál";
+"Install SimpleX Chat for terminal" = "Nainstalujte Study Messenger pro terminál";
 
 /* No comment provided by engineer. */
 "Instant" = "Okamžitě";
@@ -2193,7 +2193,7 @@ server test error */
 "left" = "opustil";
 
 /* email subject */
-"Let's talk in SimpleX Chat" = "Promluvme si v SimpleX Chatu";
+"Let's talk in SimpleX Chat" = "Let's talk privately";
 
 /* No comment provided by engineer. */
 "Light" = "Světlo";
@@ -3107,40 +3107,40 @@ chat item action */
 "Show:" = "Zobrazit:";
 
 /* No comment provided by engineer. */
-"SimpleX address" = "Adresa SimpleX";
+"SimpleX address" = "Adresa Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX Address" = "SimpleX Adresa";
+"SimpleX Address" = "Study Messenger Adresa";
 
 /* No comment provided by engineer. */
 "SimpleX Chat security was audited by Trail of Bits." = "Zabezpečení SimpleX chatu bylo auditováno společností Trail of Bits.";
 
 /* simplex link type */
-"SimpleX contact address" = "SimpleX kontaktní adresa";
+"SimpleX contact address" = "Study Messenger kontaktní adresa";
 
 /* notification */
-"SimpleX encrypted message or connection event" = "SimpleX šifrovaná zpráva nebo událost připojení";
+"SimpleX encrypted message or connection event" = "Study Messenger šifrovaná zpráva nebo událost připojení";
 
 /* simplex link type */
-"SimpleX group link" = "Skupinový odkaz SimpleX";
+"SimpleX group link" = "Skupinový odkaz Study Messenger";
 
 /* chat feature */
-"SimpleX links" = "Odkazy na SimpleX";
+"SimpleX links" = "Odkazy na Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX Lock" = "Zámek SimpleX";
+"SimpleX Lock" = "Zámek Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX Lock mode" = "SimpleX zámek";
+"SimpleX Lock mode" = "Study Messenger zámek";
 
 /* No comment provided by engineer. */
-"SimpleX Lock not enabled!" = "Zámek SimpleX není povolen!";
+"SimpleX Lock not enabled!" = "Zámek Study Messenger není povolen!";
 
 /* No comment provided by engineer. */
-"SimpleX Lock turned on" = "Zapnutý zámek SimpleX Lock";
+"SimpleX Lock turned on" = "Zapnutý zámek Study Messenger Lock";
 
 /* simplex link type */
-"SimpleX one-time invitation" = "Jednorázová pozvánka SimpleX";
+"SimpleX one-time invitation" = "Jednorázová pozvánka Study Messenger";
 
 /* No comment provided by engineer. */
 "Simplified incognito mode" = "Zjednodušený inkognito režim";
@@ -3197,7 +3197,7 @@ chat item action */
 "Stop sharing address?" = "Přestat sdílet adresu?";
 
 /* authentication reason */
-"Stop SimpleX" = "Zastavit SimpleX";
+"Stop SimpleX" = "Zastavit Study Messenger";
 
 /* No comment provided by engineer. */
 "strike" = "stávka";
@@ -3252,7 +3252,7 @@ server test failure */
 "Tests failed!" = "Testy selhaly!";
 
 /* No comment provided by engineer. */
-"Thank you for installing SimpleX Chat!" = "Děkujeme, že jste si nainstalovali SimpleX Chat!";
+"Thank you for installing SimpleX Chat!" = "Děkujeme, že jste si nainstalovali Study Messenger!";
 
 /* No comment provided by engineer. */
 "Thanks to the users – [contribute via Weblate](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)!" = "Díky uživatelům - [přispějte přes Weblate](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)!";
@@ -3312,7 +3312,7 @@ server test failure */
 "Then we moved online, and every platform asked for a piece of you - your name, your number, your friends. We accepted that the price of talking to others is letting someone know who we talk to. Every generation, people and tech, had it this way - telephone, email, messengers, social media. It seemed the only way possible." = "Pak jsme se přesunuli na internet a každá platforma chtěla o vás něco vědět - vaše jméno, vaše číslo, vaše přátele. Smířili jsme se s tím, že cenou za komunikaci s ostatními je dát někomu vědět, s kým mluvíme. Každá generace, lidská i technická, to tak měla - telefon, e-mail, komunikátory, sociální sítě. Zdálo se, že je to jediný možný způsob.";
 
 /* No comment provided by engineer. */
-"There is another way. A network with no phone numbers. No usernames. No accounts. No user identities of any kind. A network that connects people and carries encrypted messages without knowing who is connected." = "Existuje i jiný způsob. Síť bez telefonních čísel. Bez uživatelských jmen. Bez účtů. Bez jakékoli uživatelské identity. Síť, která spojuje lidi a přenáší šifrované zprávy, aniž by bylo známo, kdo je připojen.";
+"There is another way. A network with no phone numbers. No usernames. No accounts. No user identities of any kind. A network that connects people and carries encrypted messages without knowing who is connected." = "This app uses the open SimpleX network and its encryption, unchanged. You can talk to people who use the SimpleX Chat app too.";
 
 /* No comment provided by engineer. */
 "These settings are for your current profile **%@**." = "Toto nastavení je pro váš aktuální profil **%@**.";
@@ -3354,10 +3354,10 @@ server test failure */
 "To protect timezone, image/voice files use UTC." = "K ochraně časového pásma používají obrazové/hlasové soubory UTC.";
 
 /* No comment provided by engineer. */
-"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "Chcete-li chránit své informace, zapněte zámek SimpleX Lock.\nPřed zapnutím této funkce budete vyzváni k dokončení ověření.";
+"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "Chcete-li chránit své informace, zapněte zámek Study Messenger Lock.\nPřed zapnutím této funkce budete vyzváni k dokončení ověření.";
 
 /* No comment provided by engineer. */
-"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "Pro ochranu soukromí namísto ID uživatelů používaných všemi ostatními platformami má SimpleX identifikátory pro fronty zpráv, oddělené pro každý z vašich kontaktů.";
+"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "Pro ochranu soukromí namísto ID uživatelů používaných všemi ostatními platformami má Study Messenger identifikátory pro fronty zpráv, oddělené pro každý z vašich kontaktů.";
 
 /* No comment provided by engineer. */
 "To record voice message please grant permission to use Microphone." = "Chcete-li nahrávat hlasové zprávy, udělte povolení k použití mikrofonu.";
@@ -3642,7 +3642,7 @@ server test failure */
 "You can start chat via app Settings / Database or by restarting the app" = "Chat můžete zahájit prostřednictvím aplikace Nastavení / Databáze nebo restartováním aplikace";
 
 /* No comment provided by engineer. */
-"You can turn on SimpleX Lock via Settings." = "Zámek SimpleX můžete zapnout v Nastavení.";
+"You can turn on SimpleX Lock via Settings." = "Zámek Study Messenger můžete zapnout v Nastavení.";
 
 /* No comment provided by engineer. */
 "You can use markdown to format messages:" = "K formátování zpráv můžete použít markdown:";
@@ -3789,5 +3789,5 @@ server test failure */
 "Your settings" = "Vaše nastavení";
 
 /* No comment provided by engineer. */
-"Your SimpleX address" = "Vaše SimpleX adresa";
+"Your SimpleX address" = "Vaše Study Messenger adresa";
 

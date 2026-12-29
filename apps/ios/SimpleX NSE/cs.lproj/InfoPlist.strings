@@ -1,9 +1,9 @@
 /* Bundle display name */
-"CFBundleDisplayName" = "SimpleX NSE";
+"CFBundleDisplayName" = "Study Messenger NSE";
 
 /* Bundle name */
-"CFBundleName" = "SimpleX NSE";
+"CFBundleName" = "Study Messenger NSE";
 
 /* Copyright (human-readable) */
-"NSHumanReadableCopyright" = "Autorská práva © 2022 SimpleX Chat. Všechna práva vyhrazena.";
+"NSHumanReadableCopyright" = "Autorská práva © 2022 Study Messenger. Všechna práva vyhrazena.";
 

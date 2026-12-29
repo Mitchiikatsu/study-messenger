@@ -72,8 +72,8 @@ const val TERMINAL_NAME_REPEAT_SECONDS = 450
 const val TERMINAL_HEADING_RATIO = 1.25f
 private const val CHAT_LINE_HEIGHT_RATIO = 22f / 16f
 private const val CHAT_LINE_HEIGHT_CONTRAST_SLOPE = 0.1515f
-const val INTER_CAP_HEIGHT = 2048f / 2816f
-const val INTER_LINE_HEIGHT = 3408f / 2816f
+const val INTER_CAP_HEIGHT = 668f / 1000f // STUDY
+const val INTER_LINE_HEIGHT = 1240f / 1000f // STUDY: of Atkinson Hyperlegible, which `Inter` now names
 private val CHAT_LINE_HEIGHT_STYLE = LineHeightStyle(LineHeightStyle.Alignment.Proportional, LineHeightStyle.Trim.None)
 
 @Composable

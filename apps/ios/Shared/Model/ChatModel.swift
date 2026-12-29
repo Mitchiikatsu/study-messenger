@@ -544,6 +544,7 @@ final class ChatModel: ObservableObject {
         if let i = getUserIndex(user) {
             users.remove(at: i)
         }
+        StudyStore.shared.forget(StudyStore.userKey(user.userId)) // STUDY
     }
 
     func hasChat(_ id: String) -> Bool {
@@ -1022,6 +1023,7 @@ final class ChatModel: ObservableObject {
     }
 
     func clearChat(_ cInfo: ChatInfo) {
+        if cInfo.groupChatScope() == nil { StudyStore.shared.forget(StudyStore.chatKey(cInfo), progress: false) } // STUDY
         // clear preview
         if let chat = getChat(cInfo.id) {
             self.decreaseUnreadCounter(user: self.currentUser!, chat: chat)
@@ -1324,6 +1326,7 @@ final class ChatModel: ObservableObject {
 
     // Spec: spec/state.md#removeChat
     func removeChat(_ id: String) {
+        StudyStore.shared.forget(StudyStore.userKey(currentUser?.userId ?? 0) + id) // STUDY
         var groupId: Int64?
         withAnimation {
             if let i = getChatIndex(id) {

@@ -98,23 +98,11 @@ fun OnboardingImage(
             modifier = Modifier.fillMaxWidth().then(modifier)
         )
     } else {
-        val isDark = isInDarkTheme()
-        val stops = if (isDark) darkStops else lightStops
-        val scale = if (isDark) 1.5f else 1.2f
         Box(
             modifier
                 .aspectRatio(aspectRatio)
                 .clip(RoundedCornerShape(24.dp))
-                .drawBehind {
-                    val gp = gradientPoints(size.height / size.width, scale)
-                    drawRect(
-                        Brush.linearGradient(
-                            colorStops = stops,
-                            start = Offset(gp.startX * size.width, gp.startY * size.height),
-                            end = Offset(gp.endX * size.width, gp.endY * size.height)
-                        )
-                    )
-                },
+                .background(MaterialTheme.colors.surface), // STUDY
             contentAlignment = Alignment.Center
         ) {
             Icon(

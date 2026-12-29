@@ -26,7 +26,7 @@ struct YourNetworkView: View {
     @Environment(\.colorScheme) var colorScheme: ColorScheme
     @State private var serverOperators: [ServerOperator] = []
     @State private var selectedOperatorIds = Set<Int64>()
-    @State private var notificationMode: NotificationsMode = .instant
+    @State private var notificationMode: NotificationsMode = StudyBrand.push ? .instant : .off // STUDY
     @State private var sheetItem: YourNetworkSheet? = nil
     @State private var nextStepNavLinkActive = false
     @State private var justOpened = true
@@ -75,7 +75,7 @@ struct YourNetworkView: View {
 
                 VStack(alignment: .leading, spacing: 20) {
                     configureRoutersButton()
-                    configureNotificationsButton()
+                    if StudyBrand.push { configureNotificationsButton() } // STUDY
                 }
                 .padding(.top, 15)
                 .padding(.bottom, 15)

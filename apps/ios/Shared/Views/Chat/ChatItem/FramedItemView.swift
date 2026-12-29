@@ -238,6 +238,8 @@ struct FramedItemView: View {
                 if hasText {
                     ciMsgContentView(chatItem, stripLink: chatLink.connLinkStr)
                 }
+            case .study: // STUDY
+                StudyMessage(chat: chat, chatItem: chatItem) { ciMsgContentView(chatItem) }
             case let .unknown(_, text: text):
                 if chatItem.file == nil {
                     ciMsgContentView(chatItem)

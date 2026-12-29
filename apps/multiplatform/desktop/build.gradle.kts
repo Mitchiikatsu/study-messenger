@@ -1,3 +1,4 @@
+import java.util.Properties // STUDY
 import org.gradle.internal.extensions.stdlib.toDefaultLowerCase
 import org.jetbrains.compose.desktop.application.dsl.TargetFormat
 import org.jetbrains.compose.desktop.application.tasks.AbstractJPackageTask
@@ -27,6 +28,8 @@ kotlin {
 }
 
 // https://github.com/JetBrains/compose-multiplatform/tree/master/tutorials/Native_distributions_and_local_execution
+val brand = Properties().apply { load(rootProject.file("../../study/brand.properties").reader()) } // STUDY
+
 compose {
   desktop {
     application {
@@ -45,7 +48,7 @@ compose {
         jvmArgs += "--add-exports=java.desktop/com.apple.eawt.event=ALL-UNNAMED"
       }
       nativeDistributions {
-        copyright = "(c) 2020-2026 SimpleX Chat"
+        copyright = "Based on SimpleX Chat, (c) 2020-2026 SimpleX Chat"
         // For debugging via VisualVM
         if (debugJava) {
           modules("jdk.zipfs", "jdk.unsupported", "jdk.management.agent")
@@ -72,23 +75,23 @@ compose {
           appCategory = "Messenger"
         }
         windows {
-          packageName = "SimpleX"
+          packageName = brand.getProperty("app.name") // STUDY
           iconFile.set(project.file("src/jvmMain/resources/distribute/simplex.ico"))
           console = false
           perUserInstall = false
           dirChooser = true
           shortcut = true
-          upgradeUuid = "CC9EFBC8-AFFF-40D8-BB69-FCD7CE99EFB9"
+          upgradeUuid = "7B0E5B7A-2C35-4E0B-9C53-5D8A1F6E3C41" // STUDY: our own, or it would replace the official app
         }
         macOS {
-          packageName = "SimpleX"
+          packageName = brand.getProperty("app.name") // STUDY
           iconFile.set(project.file("src/jvmMain/resources/distribute/simplex.icns"))
           appCategory = "public.app-category.social-networking"
-          bundleID = "chat.simplex.app"
+          bundleID = brand.getProperty("app.id")
           infoPlist {
             extraKeysRawXml = """
               <key>NSMicrophoneUsageDescription</key>
-              <string>SimpleX needs microphone access to record voice messages</string>
+              <string>The app needs microphone access to record voice messages</string>
               <key>CFBundleURLTypes</key>
               <array>
                 <dict>
@@ -122,9 +125,9 @@ compose {
           }
         }
         if (os.contains("mac") || os.contains("win")) {
-          packageName = "SimpleX"
+          packageName = brand.getProperty("app.name") // STUDY
         } else {
-          packageName = "simplex"
+          packageName = "study-messenger"
         }
         // Packaging requires to have version like MAJOR.MINOR.PATCH
         var adjustedVersion = rootProject.extra["desktop.version_name"] as String

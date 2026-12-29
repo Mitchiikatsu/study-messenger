@@ -15,6 +15,7 @@ import chat.simplex.common.model.ChatLayoutMode
 import chat.simplex.common.platform.*
 import chat.simplex.common.ui.theme.ThemeManager.colorFromReadableHex
 import chat.simplex.common.ui.theme.ThemeManager.toReadableHex
+import chat.simplex.common.study.*
 import chat.simplex.common.views.helpers.*
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.serialization.SerialName
@@ -598,7 +599,7 @@ data class ThemeModeOverride (
       ThemeModeOverride(
         mode = mode,
         colors = ThemeOverrides(base = base).withFilledColors(base, null, null, null, null, null),
-        wallpaper = ThemeWallpaper(preset = PresetWallpaper.SCHOOL.filename)
+        wallpaper = ThemeWallpaper() // STUDY: plain background by default
       )
   }
 }
@@ -614,7 +615,7 @@ fun canvasColorForCurrentTheme(): Color {
   val theme = CurrentColors.value
   val c = theme.colors
   return when (theme.base) {
-    DefaultTheme.LIGHT -> c.background.mixWith(c.onBackground, 0.94f)
+    DefaultTheme.LIGHT -> c.background // STUDY: already darker than the cards
     DefaultTheme.SIMPLEX -> c.background.darker(0.4f)
     else -> c.background
   }
@@ -668,47 +669,47 @@ val DEFAULT_END_MODAL_WIDTH = 388.dp
 val DEFAULT_MAX_IMAGE_WIDTH = 500.dp
 
 val DarkColorPalette = darkColors(
-  primary = SimplexBlue,  // If this value changes also need to update #0088ff in string resource files
-  primaryVariant = SimplexBlue,
-  secondary = HighOrLowlight,
-  secondaryVariant = DarkGray,
-//  background = Color.Black,
-  surface = Color(0xFF222222),
-//  background = Color(0xFF121212),
-  error = Color.Red,
-  onBackground = Color(0xFFFFFBFA),
-  onSurface = Color(0xFFFFFBFA),
-//  onError: Color = Color.Black,
+  // STUDY: from design-tokens.json
+  primary = StationeryDark.action,
+  primaryVariant = StationeryDark.action,
+  secondary = StationeryDark.inkSoft,
+  secondaryVariant = StationeryDark.line,
+  background = StationeryDark.background,
+  surface = StationeryDark.surface,
+  error = StationeryDark.danger,
+  onPrimary = StationeryDark.onAction,
+  onBackground = StationeryDark.ink,
+  onSurface = StationeryDark.ink,
 )
 val DarkColorPaletteApp = AppColors(
-  title = SimplexBlue,
-  primaryVariant2 = Color(0xFF18262E),
-  sentMessage = Color(0xFF18262E),
-  sentQuote = Color(0xFF1D3847),
-  receivedMessage = Color(0xff262627),
-  receivedQuote = Color(0xff373739),
+  title = StationeryDark.ink, // STUDY
+  primaryVariant2 = StationeryDark.sentQuote,
+  sentMessage = StationeryDark.sent,
+  sentQuote = StationeryDark.sentQuote,
+  receivedMessage = StationeryDark.received,
+  receivedQuote = StationeryDark.receivedQuote,
 )
 
 val LightColorPalette = lightColors(
-  primary = SimplexBlue,  // If this value changes also need to update #0088ff in string resource files
-  primaryVariant = SimplexBlue,
-  secondary = HighOrLowlight,
-  secondaryVariant = LightGray,
-  error = Color.Red,
-//  background = Color.White,
-  surface = Color.White,
-//  onPrimary = Color.White,
-//  onSecondary = Color.Black,
-//  onBackground = Color.Black,
-//  onSurface = Color.Black,
+  // STUDY: from design-tokens.json
+  primary = StationeryLight.action,
+  primaryVariant = StationeryLight.action,
+  secondary = StationeryLight.inkSoft,
+  secondaryVariant = StationeryLight.line,
+  background = StationeryLight.background,
+  surface = StationeryLight.surface,
+  error = StationeryLight.danger,
+  onPrimary = StationeryLight.onAction,
+  onBackground = StationeryLight.ink,
+  onSurface = StationeryLight.ink,
 )
 val LightColorPaletteApp = AppColors(
-  title = SimplexBlue,
-  primaryVariant2 = Color(0xFFE9F7FF),
-  sentMessage = Color(0xFFE9F7FF),
-  sentQuote = Color(0xFFD6F0FF),
-  receivedMessage = Color(0xfff5f5f6),
-  receivedQuote = Color(0xffececee),
+  title = StationeryLight.ink, // STUDY
+  primaryVariant2 = StationeryLight.sentQuote,
+  sentMessage = StationeryLight.sent,
+  sentQuote = StationeryLight.sentQuote,
+  receivedMessage = StationeryLight.received,
+  receivedQuote = StationeryLight.receivedQuote,
 )
 
 val SimplexColorPalette = darkColors(

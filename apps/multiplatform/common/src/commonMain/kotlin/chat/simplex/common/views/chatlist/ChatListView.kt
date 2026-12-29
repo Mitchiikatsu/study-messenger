@@ -519,7 +519,7 @@ private fun BoxScope.NewChatSheetFloatingButton(oneHandUI: State<Boolean>, stopp
       focusedElevation = 0.dp,
     ),
     backgroundColor = if (!stopped) MaterialTheme.colors.primary else MaterialTheme.colors.secondary,
-    contentColor = Color.White
+    contentColor = MaterialTheme.colors.onPrimary // STUDY
   ) {
     Icon(painterResource(MR.images.ic_edit_filled), stringResource(MR.strings.add_contact_or_create_group), Modifier.size(22.dp * fontSizeSqrtMultiplier))
   }
@@ -537,7 +537,7 @@ private fun ConnectButton(text: String, onClick: () -> Unit) {
     contentPadding = PaddingValues(horizontal = DEFAULT_PADDING, vertical = DEFAULT_PADDING_HALF),
     modifier = Modifier.height(42.dp)
   ) {
-    Text(text, color = Color.White)
+    Text(text, color = MaterialTheme.colors.onPrimary)
   }
 }
 
@@ -622,7 +622,7 @@ private fun ChatListToolbar(userPickerState: MutableStateFlow<AnimatedViewState>
               painterResource(MR.images.ic_edit_filled),
               stringResource(MR.strings.add_contact_or_create_group),
               Modifier.size(sp16),
-              tint = Color.White
+              tint = MaterialTheme.colors.onPrimary
             )
           }
         }
@@ -1127,7 +1127,7 @@ private fun BoxScope.ChatList(searchText: MutableState<TextFieldValue>, listStat
           }
         }
       }
-    } else if (chatModel.bannerSlotFree(ChatListBanner.BadgePitch) && !supporterBannerShown.value && noShownBadge() && chatModel.chats.value.size > 3) {
+    } else if (false && chatModel.bannerSlotFree(ChatListBanner.BadgePitch) && /* STUDY: no fundraising */ !supporterBannerShown.value && noShownBadge() && chatModel.chats.value.size > 3) {
       item {
         SideEffect { chatModel.chatListBanner = ChatListBanner.BadgePitch }
         Box(Modifier.zIndex(1f).padding(16.dp)) {

@@ -1,3 +1,5 @@
+import java.util.Properties // STUDY
+
 plugins {
   kotlin("multiplatform")
   id("org.jetbrains.compose")
@@ -174,6 +176,14 @@ multiplatformResources {
 
 buildConfig {
   forClass("BuildConfigCommon") {
+    // STUDY: shown in About
+    val brand = Properties().apply { rootProject.file("../../study/brand.properties").reader().use { load(it) } }
+    val servers = Properties().apply { rootProject.file("../../study/servers.properties").takeIf { it.exists() }?.reader()?.use { load(it) } }
+    buildConfigField("String", "APP_NAME", "\"${brand.getProperty("app.name")}\"")
+    buildConfigField("String", "APP_ID", "\"${brand.getProperty("app.id")}\"")
+    buildConfigField("String", "SMP_SERVERS", "\"${servers.getProperty("servers.smp", "")}\"")
+    buildConfigField("String", "XFTP_SERVERS", "\"${servers.getProperty("servers.xftp", "")}\"")
+    buildConfigField("String", "SOURCE_URL", "\"${brand.getProperty("source.url")}\"")
     buildConfigField("String", "ANDROID_VERSION_NAME", "\"${extra["android.version_name"]}\"")
     buildConfigField("int", "ANDROID_VERSION_CODE", "${extra["android.version_code"]}")
     buildConfigField("String", "DESKTOP_VERSION_NAME", "\"${extra["desktop.version_name"]}\"")

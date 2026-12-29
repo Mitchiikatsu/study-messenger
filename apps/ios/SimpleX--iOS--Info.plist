@@ -4,7 +4,7 @@
 <dict>
 	<key>BGTaskSchedulerPermittedIdentifiers</key>
 	<array>
-		<string>chat.simplex.app.receive</string>
+		<string>app.studymessenger.placeholder.receive</string>
 	</array>
 	<key>CFBundleIcons</key>
 	<dict>
@@ -36,7 +36,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>chat.simplex.app</string>
+			<string>app.studymessenger.placeholder</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>simplex</string>
@@ -46,7 +46,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>chat.simplex.app.deeplink</string>
+			<string>app.studymessenger.placeholder.deeplink</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>simplexchat</string>
@@ -59,11 +59,21 @@
 	<array>
 		<string>INStartCallIntent</string>
 	</array>
+	<key>StudySMPServers</key>
+	<string>$(STUDY_SMP_SERVERS)</string>
+	<key>StudyXFTPServers</key>
+	<string>$(STUDY_XFTP_SERVERS)</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>AtkinsonHyperlegible-Regular.ttf</string>
+		<string>AtkinsonHyperlegible-Bold.ttf</string>
+		<string>AtkinsonHyperlegible-Italic.ttf</string>
+		<string>AtkinsonHyperlegible-BoldItalic.ttf</string>
+	</array>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>audio</string>
 		<string>fetch</string>
-		<string>remote-notification</string>
 		<string>voip</string>
 	</array>
 	<key>UIDesignRequiresCompatibility</key>

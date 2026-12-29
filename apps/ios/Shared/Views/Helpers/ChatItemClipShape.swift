@@ -15,7 +15,7 @@ import SimpleXChat
 /// by retaining pill shape, even when ``ChatItem``'s height is less that twice its corner radius
 struct ChatItemClipped: ViewModifier {
     @AppStorage(DEFAULT_CHAT_ITEM_ROUNDNESS) private var roundness = defaultChatItemRoundness
-    @AppStorage(DEFAULT_CHAT_ITEM_TAIL) private var tailEnabled = true
+    @AppStorage(DEFAULT_CHAT_ITEM_TAIL) private var tailEnabled = false // STUDY
     @Environment(\.terminalLayout) private var terminal
     private let chatItem: (content: CIContent, chatDir: CIDirection)?
     private let tailVisible: Bool
@@ -82,7 +82,7 @@ struct ChatTailPadding: ViewModifier {
     }
 }
 
-let msgRectMaxRadius: Double = 18
+let msgRectMaxRadius: Double = Double(StationerySize.bubble) / defaultChatItemRoundness // STUDY
 private let msgBubbleMaxRadius: Double = msgRectMaxRadius * 1.2
 private let msgTailWidth: Double = 9
 private let msgTailMinHeight: Double = msgTailWidth * 1.254 // ~56deg

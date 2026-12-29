@@ -33,11 +33,7 @@ fun HowItWorks(user: User?, onboardingStage: SharedPreference<OnboardingStage>? 
       ReadableText(MR.strings.why_built_p1, padding = paraPadding)
       ReadableText(MR.strings.why_built_p2, padding = paraPadding)
       ReadableText(MR.strings.why_built_p3, padding = paraPadding)
-      ReadableText(MR.strings.why_built_p4, padding = paraPadding)
-      ReadableText(MR.strings.why_built_p5, padding = paraPadding)
-      ReadableText(MR.strings.why_built_p6, padding = paraPadding)
-      ReadableText(MR.strings.why_built_p7, padding = paraPadding)
-      ReadableText(MR.strings.why_built_tagline, padding = paraPadding)
+      // STUDY: our own three paragraphs, the rest of upstream's text is left out
       if (onboardingStage == null && appPrefs.oneHandUI.state.value) Spacer(Modifier.height(AppBarHeight * fontSizeSqrtMultiplier))
     }
     if (onboardingStage != null) {

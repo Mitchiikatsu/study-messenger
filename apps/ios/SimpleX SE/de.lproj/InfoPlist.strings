@@ -1,9 +1,9 @@
 /* Bundle display name */
-"CFBundleDisplayName" = "SimpleX SE";
+"CFBundleDisplayName" = "Study Messenger SE";
 
 /* Bundle name */
-"CFBundleName" = "SimpleX SE";
+"CFBundleName" = "Study Messenger SE";
 
 /* Copyright (human-readable) */
-"NSHumanReadableCopyright" = "Copyright © 2025 SimpleX Chat. Alle Rechte vorbehalten.";
+"NSHumanReadableCopyright" = "Copyright © 2025 Study Messenger. Alle Rechte vorbehalten.";
 

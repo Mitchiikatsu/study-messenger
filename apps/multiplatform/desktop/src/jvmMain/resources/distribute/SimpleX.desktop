@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
-Name=SimpleX Chat
-Comment=Private and secure open-source messenger - no user IDs (not even random numbers)
+Name=Study Messenger
+Comment=End-to-end encrypted chats for study groups. Based on SimpleX Chat.
 Exec=/opt/simplex/bin/simplex %u
 Icon=/opt/simplex/lib/simplex
 Categories=Network;Chat;

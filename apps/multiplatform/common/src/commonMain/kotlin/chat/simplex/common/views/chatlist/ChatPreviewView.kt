@@ -24,6 +24,7 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.*
 import androidx.compose.ui.unit.*
+import chat.simplex.common.study.* // STUDY
 import chat.simplex.common.ui.theme.*
 import chat.simplex.common.views.helpers.*
 import chat.simplex.common.model.*
@@ -528,6 +529,7 @@ fun ChatPreviewView(
             }
           }
         }
+        StudyChip(chat) // STUDY
       }
     }
   }

@@ -125,6 +125,7 @@ data class GitHubAsset(
 )
 
 fun showAppUpdateNotice() {
+  if (BuildConfigCommon.APP_ID != "chat.simplex.app") return // STUDY: it would offer the official app
   AlertManager.shared.showAlertDialogButtonsColumn(
     generalGetString(MR.strings.app_check_for_updates_notice_title),
     text = generalGetString(MR.strings.app_check_for_updates_notice_desc),
@@ -177,6 +178,7 @@ private fun createUpdateJob() {
 
 
 fun checkForUpdate() {
+  if (BuildConfigCommon.APP_ID != "chat.simplex.app") return // STUDY: it would install the official app
   Log.d(TAG, "Checking for update")
   val currentSemVer = SemVer.fromCurrentVersionName()
   if (currentSemVer == null) {

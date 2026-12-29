@@ -1255,7 +1255,13 @@ fun Modifier.clipChatItem(chatItem: ChatItem? = null, tailVisible: Boolean = fal
       }
     }
     // RoundRect hit-tests correctly — no bug here, keep the antialiased Modifier.clip.
-    is ShapeStyle.RoundRect -> this.clip(RoundedCornerShape(style.radius * cornerRoundness))
+    is ShapeStyle.RoundRect -> {
+      // STUDY: a small corner on the sender's side instead of a tail
+      val r = style.radius * cornerRoundness
+      val point = if (tailVisible) min(r, chat.simplex.common.study.StationerySize.bubbleTail) else r
+      val sent = chatItem?.chatDir?.sent
+      this.clip(if (sent == null) RoundedCornerShape(r) else RoundedCornerShape(r, r, if (sent) point else r, if (sent) r else point))
+    }
   }
 }
 

@@ -1,0 +1,8 @@
+servers.properties
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+bot/node_modules/
+bot/data/

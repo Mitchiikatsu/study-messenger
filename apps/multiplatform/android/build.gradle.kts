@@ -1,5 +1,7 @@
 @file:Suppress("UnstableApiUsage")
 
+import java.util.Properties // STUDY
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.compose")
@@ -8,11 +10,14 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
+// STUDY: the app's identity comes from study/brand.properties
+val brand = Properties().apply { rootProject.file("../../study/brand.properties").reader().use { load(it) } }
+
 android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "chat.simplex.app"
+        applicationId = brand.getProperty("app.id") // STUDY
         namespace = "chat.simplex.app"
         minSdk = 26
         targetSdk = 36
@@ -31,7 +36,7 @@ android {
             }
         }
         manifestPlaceholders["app_name"] = "@string/app_name"
-        manifestPlaceholders["provider_authorities"] = "chat.simplex.app.provider"
+        manifestPlaceholders["provider_authorities"] = "${brand.getProperty("app.id")}.provider" // STUDY
         manifestPlaceholders["extract_native_libs"] = rootProject.extra["compression.level"] as Int != 0
     }
 
@@ -56,7 +61,7 @@ android {
             isDebuggable = rootProject.extra["enable_debuggable"] as Boolean
             manifestPlaceholders["app_name"] = rootProject.extra["app.name"] as String
             // Provider can"t be the same for different apps on the same device
-            manifestPlaceholders["provider_authorities"] = "chat.simplex.app${rootProject.extra["application_id.suffix"]}.provider"
+            manifestPlaceholders["provider_authorities"] = "${brand.getProperty("app.id")}${rootProject.extra["application_id.suffix"]}.provider" // STUDY
         }
         release {
             isMinifyEnabled = false

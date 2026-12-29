@@ -47,10 +47,10 @@
 "**e2e encrypted** video call" = "**端到端加密** 视频通话";
 
 /* No comment provided by engineer. */
-"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**更私密**：每20分钟检查新消息。设备令牌和 SimpleX Chat 服务器共享，但是不会共享有您有多少联系人或者消息。";
+"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**更私密**：每20分钟检查新消息。设备令牌和 Study Messenger 服务器共享，但是不会共享有您有多少联系人或者消息。";
 
 /* No comment provided by engineer. */
-"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**最私密**：不使用 SimpleX Chat 通知服务器，在后台定期检查消息（取决于您多经常使用应用程序）。";
+"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**最私密**：不使用 Study Messenger 通知服务器，在后台定期检查消息（取决于您多经常使用应用程序）。";
 
 /* No comment provided by engineer. */
 "**Please note**: using the same database on two devices will break the decryption of messages from your connections, as a security protection." = "**请注意**: 在两台设备上使用相同的数据库将破坏来自您的连接的消息解密，作为一种安全保护.";
@@ -59,7 +59,7 @@
 "**Please note**: you will NOT be able to recover or change passphrase if you lose it." = "**请注意**：如果您丢失密码，您将无法恢复或者更改密码。";
 
 /* No comment provided by engineer. */
-"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**推荐**：设备令牌和通知会发送至 SimpleX Chat 通知服务器，但是消息内容、大小或者发送人不会。";
+"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**推荐**：设备令牌和通知会发送至 Study Messenger 通知服务器，但是消息内容、大小或者发送人不会。";
 
 /* No comment provided by engineer. */
 "**Scan / Paste link**: to connect via a link you received." = "**扫描/粘贴链接**：用您收到的链接连接。";
@@ -337,7 +337,7 @@ channel relay bar */
 "`a + b`" = "\\`a + b`";
 
 /* email text */
-"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>你好！</p>\n<p><a href=\"%@\">通过 SimpleX Chat 联系我</a></p>";
+"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>你好！</p>\n<p><a href=\"%@\">通过 Study Messenger 联系我</a></p>";
 
 /* No comment provided by engineer. */
 "~strike~" = "\\~删去~";
@@ -430,7 +430,7 @@ time interval */
 "About operators" = "关于运营方";
 
 /* No comment provided by engineer. */
-"About SimpleX Chat" = "关于SimpleX Chat";
+"About SimpleX Chat" = "关于Study Messenger";
 
 /* No comment provided by engineer. */
 "above, then choose:" = "上面，然后选择：";
@@ -509,7 +509,7 @@ swipe action */
 "Add" = "添加";
 
 /* No comment provided by engineer. */
-"Add address to your profile, so that your SimpleX contacts can share it with other people. Profile update will be sent to your SimpleX contacts." = "将地址添加到你的个人资料，让你的 SimpleX 联系人可以与其他人分享。个人资料更新将发送给你的 SimpleX 联系人。";
+"Add address to your profile, so that your SimpleX contacts can share it with other people. Profile update will be sent to your SimpleX contacts." = "将地址添加到你的个人资料，让你的 Study Messenger 联系人可以与其他人分享。个人资料更新将发送给你的 Study Messenger 联系人。";
 
 /* No comment provided by engineer. */
 "Add badge" = "添加徽章";
@@ -743,7 +743,7 @@ swipe action */
 "Allow to send files and media." = "允许发送文件和媒体。";
 
 /* No comment provided by engineer. */
-"Allow to send SimpleX links." = "允许发送 SimpleX 链接。";
+"Allow to send SimpleX links." = "允许发送 Study Messenger 链接。";
 
 /* No comment provided by engineer. */
 "Allow to send voice messages." = "允许发送语音消息。";
@@ -986,7 +986,7 @@ swipe action */
 "Balance start" = "余额起始时间";
 
 /* No comment provided by engineer. */
-"Be free\nin your network" = "在你的网络中\n保持自由";
+"Be free\nin your network" = "Study together,\nprivately";
 
 /* No comment provided by engineer. */
 "Be free in your network." = "在你的网络中自由畅行。";
@@ -1303,7 +1303,7 @@ alert subtitle */
 "Channel profile was changed. If you save it, the updated profile will be sent to channel subscribers." = "频道资料已更改。如果保存，更新后的资料将发送给频道订阅者。";
 
 /* No comment provided by engineer. */
-"Channel SimpleX name" = "频道的 SimpleX 名称";
+"Channel SimpleX name" = "频道的 Study Messenger 名称";
 
 /* alert title */
 "Channel temporarily unavailable" = "频道暂时不可用";
@@ -1593,7 +1593,7 @@ server test step */
 "Connect to desktop" = "连接到桌面";
 
 /* No comment provided by engineer. */
-"connect to SimpleX Chat developers." = "连接到 SimpleX Chat 开发者。";
+"connect to SimpleX Chat developers." = "连接到 Study Messenger 开发者。";
 
 /* No comment provided by engineer. */
 "Connect to your friends faster." = "更快地与您的朋友联系。";
@@ -1602,7 +1602,7 @@ server test step */
 "Connect to yourself?\nThis is your own one-time link!" = "与自己建立联系？\n这是您自己的一次性链接！";
 
 /* new chat sheet title */
-"Connect to yourself?\nThis is your own SimpleX address!" = "与自己建立联系？\n这是您自己的 SimpleX 地址！";
+"Connect to yourself?\nThis is your own SimpleX address!" = "与自己建立联系？\n这是您自己的 Study Messenger 地址！";
 
 /* new chat sheet title */
 "Connect via contact address" = "通过联系地址连接";
@@ -1782,7 +1782,7 @@ server test step */
 "contact should accept…" = "联系人应当接受…";
 
 /* No comment provided by engineer. */
-"Contact SimpleX team" = "联系 SimpleX 团队";
+"Contact SimpleX team" = "联系 Study Messenger 团队";
 
 /* No comment provided by engineer. */
 "Contact will be deleted - this cannot be undone!" = "联系人将被删除-这是无法撤消的！";
@@ -1869,7 +1869,7 @@ server test step */
 "Create queue" = "创建队列";
 
 /* No comment provided by engineer. */
-"Create SimpleX address" = "创建 SimpleX 地址";
+"Create SimpleX address" = "创建 Study Messenger 地址";
 
 /* No comment provided by engineer. */
 "Create your address" = "创建地址";
@@ -2256,10 +2256,10 @@ alert button */
 "Device" = "设备";
 
 /* No comment provided by engineer. */
-"Device authentication is disabled. Turning off SimpleX Lock." = "设备验证已禁用。 SimpleX 已解锁。";
+"Device authentication is disabled. Turning off SimpleX Lock." = "设备验证已禁用。 Study Messenger 已解锁。";
 
 /* No comment provided by engineer. */
-"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "没有启用设备验证。一旦启用设备验证，您可以通过设置打开 SimpleX 锁定。";
+"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "没有启用设备验证。一旦启用设备验证，您可以通过设置打开 Study Messenger 锁定。";
 
 /* No comment provided by engineer. */
 "different migration in the app/database: %@ / %@" = "应用程序/数据库中的不同迁移：%@ / %@";
@@ -2298,7 +2298,7 @@ alert button */
 "Disable for all" = "全部禁用";
 
 /* authentication reason */
-"Disable SimpleX Lock" = "禁用 SimpleX 锁定";
+"Disable SimpleX Lock" = "禁用 Study Messenger 锁定";
 
 /* No comment provided by engineer. */
 "disabled" = "关闭";
@@ -2358,7 +2358,7 @@ alert button */
 "Do NOT use private routing." = "不要使用私有路由。";
 
 /* No comment provided by engineer. */
-"Do NOT use SimpleX for emergency calls." = "请勿使用 SimpleX 进行紧急通话。";
+"Do NOT use SimpleX for emergency calls." = "请勿使用 Study Messenger 进行紧急通话。";
 
 /* No comment provided by engineer. */
 "Documents:" = "文档：";
@@ -2494,7 +2494,7 @@ chat item action */
 "Enable self-destruct passcode" = "启用自毁密码";
 
 /* authentication reason */
-"Enable SimpleX Lock" = "启用 SimpleX 锁定";
+"Enable SimpleX Lock" = "启用 Study Messenger 锁定";
 
 /* No comment provided by engineer. */
 "Enable TCP keep-alive" = "启用 TCP 保持活跃状态";
@@ -3226,7 +3226,7 @@ servers warning */
 "Get notified when mentioned." = "被提及时收到通知。";
 
 /* No comment provided by engineer. */
-"Get SimpleX name" = "设置 SimpleX 名称";
+"Get SimpleX name" = "设置 Study Messenger 名称";
 
 /* No comment provided by engineer. */
 "Get started" = "开始使用";
@@ -3376,7 +3376,7 @@ servers warning */
 "How long?" = "多长时间？";
 
 /* No comment provided by engineer. */
-"How SimpleX works" = "SimpleX的工作原理";
+"How SimpleX works" = "Study Messenger的工作原理";
 
 /* No comment provided by engineer. */
 "How to" = "如何";
@@ -3526,7 +3526,7 @@ servers warning */
 "Initial role" = "初始角色";
 
 /* No comment provided by engineer. */
-"Install SimpleX Chat for terminal" = "安装用于终端的 SimpleX Chat";
+"Install SimpleX Chat for terminal" = "安装用于终端的 Study Messenger";
 
 /* No comment provided by engineer. */
 "Instant" = "即时";
@@ -3808,7 +3808,7 @@ servers warning */
 "Less traffic on mobile networks." = "消耗更少的移动网络数据。";
 
 /* No comment provided by engineer. */
-"Let people connect to you via name registered with your SimpleX address." = "让别人通过用你的 SimpleX 地址注册的名称和你建立联系。";
+"Let people connect to you via name registered with your SimpleX address." = "让别人通过用你的 Study Messenger 地址注册的名称和你建立联系。";
 
 /* No comment provided by engineer. */
 "Let people join via name registered with this channel link." = "让别人通过用这个频道链接注册的名称加入。";
@@ -3817,7 +3817,7 @@ servers warning */
 "Let someone connect to you" = "让某人连接到你";
 
 /* email subject */
-"Let's talk in SimpleX Chat" = "让我们一起在 SimpleX Chat 里聊天";
+"Let's talk in SimpleX Chat" = "Let's talk privately";
 
 /* No comment provided by engineer. */
 "Light" = "浅色";
@@ -3982,7 +3982,7 @@ servers warning */
 "Members can send files and media." = "群组成员可以发送文件和媒体。";
 
 /* No comment provided by engineer. */
-"Members can send SimpleX links." = "群成员可发送 SimpleX 链接。";
+"Members can send SimpleX links." = "群成员可发送 Study Messenger 链接。";
 
 /* No comment provided by engineer. */
 "Members can send voice messages." = "群组成员可以发送语音消息。";
@@ -4321,7 +4321,7 @@ servers warning */
 "No" = "否";
 
 /* No comment provided by engineer. */
-"No account. No phone. No email. No ID.\nThe most secure encryption." = "无需账号。无需电话号码。无需电子邮件。无需 ID。\n最安全的加密。";
+"No account. No phone. No email. No ID.\nThe most secure encryption." = "No account, phone number or email.\nEnd-to-end encrypted.";
 
 /* No comment provided by engineer. */
 "No active relays" = "没有已启用的中继";
@@ -4465,7 +4465,7 @@ servers warning */
 "Non-profit governance" = "非营利治理";
 
 /* No comment provided by engineer. */
-"None of your servers are set to resolve SimpleX names. Configure servers, or use a connection link." = "你的服务器没有一台被设定为解析 SimpleX 名称。配置服务器或使用连接链接。";
+"None of your servers are set to resolve SimpleX names. Configure servers, or use a connection link." = "你的服务器没有一台被设定为解析 Study Messenger 名称。配置服务器或使用连接链接。";
 
 /* No comment provided by engineer. */
 "Not a better lock on someone else's door. Not a nicer landlord that respects your privacy, but still keeps the record of all visitors. You are not a guest. You are home. No king can enter it - you are sovereign." = "别人家的门锁再好也比不上这里。房东再好也比不上这里，他既尊重你的隐私，又保留着所有访客的记录。你不是客人，你是家。没有国王能闯入--你是主人。";
@@ -4738,10 +4738,10 @@ alert button */
 "Other file errors:\n%@" = "其他文件错误:\n%@";
 
 /* No comment provided by engineer. */
-"Own a part of SimpleX Chat" = "拥有 SimpleX Chat 的一部分";
+"Own a part of SimpleX Chat" = "拥有 Study Messenger 的一部分";
 
 /* No comment provided by engineer. */
-"Own a part of SimpleX Chat! 🚀" = "拥有 SimpleX Chat 的一部分！🚀";
+"Own a part of SimpleX Chat! 🚀" = "拥有 Study Messenger 的一部分！🚀";
 
 /* member role */
 "owner" = "群主";
@@ -4948,7 +4948,7 @@ alert button */
 "Privacy: for owners and subscribers." = "隐私：保护所有者和订阅者。";
 
 /* No comment provided by engineer. */
-"Private and secure messaging." = "私密且安全的消息传递。";
+"Private and secure messaging." = "Messages, flashcards and focus timers for your group.";
 
 /* No comment provided by engineer. */
 "Private filenames" = "私密文件名";
@@ -4994,7 +4994,7 @@ alert button */
 
 /* alert message
 alert title */
-"Profile update will be sent to your SimpleX contacts." = "个人资料更新将发送给你的 SimpleX 联系人。";
+"Profile update will be sent to your SimpleX contacts." = "个人资料更新将发送给你的 Study Messenger 联系人。";
 
 /* No comment provided by engineer. */
 "Prohibit audio/video calls." = "禁止音频/视频通话。";
@@ -5027,7 +5027,7 @@ alert title */
 "Prohibit sending files and media." = "禁止发送文件和媒体。";
 
 /* No comment provided by engineer. */
-"Prohibit sending SimpleX links." = "禁止发送 SimpleX 链接。";
+"Prohibit sending SimpleX links." = "禁止发送 Study Messenger 链接。";
 
 /* No comment provided by engineer. */
 "Prohibit sending voice messages." = "禁止发送语音消息。";
@@ -5619,7 +5619,7 @@ chat item action */
 "Save servers?" = "保存服务器？";
 
 /* alert title */
-"Save SimpleX name?" = "保存 SimpleX 名称？";
+"Save SimpleX name?" = "保存 Study Messenger 名称？";
 
 /* alert title */
 "Save webpage settings?" = "要保存网页设置吗？";
@@ -5691,7 +5691,7 @@ chat item action */
 "Search links" = "搜索链接";
 
 /* No comment provided by engineer. */
-"Search or paste SimpleX link" = "搜索或粘贴 SimpleX 链接";
+"Search or paste SimpleX link" = "搜索或粘贴 Study Messenger 链接";
 
 /* No comment provided by engineer. */
 "Search videos" = "搜索视频";
@@ -5808,7 +5808,7 @@ chat item action */
 "Send request without message" = "发送无消息请求";
 
 /* No comment provided by engineer. */
-"Send the link via any messenger - it's secure. Ask to paste into SimpleX." = "通过任何通讯应用发送链接，这是安全的。请对方粘贴到 SimpleX 中。";
+"Send the link via any messenger - it's secure. Ask to paste into SimpleX." = "Send the link via any messenger - it's secure. Ask them to paste it into the app.";
 
 /* No comment provided by engineer. */
 "Send them from gallery or custom keyboards." = "发送它们来自图库或自定义键盘。";
@@ -6022,7 +6022,7 @@ chat item action */
 "Share address publicly" = "公开分享地址";
 
 /* alert title */
-"Share address with SimpleX contacts?" = "要与 SimpleX 联系人分享地址吗？";
+"Share address with SimpleX contacts?" = "要与 Study Messenger 联系人分享地址吗？";
 
 /* No comment provided by engineer. */
 "Share channel" = "分享频道";
@@ -6046,19 +6046,19 @@ chat item action */
 "Share relay address" = "分享中继地址";
 
 /* No comment provided by engineer. */
-"Share SimpleX address on social media." = "在社媒上分享 SimpleX 地址。";
+"Share SimpleX address on social media." = "在社媒上分享 Study Messenger 地址。";
 
 /* No comment provided by engineer. */
 "Share this 1-time invite link" = "分享此一次性邀请链接";
 
 /* No comment provided by engineer. */
-"Share to SimpleX" = "分享到 SimpleX";
+"Share to SimpleX" = "分享到 Study Messenger";
 
 /* No comment provided by engineer. */
 "Share via chat" = "通过聊天分享";
 
 /* No comment provided by engineer. */
-"Share with SimpleX contacts" = "与 SimpleX 联系人分享";
+"Share with SimpleX contacts" = "与 Study Messenger 联系人分享";
 
 /* No comment provided by engineer. */
 "Share your address" = "分享地址";
@@ -6070,7 +6070,7 @@ chat item action */
 "Short link" = "短链接";
 
 /* No comment provided by engineer. */
-"Short SimpleX address" = "SimpleX 短地址";
+"Short SimpleX address" = "Study Messenger 短地址";
 
 /* No comment provided by engineer. */
 "Show → on messages sent via private routing." = "显示 → 通过专用路由发送的信息.";
@@ -6103,25 +6103,25 @@ chat item action */
 "shown on your profile" = "在个人资料页上展示";
 
 /* No comment provided by engineer. */
-"SimpleX" = "SimpleX";
+"SimpleX" = "Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX address" = "SimpleX 地址";
+"SimpleX address" = "Study Messenger 地址";
 
 /* No comment provided by engineer. */
-"SimpleX Address" = "SimpleX 地址";
+"SimpleX Address" = "Study Messenger 地址";
 
 /* No comment provided by engineer. */
-"SimpleX address and 1-time links are safe to share via any messenger." = "可以通过任何消息应用安全分享 SimpleX 地址和一次性链接。";
+"SimpleX address and 1-time links are safe to share via any messenger." = "可以通过任何消息应用安全分享 Study Messenger 地址和一次性链接。";
 
 /* No comment provided by engineer. */
-"SimpleX address or 1-time link?" = "SimpleX 地址或一次性链接？";
+"SimpleX address or 1-time link?" = "Study Messenger 地址或一次性链接？";
 
 /* alert title */
 "SimpleX address settings" = "自动接受设置";
 
 /* simplex link type */
-"SimpleX channel link" = "SimpleX 频道链接";
+"SimpleX channel link" = "Study Messenger 频道链接";
 
 /* No comment provided by engineer. */
 "SimpleX Chat and Flux made an agreement to include Flux-operated servers into the app." = "SimpleX Chat 与 Flux 达成了协议，将由 Flux 控制的服务器纳入 SimpleX 应用。";
@@ -6130,55 +6130,55 @@ chat item action */
 "SimpleX Chat security was audited by Trail of Bits." = "SimpleX Chat 的安全性 由 Trail of Bits 审核。";
 
 /* simplex link type */
-"SimpleX contact address" = "SimpleX 联系地址";
+"SimpleX contact address" = "Study Messenger 联系地址";
 
 /* notification */
-"SimpleX encrypted message or connection event" = "SimpleX 加密的消息或连接事件";
+"SimpleX encrypted message or connection event" = "Study Messenger 加密的消息或连接事件";
 
 /* simplex link type */
-"SimpleX group link" = "SimpleX 群链接";
+"SimpleX group link" = "Study Messenger 群链接";
 
 /* chat feature */
-"SimpleX links" = "SimpleX 链接";
+"SimpleX links" = "Study Messenger 链接";
 
 /* No comment provided by engineer. */
-"SimpleX links are prohibited." = "此群禁止 SimpleX 链接。";
+"SimpleX links are prohibited." = "此群禁止 Study Messenger 链接。";
 
 /* No comment provided by engineer. */
-"SimpleX links not allowed" = "不允许SimpleX 链接";
+"SimpleX links not allowed" = "不允许Study Messenger 链接";
 
 /* No comment provided by engineer. */
-"SimpleX Lock" = "SimpleX 锁定";
+"SimpleX Lock" = "Study Messenger 锁定";
 
 /* No comment provided by engineer. */
-"SimpleX Lock mode" = "SimpleX 锁定模式";
+"SimpleX Lock mode" = "Study Messenger 锁定模式";
 
 /* No comment provided by engineer. */
-"SimpleX Lock not enabled!" = "未启用 SimpleX 锁定！";
+"SimpleX Lock not enabled!" = "未启用 Study Messenger 锁定！";
 
 /* No comment provided by engineer. */
-"SimpleX Lock turned on" = "已开启 SimpleX 锁定";
+"SimpleX Lock turned on" = "已开启 Study Messenger 锁定";
 
 /* No comment provided by engineer. */
-"SimpleX name" = "SimpleX 名称";
+"SimpleX name" = "Study Messenger 名称";
 
 /* No comment provided by engineer. */
-"SimpleX name error" = "SimpleX 名称错误";
+"SimpleX name error" = "Study Messenger 名称错误";
 
 /* alert title */
-"SimpleX name not verified" = "SimpleX 名称未验证";
+"SimpleX name not verified" = "Study Messenger 名称未验证";
 
 /* simplex link type */
-"SimpleX one-time invitation" = "SimpleX 一次性邀请";
+"SimpleX one-time invitation" = "Study Messenger 一次性邀请";
 
 /* No comment provided by engineer. */
 "SimpleX protocols reviewed by Trail of Bits." = "SimpleX 协议由 Trail of Bits 审阅。";
 
 /* No comment provided by engineer. */
-"SimpleX public names" = "SimpleX 公开名称";
+"SimpleX public names" = "Study Messenger 公开名称";
 
 /* simplex link type */
-"SimpleX relay address" = "SimpleX 中继地址";
+"SimpleX relay address" = "Study Messenger 中继地址";
 
 /* No comment provided by engineer. */
 "Simplified incognito mode" = "简化的隐身模式";
@@ -6287,7 +6287,7 @@ report reason */
 "Stop sharing address?" = "停止分享地址？";
 
 /* authentication reason */
-"Stop SimpleX" = "停止 SimpleX";
+"Stop SimpleX" = "停止 Study Messenger";
 
 /* No comment provided by engineer. */
 "Stopping chat" = "正在停止聊天";
@@ -6350,7 +6350,7 @@ report reason */
 "Subscribers can send files and media." = "订阅者可以发送文件和媒体。";
 
 /* No comment provided by engineer. */
-"Subscribers can send SimpleX links." = "订阅者可以发送 SimpleX 链接。";
+"Subscribers can send SimpleX links." = "订阅者可以发送 Study Messenger 链接。";
 
 /* No comment provided by engineer. */
 "Subscribers can send voice messages." = "订阅者可以发送语音消息。";
@@ -6375,13 +6375,13 @@ report reason */
 
 /* alert button
 alert title */
-"Support SimpleX" = "支持 SimpleX";
+"Support SimpleX" = "支持 Study Messenger";
 
 /* No comment provided by engineer. */
-"Support SimpleX and get a badge." = "支持 SimpleX 并获得徽章。";
+"Support SimpleX and get a badge." = "支持 Study Messenger 并获得徽章。";
 
 /* No comment provided by engineer. */
-"Support SimpleX to send larger files that stay available longer" = "支持 SimpleX 即可发送更大的文件，且保留更久";
+"Support SimpleX to send larger files that stay available longer" = "支持 Study Messenger 即可发送更大的文件，且保留更久";
 
 /* No comment provided by engineer. */
 "Support the project" = "支持项目";
@@ -6502,7 +6502,7 @@ server test failure */
 "Tests failed!" = "测试失败！";
 
 /* No comment provided by engineer. */
-"Thank you for installing SimpleX Chat!" = "感谢您安装 SimpleX Chat！";
+"Thank you for installing SimpleX Chat!" = "感谢您安装 Study Messenger！";
 
 /* No comment provided by engineer. */
 "Thanks to the users – [contribute via Weblate](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)!" = "感谢用户——[通过 Weblate 贡献](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)！";
@@ -6571,7 +6571,7 @@ server test failure */
 "The code you scanned is not a badge code." = "你扫描的代码不是徽章代码。";
 
 /* No comment provided by engineer. */
-"The code you scanned is not a SimpleX link QR code." = "您扫描的码不是 SimpleX 链接的二维码。";
+"The code you scanned is not a SimpleX link QR code." = "您扫描的码不是 Study Messenger 链接的二维码。";
 
 /* conn error description */
 "The connection reached the limit of undelivered messages" = "连接已达到未送达消息数量上限";
@@ -6592,7 +6592,7 @@ server test failure */
 "The encryption is working and the new encryption agreement is not required. It may result in connection errors!" = "加密正在运行，不需要新的加密协议。这可能会导致连接错误！";
 
 /* No comment provided by engineer. */
-"The first network where you own\nyour contacts and groups." = "第一个让你拥有\n自己的联系人和群组的网络。";
+"The first network where you own\nyour contacts and groups." = "End-to-end encrypted. No phone number, no email, no account.";
 
 /* No comment provided by engineer. */
 "The hash of the previous message is different." = "上一条消息的散列不同。";
@@ -6646,16 +6646,16 @@ server test failure */
 "The servers for new files of your current chat profile **%@**." = "当前聊天个人资料 **%@** 的新文件服务器。";
 
 /* alert message */
-"The SimpleX name @%@ is registered without SimpleX address. Add your SimpleX address to the name via the registration page." = "SimpleX 名称 @%@ 已注册但没有 SimpleX 地址。通过注册页将你的 SimpleX 地址添加到名称。";
+"The SimpleX name @%@ is registered without SimpleX address. Add your SimpleX address to the name via the registration page." = "Study Messenger 名称 @%@ 已注册但没有 Study Messenger 地址。通过注册页将你的 Study Messenger 地址添加到名称。";
 
 /* alert message */
-"The SimpleX name #%@ is registered without channel link. Add channel link to the name via the registration page." = "SimpleX 名称 #%@ 已注册但没有频道链接。通过注册页添加频道链接到名称。";
+"The SimpleX name #%@ is registered without channel link. Add channel link to the name via the registration page." = "Study Messenger 名称 #%@ 已注册但没有频道链接。通过注册页添加频道链接到名称。";
 
 /* No comment provided by engineer. */
-"The SimpleX name %@ is registered, but it has no valid link." = "SimpleX 名称 %@ 已注册但没有有效链接。";
+"The SimpleX name %@ is registered, but it has no valid link." = "Study Messenger 名称 %@ 已注册但没有有效链接。";
 
 /* No comment provided by engineer. */
-"The SimpleX name %@ is registered, but not added to profile. If you registered it, please add it to your address or channel profile." = "SimpleX 名称 %@ 已注册但未添加到资料中。如果是你注册的，请将其添加到你的地址或频道资料。";
+"The SimpleX name %@ is registered, but not added to profile. If you registered it, please add it to your address or channel profile." = "Study Messenger 名称 %@ 已注册但未添加到资料中。如果是你注册的，请将其添加到你的地址或频道资料。";
 
 /* alert message */
 "The store could not be reached." = "无法连接到商店。";
@@ -6667,7 +6667,7 @@ server test failure */
 "The store did not confirm this purchase." = "商店未确认此购买。";
 
 /* No comment provided by engineer. */
-"The text you pasted is not a SimpleX link." = "您粘贴的文本不是 SimpleX 链接。";
+"The text you pasted is not a SimpleX link." = "您粘贴的文本不是 Study Messenger 链接。";
 
 /* No comment provided by engineer. */
 "The uploaded database archive will be permanently removed from the servers." = "已上传的数据库归档将会从服务器中永久移除。";
@@ -6679,7 +6679,7 @@ server test failure */
 "Then we moved online, and every platform asked for a piece of you - your name, your number, your friends. We accepted that the price of talking to others is letting someone know who we talk to. Every generation, people and tech, had it this way - telephone, email, messengers, social media. It seemed the only way possible." = "然后我们转向线上，每个平台都要求你提供一些信息--你的姓名、电话号码、好友列表。我们接受了这样一个事实：与人交流的代价就是让别人知道我们在和谁交流。每一代人，每一代科技，都遵循着这样的模式--电话、电子邮件、即时通讯、社交媒体。这似乎是唯一可行的方式。";
 
 /* No comment provided by engineer. */
-"There is another way. A network with no phone numbers. No usernames. No accounts. No user identities of any kind. A network that connects people and carries encrypted messages without knowing who is connected." = "还有另一种方法。一个没有电话号码、没有用户名、没有账户、没有任何用户身份的网络。一个连接人们并传输加密信息的网络，而无需知道谁连接了。";
+"There is another way. A network with no phone numbers. No usernames. No accounts. No user identities of any kind. A network that connects people and carries encrypted messages without knowing who is connected." = "This app uses the open SimpleX network and its encryption, unchanged. You can talk to people who use the SimpleX Chat app too.";
 
 /* No comment provided by engineer. */
 "These conditions will also apply for: **%@**." = "这些条件将同样适用于： **%@**。";
@@ -6785,7 +6785,7 @@ alert subtitle */
 "This setting applies to messages in your current chat profile **%@**." = "此设置适用于您当前聊天资料 **%@** 中的消息。";
 
 /* No comment provided by engineer. */
-"This SimpleX name is not registered. Please check the name." = "SimpleX 名称未注册。请检查该名称。";
+"This SimpleX name is not registered. Please check the name." = "Study Messenger 名称未注册。请检查该名称。";
 
 /* No comment provided by engineer. */
 "Time to disappear is set only for new contacts." = "只为新联系人设置了消失时间。";
@@ -6815,13 +6815,13 @@ alert subtitle */
 "To protect timezone, image/voice files use UTC." = "为了保护时区，图像/语音文件使用 UTC。";
 
 /* No comment provided by engineer. */
-"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "为保护您的信息，请打开 SimpleX 锁定。\n在启用此功能之前，系统将提示您完成身份验证。";
+"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "为保护您的信息，请打开 Study Messenger 锁定。\n在启用此功能之前，系统将提示您完成身份验证。";
 
 /* No comment provided by engineer. */
 "To protect your IP address, private routing uses your SMP servers to deliver messages." = "为了保护您的 IP 地址，私有路由使用您的 SMP 服务器来传递邮件。";
 
 /* No comment provided by engineer. */
-"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "为了保护隐私，SimpleX使用针对消息队列的标识符，而不是所有其他平台使用的用户ID，每个联系人都有独立的标识符。";
+"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "为了保护隐私，Study Messenger使用针对消息队列的标识符，而不是所有其他平台使用的用户ID，每个联系人都有独立的标识符。";
 
 /* No comment provided by engineer. */
 "To prove to a contact or a server that you have a badge, the app generates a new proof that reveals only the badge type and the expiry date, rounded to a week." = "为了向联系人或服务器证明你拥有徽章，应用会生成一个新的证明，该证明只透露徽章类型和精确到周的到期日期。";
@@ -7197,7 +7197,7 @@ alert title */
 "Verify security code" = "验证安全码";
 
 /* No comment provided by engineer. */
-"Verify SimpleX names" = "验证 SimpleX 名称";
+"Verify SimpleX names" = "验证 Study Messenger 名称";
 
 /* relay hostname */
 "via %@" = "通过 %@";
@@ -7365,7 +7365,7 @@ alert title */
 "When you share an incognito profile with somebody, this profile will be used for the groups they invite you to." = "当您与某人共享隐身聊天资料时，该资料将用于他们邀请您加入的群组。";
 
 /* No comment provided by engineer. */
-"Why SimpleX is built." = "为何打造 SimpleX。";
+"Why SimpleX is built." = "How your privacy works";
 
 /* No comment provided by engineer. */
 "WiFi" = "WiFi";
@@ -7518,7 +7518,7 @@ alert title */
 "You can hide or mute a user profile - swipe it to the right." = "您可以隐藏或静音用户个人资料——只需向右滑动。";
 
 /* No comment provided by engineer. */
-"You can make it visible to your SimpleX contacts via Settings." = "你可以通过设置让它对你的 SimpleX 联系人可见。";
+"You can make it visible to your SimpleX contacts via Settings." = "你可以通过设置让它对你的 Study Messenger 联系人可见。";
 
 /* notification body */
 "You can now chat with %@" = "您现在可以给 %@ 发送消息";
@@ -7548,10 +7548,10 @@ alert title */
 "You can still view conversation with %@ in the list of chats." = "您仍然可以在聊天列表中查看与 %@的对话。";
 
 /* alert message */
-"You can support SimpleX later in Settings." = "你可以之后在设置中支持 SimpleX。";
+"You can support SimpleX later in Settings." = "你可以之后在设置中支持 Study Messenger。";
 
 /* No comment provided by engineer. */
-"You can turn on SimpleX Lock via Settings." = "您可以通过设置开启 SimpleX 锁定。";
+"You can turn on SimpleX Lock via Settings." = "您可以通过设置开启 Study Messenger 锁定。";
 
 /* No comment provided by engineer. */
 "You can use markdown to format messages:" = "您可以使用 markdown 来编排消息格式：";
@@ -7824,10 +7824,10 @@ alert title */
 "Your settings" = "您的设置";
 
 /* No comment provided by engineer. */
-"Your SimpleX address" = "您的 SimpleX 地址";
+"Your SimpleX address" = "您的 Study Messenger 地址";
 
 /* No comment provided by engineer. */
-"Your SimpleX name" = "你的 SimpleX 名称";
+"Your SimpleX name" = "你的 Study Messenger 名称";
 
 /* alert title */
 "Your subscription ended" = "你的订阅已结束";

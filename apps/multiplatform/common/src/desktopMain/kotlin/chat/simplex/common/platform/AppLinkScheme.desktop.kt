@@ -1,5 +1,7 @@
 package chat.simplex.common.platform
 
+import chat.simplex.common.BuildConfigCommon // STUDY
+
 import chat.simplex.common.views.chatlist.appLinkScheme
 import chat.simplex.common.views.chatlist.connectionLinkScheme
 import com.sun.jna.NativeLibrary
@@ -22,10 +24,10 @@ import kotlin.concurrent.thread
 internal const val APP_LINK_MIME_TYPE = "x-scheme-handler/$appLinkScheme"
 internal const val CONNECTION_LINK_MIME_TYPE = "x-scheme-handler/$connectionLinkScheme"
 private const val WINDOWS_CLASSES_KEY = "Software\\Classes"
-private const val WINDOWS_PROG_ID_PREFIX = "SimpleX."
-private const val WINDOWS_CAPABILITIES_KEY = "Software\\chat.simplex.app\\Capabilities"
+private const val WINDOWS_PROG_ID_PREFIX = "${BuildConfigCommon.APP_ID}." // STUDY
+private const val WINDOWS_CAPABILITIES_KEY = "Software\\${BuildConfigCommon.APP_ID}\\Capabilities"
 private const val WINDOWS_REGISTERED_APPLICATIONS_KEY = "Software\\RegisteredApplications"
-private const val APP_DESCRIPTION = "Private and secure open-source messenger - no user IDs (not even random numbers)"
+private const val APP_DESCRIPTION = "End-to-end encrypted chats for study groups. Based on SimpleX Chat."
 private const val WINDOWS_FIRST_ICON_INDEX = 0
 // values from shlwapi.h and shlobj_core.h
 private const val ASSOCF_IS_PROTOCOL = 0x1000
@@ -36,11 +38,11 @@ private const val SHCNE_ASSOCCHANGED = 0x08000000
 private const val SHCNF_IDLIST = 0
 // the Win32 name of a key's default value
 private const val REGISTRY_DEFAULT_VALUE = ""
-internal const val APPIMAGE_ENTRY_NAME = "chat.simplex.app-links.desktop"
+internal const val APPIMAGE_ENTRY_NAME = "${BuildConfigCommon.APP_ID}-links.desktop"
 private const val APPLICATIONS_DIR = "applications"
 // the XDG Base Directory default when XDG_DATA_DIRS is unset
 private const val DEFAULT_XDG_DATA_DIRS = "/usr/local/share:/usr/share"
-private const val APP_DISPLAY_NAME = "SimpleX Chat"
+private const val APP_DISPLAY_NAME = BuildConfigCommon.APP_NAME
 private const val XDG_MIME = "xdg-mime"
 // jpackage names the deb's desktop entry <package>-<app>.desktop
 private const val DEB_ENTRY_NAME = "simplex-simplex.desktop"

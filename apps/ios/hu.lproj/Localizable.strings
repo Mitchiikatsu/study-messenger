@@ -53,10 +53,10 @@
 "**e2e encrypted** video call" = "**végpontok között titkosított** videóhívás";
 
 /* No comment provided by engineer. */
-"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**Privátabb**: 20 percenként ellenőrzi az új üzeneteket. Az eszköztoken meg lesz osztva a SimpleX Chat kiszolgálóval, de az nem, hogy hány partnere vagy üzenete van.";
+"**More private**: check new messages every 20 minutes. Only device token is shared with our push server. It doesn't see how many contacts you have, or any message metadata." = "**Privátabb**: 20 percenként ellenőrzi az új üzeneteket. Az eszköztoken meg lesz osztva a Study Messenger kiszolgálóval, de az nem, hogy hány partnere vagy üzenete van.";
 
 /* No comment provided by engineer. */
-"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**A legprivátabb**: Az alkalmazás nem használja a SimpleX Chat push-kiszolgálóját. Az alkalmazás a háttérben ellenőrzi az üzeneteket, amikor a rendszer ezt lehetővé teszi, attól függően, hogy Ön milyen gyakran használja az alkalmazást.";
+"**Most private**: do not use SimpleX Chat push server. The app will check messages in background, when the system allows it, depending on how often you use the app." = "**A legprivátabb**: Az alkalmazás nem használja a Study Messenger push-kiszolgálóját. Az alkalmazás a háttérben ellenőrzi az üzeneteket, amikor a rendszer ezt lehetővé teszi, attól függően, hogy Ön milyen gyakran használja az alkalmazást.";
 
 /* No comment provided by engineer. */
 "**Please note**: using the same database on two devices will break the decryption of messages from your connections, as a security protection." = "**Megjegyzés**: ha két eszközön is ugyanazt az adatbázist használja, akkor biztonsági védelemként megszakítja a partnereitől érkező üzenetek visszafejtését.";
@@ -65,7 +65,7 @@
 "**Please note**: you will NOT be able to recover or change passphrase if you lose it." = "**Megjegyzés**: NEM fogja tudni helyreállítani vagy módosítani a jelmondatot abban az esetben, ha elveszíti.";
 
 /* No comment provided by engineer. */
-"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**Megjegyzés**: az eszköztoken és az értesítések el lesznek küldve a SimpleX Chat értesítési kiszolgálóra, kivéve az üzenet tartalma, mérete vagy az, hogy kitől származik.";
+"**Recommended**: device token and end-to-end encrypted notifications are sent to SimpleX Chat push server, but it does not see the message content, size or who it is from." = "**Megjegyzés**: az eszköztoken és az értesítések el lesznek küldve a Study Messenger értesítési kiszolgálóra, kivéve az üzenet tartalma, mérete vagy az, hogy kitől származik.";
 
 /* No comment provided by engineer. */
 "**Scan / Paste link**: to connect via a link you received." = "**Hivatkozás beolvasása / beillesztése**: egy kapott hivatkozáson keresztüli kapcsolódáshoz.";
@@ -349,7 +349,7 @@ channel relay bar */
 "`a + b`" = "a + b";
 
 /* email text */
-"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>Üdvözlöm!</p>\n<p><a href=\"%@\">Csatlakozzon hozzám a SimpleX Chaten keresztül</a></p>";
+"<p>Hi!</p>\n<p><a href=\"%@\">Connect to me via SimpleX Chat</a></p>" = "<p>Üdvözlöm!</p>\n<p><a href=\"%@\">Csatlakozzon hozzám a Study Messengeren keresztül</a></p>";
 
 /* No comment provided by engineer. */
 "~strike~" = "\\~áthúzott~";
@@ -442,7 +442,7 @@ time interval */
 "About operators" = "Az üzemeltetőkről";
 
 /* No comment provided by engineer. */
-"About SimpleX Chat" = "A SimpleX Chat névjegye";
+"About SimpleX Chat" = "A Study Messenger névjegye";
 
 /* No comment provided by engineer. */
 "above, then choose:" = "gombra fent, majd válassza ki:";
@@ -521,7 +521,7 @@ swipe action */
 "Add" = "Hozzáadás";
 
 /* No comment provided by engineer. */
-"Add address to your profile, so that your SimpleX contacts can share it with other people. Profile update will be sent to your SimpleX contacts." = "Cím hozzáadása a profilhoz, hogy a SimpleX partnerei megoszthassák másokkal. A profilfrissítés el lesz küldve a SimpleX partnerei számára.";
+"Add address to your profile, so that your SimpleX contacts can share it with other people. Profile update will be sent to your SimpleX contacts." = "Cím hozzáadása a profilhoz, hogy a Study Messenger partnerei megoszthassák másokkal. A profilfrissítés el lesz küldve a Study Messenger partnerei számára.";
 
 /* No comment provided by engineer. */
 "Add badge" = "Kitűző hozzáadása";
@@ -761,7 +761,7 @@ swipe action */
 "Allow to send files and media." = "A fájlok és a médiatartalmak küldése engedélyezve van.";
 
 /* No comment provided by engineer. */
-"Allow to send SimpleX links." = "A SimpleX-hivatkozások küldése engedélyezve van.";
+"Allow to send SimpleX links." = "A Study Messenger-hivatkozások küldése engedélyezve van.";
 
 /* No comment provided by engineer. */
 "Allow to send voice messages." = "A hangüzenetek küldése engedélyezve van.";
@@ -1004,7 +1004,7 @@ swipe action */
 "Balance start" = "Egyenleg kezdete";
 
 /* No comment provided by engineer. */
-"Be free\nin your network" = "Váljon szabaddá\na saját hálózatában";
+"Be free\nin your network" = "Study together,\nprivately";
 
 /* No comment provided by engineer. */
 "Be free in your network." = "Váljon szabaddá a saját hálózatában.";
@@ -1330,7 +1330,7 @@ alert subtitle */
 "Channel profile was changed. If you save it, the updated profile will be sent to channel subscribers." = "Csatornaprofil módosítva. Ha menti, akkor a frissített profil el lesz küldve a csatorna feliratkozóinak.";
 
 /* No comment provided by engineer. */
-"Channel SimpleX name" = "Csatorna SimpleX-neve";
+"Channel SimpleX name" = "Csatorna Study Messenger-neve";
 
 /* alert title */
 "Channel temporarily unavailable" = "A csatorna ideiglenesen nem érhető el";
@@ -1626,7 +1626,7 @@ server test step */
 "Connect to desktop" = "Társítás számítógéppel";
 
 /* No comment provided by engineer. */
-"connect to SimpleX Chat developers." = "kapcsolódás a SimpleX Chat fejlesztőkhöz.";
+"connect to SimpleX Chat developers." = "kapcsolódás a Study Messenger fejlesztőkhöz.";
 
 /* No comment provided by engineer. */
 "Connect to your friends faster." = "Kapcsolódjon gyorsabban a partnereihez.";
@@ -1635,7 +1635,7 @@ server test step */
 "Connect to yourself?\nThis is your own one-time link!" = "Kapcsolódik saját magához?\nEz a saját egyszer használható meghívója!";
 
 /* new chat sheet title */
-"Connect to yourself?\nThis is your own SimpleX address!" = "Kapcsolódik saját magához?\nEz a saját SimpleX-címe!";
+"Connect to yourself?\nThis is your own SimpleX address!" = "Kapcsolódik saját magához?\nEz a saját Study Messenger-címe!";
 
 /* new chat sheet title */
 "Connect via contact address" = "Kapcsolódás a kapcsolattartási címen keresztül";
@@ -1815,7 +1815,7 @@ server test step */
 "contact should accept…" = "a partnernek el kell fogadnia…";
 
 /* No comment provided by engineer. */
-"Contact SimpleX team" = "Lépjen kapcsolatba a SimpleX csapatával";
+"Contact SimpleX team" = "Lépjen kapcsolatba a Study Messenger csapatával";
 
 /* No comment provided by engineer. */
 "Contact will be deleted - this cannot be undone!" = "A partner törölve lesz – ez a művelet nem vonható vissza!";
@@ -1908,7 +1908,7 @@ server test step */
 "Create queue" = "Várólista létrehozása";
 
 /* No comment provided by engineer. */
-"Create SimpleX address" = "SimpleX-cím létrehozása";
+"Create SimpleX address" = "Study Messenger-cím létrehozása";
 
 /* No comment provided by engineer. */
 "Create web preview." = "Előnézet készítése a weboldalakhoz.";
@@ -2307,10 +2307,10 @@ alert button */
 "Device" = "Eszköz";
 
 /* No comment provided by engineer. */
-"Device authentication is disabled. Turning off SimpleX Lock." = "Az eszközön nincs beállítva a képernyőzár. A SimpleX-zár ki van kapcsolva.";
+"Device authentication is disabled. Turning off SimpleX Lock." = "Az eszközön nincs beállítva a képernyőzár. A Study Messenger-zár ki van kapcsolva.";
 
 /* No comment provided by engineer. */
-"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "Az eszközön nincs beállítva a képernyőzár. A SimpleX-zár az „Adatvédelem és biztonság” menüben kapcsolható be, miután beállította a képernyőzárat az eszközén.";
+"Device authentication is not enabled. You can turn on SimpleX Lock via Settings, once you enable device authentication." = "Az eszközön nincs beállítva a képernyőzár. A Study Messenger-zár az „Adatvédelem és biztonság” menüben kapcsolható be, miután beállította a képernyőzárat az eszközén.";
 
 /* No comment provided by engineer. */
 "different migration in the app/database: %@ / %@" = "különböző átköltöztetés az alkalmazásban/adatbázisban: %@ / %@";
@@ -2349,7 +2349,7 @@ alert button */
 "Disable for all" = "Letiltás";
 
 /* authentication reason */
-"Disable SimpleX Lock" = "SimpleX-zár kikapcsolása";
+"Disable SimpleX Lock" = "Study Messenger-zár kikapcsolása";
 
 /* No comment provided by engineer. */
 "disabled" = "letiltva";
@@ -2557,7 +2557,7 @@ chat item action */
 "Enable self-destruct passcode" = "Önmegsemmisítő jelkód engedélyezése";
 
 /* authentication reason */
-"Enable SimpleX Lock" = "SimpleX-zár bekapcsolása";
+"Enable SimpleX Lock" = "Study Messenger-zár bekapcsolása";
 
 /* No comment provided by engineer. */
 "Enable TCP keep-alive" = "TCP életben tartása";
@@ -3343,7 +3343,7 @@ servers warning */
 "Get notified when mentioned." = "Kapjon értesítést, ha megemlítik.";
 
 /* No comment provided by engineer. */
-"Get SimpleX name" = "SimpleX-név beállítása";
+"Get SimpleX name" = "Study Messenger-név beállítása";
 
 /* No comment provided by engineer. */
 "Get started" = "Vágjunk bele";
@@ -3496,7 +3496,7 @@ servers warning */
 "How long?" = "Mennyi ideig?";
 
 /* No comment provided by engineer. */
-"How SimpleX works" = "Hogyan működik a SimpleX";
+"How SimpleX works" = "Hogyan működik a Study Messenger";
 
 /* No comment provided by engineer. */
 "How to" = "Útmutató";
@@ -3646,7 +3646,7 @@ servers warning */
 "Initial role" = "Kezdeti szerepkör";
 
 /* No comment provided by engineer. */
-"Install SimpleX Chat for terminal" = "SimpleX Chat telepítése a terminálhoz";
+"Install SimpleX Chat for terminal" = "Study Messenger telepítése a terminálhoz";
 
 /* No comment provided by engineer. */
 "Instant" = "Azonnali";
@@ -3724,7 +3724,7 @@ servers warning */
 "Invest $1000+ and get a free legend badge." = "Fektessen be legalább 1000 dollárt, és szerezzen egy ingyenes legendás kitűzőt.";
 
 /* No comment provided by engineer. */
-"Invest in SimpleX Chat!" = "Fektessen be a SimpleX Chatbe!";
+"Invest in SimpleX Chat!" = "Fektessen be a Study Messengerbe!";
 
 /* badge type */
 "Investor" = "Befektető";
@@ -3931,7 +3931,7 @@ servers warning */
 "Less traffic on mobile networks." = "Kevesebb adatforgalom a mobilhálózatokon.";
 
 /* No comment provided by engineer. */
-"Let people connect to you via name registered with your SimpleX address." = "Tegye lehetővé mások számára a kapcsolódást a saját SimpleX-címével regisztrált néven keresztül.";
+"Let people connect to you via name registered with your SimpleX address." = "Tegye lehetővé mások számára a kapcsolódást a saját Study Messenger-címével regisztrált néven keresztül.";
 
 /* No comment provided by engineer. */
 "Let people join via name registered with this channel link." = "Tegye lehetővé mások számára a csatlakozást az ezzel a csatornahivatkozással regisztrált néven keresztül.";
@@ -3940,7 +3940,7 @@ servers warning */
 "Let someone connect to you" = "Legyen elérhető mások számára";
 
 /* email subject */
-"Let's talk in SimpleX Chat" = "Beszélgessünk a SimpleX Chatben";
+"Let's talk in SimpleX Chat" = "Let's talk privately";
 
 /* No comment provided by engineer. */
 "Light" = "Világos";
@@ -4108,7 +4108,7 @@ servers warning */
 "Members can send files and media." = "A tagok küldhetnek fájlokat és médiatartalmakat.";
 
 /* No comment provided by engineer. */
-"Members can send SimpleX links." = "A tagok küldhetnek SimpleX-hivatkozásokat.";
+"Members can send SimpleX links." = "A tagok küldhetnek Study Messenger-hivatkozásokat.";
 
 /* No comment provided by engineer. */
 "Members can send voice messages." = "A tagok küldhetnek hangüzeneteket.";
@@ -4462,7 +4462,7 @@ servers warning */
 "No" = "Nem";
 
 /* No comment provided by engineer. */
-"No account. No phone. No email. No ID.\nThe most secure encryption." = "Nincs fiók. Nincs telefonszám. Nincs e-mail-cím. Nincs személyazonosító.\nA legbiztonságosabb titkosítás.";
+"No account. No phone. No email. No ID.\nThe most secure encryption." = "No account, phone number or email.\nEnd-to-end encrypted.";
 
 /* No comment provided by engineer. */
 "No active relays" = "Nincsenek aktív átjátszók";
@@ -4606,7 +4606,7 @@ servers warning */
 "Non-profit governance" = "Nonprofit irányítás";
 
 /* No comment provided by engineer. */
-"None of your servers are set to resolve SimpleX names. Configure servers, or use a connection link." = "Egyik saját kiszolgálója sincs beállítva a SimpleX-nevek feloldásához. Állítsa be a kiszolgálókat, vagy használjon egy kapcsolattartási hivatkozást.";
+"None of your servers are set to resolve SimpleX names. Configure servers, or use a connection link." = "Egyik saját kiszolgálója sincs beállítva a Study Messenger-nevek feloldásához. Állítsa be a kiszolgálókat, vagy használjon egy kapcsolattartási hivatkozást.";
 
 /* No comment provided by engineer. */
 "Not a better lock on someone else's door. Not a nicer landlord that respects your privacy, but still keeps the record of all visitors. You are not a guest. You are home. No king can enter it - you are sovereign." = "Nem egy jobb zár mások ajtaján. Nem egy kedvesebb házmester, aki tiszteletben tartja az Ön magánéletét, de mégis nyilvántartást vezet minden látogatójáról. Ön itt nem csak egy vendég. Ön itt otthon van. Nincs az a hatalom, amely beléphetne ide - Ön itt szuverén.";
@@ -4879,10 +4879,10 @@ alert button */
 "Other file errors:\n%@" = "Egyéb fájlhiba:\n%@";
 
 /* No comment provided by engineer. */
-"Own a part of SimpleX Chat" = "Legyen az Öné a SimpleX egy része";
+"Own a part of SimpleX Chat" = "Legyen az Öné a Study Messenger egy része";
 
 /* No comment provided by engineer. */
-"Own a part of SimpleX Chat! 🚀" = "Legyen az Öné a SimpleX egy része! 🚀";
+"Own a part of SimpleX Chat! 🚀" = "Legyen az Öné a Study Messenger egy része! 🚀";
 
 /* member role */
 "owner" = "tulajdonos";
@@ -5089,7 +5089,7 @@ alert button */
 "Privacy: for owners and subscribers." = "Adatvédelem: tulajdonosok és feliratkozók számára.";
 
 /* No comment provided by engineer. */
-"Private and secure messaging." = "Privát és biztonságos üzenetváltás.";
+"Private and secure messaging." = "Messages, flashcards and focus timers for your group.";
 
 /* No comment provided by engineer. */
 "Private filenames" = "Privát fájlnevek";
@@ -5135,7 +5135,7 @@ alert button */
 
 /* alert message
 alert title */
-"Profile update will be sent to your SimpleX contacts." = "A profilfrissítés el lesz küldve a SimpleX partnerei számára.";
+"Profile update will be sent to your SimpleX contacts." = "A profilfrissítés el lesz küldve a Study Messenger partnerei számára.";
 
 /* No comment provided by engineer. */
 "Prohibit audio/video calls." = "A hívások kezdeményezése le van tiltva.";
@@ -5168,7 +5168,7 @@ alert title */
 "Prohibit sending files and media." = "A fájlok és a médiatartalmak küldése le van tiltva.";
 
 /* No comment provided by engineer. */
-"Prohibit sending SimpleX links." = "A SimpleX-hivatkozások küldése le van tiltva.";
+"Prohibit sending SimpleX links." = "A Study Messenger-hivatkozások küldése le van tiltva.";
 
 /* No comment provided by engineer. */
 "Prohibit sending voice messages." = "A hangüzenetek küldése le van tiltva.";
@@ -5772,7 +5772,7 @@ chat item action */
 "Save servers?" = "Menti a kiszolgálókat?";
 
 /* alert title */
-"Save SimpleX name?" = "Menti a SimpleX-nevet?";
+"Save SimpleX name?" = "Menti a Study Messenger-nevet?";
 
 /* alert title */
 "Save webpage settings?" = "Menti a weboldal beállításait?";
@@ -5844,7 +5844,7 @@ chat item action */
 "Search links" = "Hivatkozások keresése";
 
 /* No comment provided by engineer. */
-"Search or paste SimpleX link" = "Keressen vagy adjon meg egy SimpleX-hivatkozást";
+"Search or paste SimpleX link" = "Keressen vagy adjon meg egy Study Messenger-hivatkozást";
 
 /* No comment provided by engineer. */
 "Search videos" = "Videók keresése";
@@ -5961,7 +5961,7 @@ chat item action */
 "Send request without message" = "Kérés küldése üzenet nélkül";
 
 /* No comment provided by engineer. */
-"Send the link via any messenger - it's secure. Ask to paste into SimpleX." = "Küldje el a hivatkozást bármilyen üzenetváltó alkalmazáson keresztül – ez egy biztonságos módszer – és kérje meg a partnerét, hogy illessze be a SimpleX alkalmazásba.";
+"Send the link via any messenger - it's secure. Ask to paste into SimpleX." = "Send the link via any messenger - it's secure. Ask them to paste it into the app.";
 
 /* No comment provided by engineer. */
 "Send them from gallery or custom keyboards." = "Küldje el őket a galériából vagy az egyéni billentyűzetekről.";
@@ -6181,7 +6181,7 @@ chat item action */
 "Share address publicly" = "Cím nyilvános megosztása";
 
 /* alert title */
-"Share address with SimpleX contacts?" = "Megosztja a címet a SimpleX partnereivel?";
+"Share address with SimpleX contacts?" = "Megosztja a címet a Study Messenger partnereivel?";
 
 /* No comment provided by engineer. */
 "Share channel" = "Csatorna megosztása";
@@ -6205,7 +6205,7 @@ chat item action */
 "Share relay address" = "Átjátszó címének megosztása";
 
 /* No comment provided by engineer. */
-"Share SimpleX address on social media." = "SimpleX-cím megosztása a közösségi médiában.";
+"Share SimpleX address on social media." = "Study Messenger-cím megosztása a közösségi médiában.";
 
 /* No comment provided by engineer. */
 "Share this 1-time invite link" = "Ennek az egyszer használható meghívónak a megosztása";
@@ -6217,7 +6217,7 @@ chat item action */
 "Share via chat" = "Megosztás egy csevegésen keresztül";
 
 /* No comment provided by engineer. */
-"Share with SimpleX contacts" = "Megosztás a SimpleX partnerekkel";
+"Share with SimpleX contacts" = "Megosztás a Study Messenger partnerekkel";
 
 /* No comment provided by engineer. */
 "Share your address" = "Saját cím megosztása";
@@ -6229,7 +6229,7 @@ chat item action */
 "Short link" = "Rövid hivatkozás";
 
 /* No comment provided by engineer. */
-"Short SimpleX address" = "Rövid SimpleX-cím";
+"Short SimpleX address" = "Rövid Study Messenger-cím";
 
 /* No comment provided by engineer. */
 "Show → on messages sent via private routing." = "Egy „→” jel megjelenítése a privát útválasztáson keresztül küldött üzeneteknél.";
@@ -6287,25 +6287,25 @@ copied message info */
 "Signing proves you authored this message and can't be denied later." = "Az aláírás igazolja, hogy Ön írta ezt az üzenetet, és azt később már nem lehet letagadni.";
 
 /* No comment provided by engineer. */
-"SimpleX" = "SimpleX";
+"SimpleX" = "Study Messenger";
 
 /* No comment provided by engineer. */
-"SimpleX address" = "SimpleX-cím";
+"SimpleX address" = "Study Messenger-cím";
 
 /* No comment provided by engineer. */
-"SimpleX Address" = "SimpleX-cím";
+"SimpleX Address" = "Study Messenger-cím";
 
 /* No comment provided by engineer. */
-"SimpleX address and 1-time links are safe to share via any messenger." = "A SimpleX-cím és az egyszer használható meghívó biztonságosan megosztható bármilyen üzenetváltó alkalmazáson keresztül.";
+"SimpleX address and 1-time links are safe to share via any messenger." = "A Study Messenger-cím és az egyszer használható meghívó biztonságosan megosztható bármilyen üzenetváltó alkalmazáson keresztül.";
 
 /* No comment provided by engineer. */
-"SimpleX address or 1-time link?" = "SimpleX-cím vagy egyszer használható meghívó?";
+"SimpleX address or 1-time link?" = "Study Messenger-cím vagy egyszer használható meghívó?";
 
 /* alert title */
-"SimpleX address settings" = "SimpleX-címbeállítások";
+"SimpleX address settings" = "Study Messenger-címbeállítások";
 
 /* simplex link type */
-"SimpleX channel link" = "SimpleX-csatornahivatkozás";
+"SimpleX channel link" = "Study Messenger-csatornahivatkozás";
 
 /* No comment provided by engineer. */
 "SimpleX Chat and Flux made an agreement to include Flux-operated servers into the app." = "A SimpleX Chat és a Flux megállapodást kötött arról, hogy a Flux által üzemeltetett kiszolgálókat beépítik az alkalmazásba.";
@@ -6314,58 +6314,58 @@ copied message info */
 "SimpleX Chat security was audited by Trail of Bits." = "A SimpleX Chat biztonsága a Trail of Bits által lett auditálva.";
 
 /* simplex link type */
-"SimpleX contact address" = "SimpleX kapcsolattartási cím";
+"SimpleX contact address" = "Study Messenger kapcsolattartási cím";
 
 /* notification */
-"SimpleX encrypted message or connection event" = "SimpleX titkosított üzenet vagy kapcsolati esemény";
+"SimpleX encrypted message or connection event" = "Study Messenger titkosított üzenet vagy kapcsolati esemény";
 
 /* simplex link type */
-"SimpleX group link" = "SimpleX-csoporthivatkozás";
+"SimpleX group link" = "Study Messenger-csoporthivatkozás";
 
 /* chat feature */
-"SimpleX links" = "SimpleX-hivatkozások";
+"SimpleX links" = "Study Messenger-hivatkozások";
 
 /* No comment provided by engineer. */
-"SimpleX links are prohibited." = "A SimpleX-hivatkozások küldése le van tiltva.";
+"SimpleX links are prohibited." = "A Study Messenger-hivatkozások küldése le van tiltva.";
 
 /* No comment provided by engineer. */
-"SimpleX links not allowed" = "A SimpleX-hivatkozások küldése le van tiltva";
+"SimpleX links not allowed" = "A Study Messenger-hivatkozások küldése le van tiltva";
 
 /* No comment provided by engineer. */
-"SimpleX Lock" = "SimpleX-zár";
+"SimpleX Lock" = "Study Messenger-zár";
 
 /* No comment provided by engineer. */
 "SimpleX Lock mode" = "Zárolási mód";
 
 /* No comment provided by engineer. */
-"SimpleX Lock not enabled!" = "A SimpleX-zár nincs bekapcsolva!";
+"SimpleX Lock not enabled!" = "A Study Messenger-zár nincs bekapcsolva!";
 
 /* No comment provided by engineer. */
-"SimpleX Lock turned on" = "SimpleX-zár bekapcsolva";
+"SimpleX Lock turned on" = "Study Messenger-zár bekapcsolva";
 
 /* No comment provided by engineer. */
-"SimpleX name" = "SimpleX-név";
+"SimpleX name" = "Study Messenger-név";
 
 /* No comment provided by engineer. */
-"SimpleX name error" = "Hibás SimpleX-név";
+"SimpleX name error" = "Hibás Study Messenger-név";
 
 /* alert title */
-"SimpleX name not verified" = "Nincs ellenőrizve a SimpleX-név";
+"SimpleX name not verified" = "Nincs ellenőrizve a Study Messenger-név";
 
 /* simplex link type */
-"SimpleX one-time invitation" = "Egyszer használható SimpleX meghívó";
+"SimpleX one-time invitation" = "Egyszer használható Study Messenger meghívó";
 
 /* No comment provided by engineer. */
 "SimpleX protocols reviewed by Trail of Bits." = "A SimpleX protokollokat a Trail of Bits auditálta.";
 
 /* No comment provided by engineer. */
-"SimpleX public names" = "Nyilvános SimpleX-nevek";
+"SimpleX public names" = "Nyilvános Study Messenger-nevek";
 
 /* No comment provided by engineer. */
-"SimpleX public names (BETA)" = "Nyilvános SimpleX-nevek (béta)";
+"SimpleX public names (BETA)" = "Nyilvános Study Messenger-nevek (béta)";
 
 /* simplex link type */
-"SimpleX relay address" = "SimpleX-átjátszó címe";
+"SimpleX relay address" = "Study Messenger-átjátszó címe";
 
 /* No comment provided by engineer. */
 "Simplified incognito mode" = "Egyszerűsített inkognitómód";
@@ -6477,7 +6477,7 @@ report reason */
 "Stop sharing address?" = "Megállítja a címmegosztást?";
 
 /* authentication reason */
-"Stop SimpleX" = "SimpleX megállítása";
+"Stop SimpleX" = "Study Messenger megállítása";
 
 /* No comment provided by engineer. */
 "Stopping chat" = "Csevegés megállítása folyamatban";
@@ -6543,7 +6543,7 @@ report reason */
 "Subscribers can send files and media." = "A feliratkozók küldhetnek fájlokat és médiatartalmakat.";
 
 /* No comment provided by engineer. */
-"Subscribers can send SimpleX links." = "A feliratkozók küldhetnek SimpleX-hivatkozásokat.";
+"Subscribers can send SimpleX links." = "A feliratkozók küldhetnek Study Messenger-hivatkozásokat.";
 
 /* No comment provided by engineer. */
 "Subscribers can send voice messages." = "A feliratkozók küldhetnek hangüzeneteket.";
@@ -6695,7 +6695,7 @@ server test failure */
 "Tests failed!" = "Sikertelen tesztek!";
 
 /* No comment provided by engineer. */
-"Thank you for installing SimpleX Chat!" = "Köszönjük, hogy telepítette a SimpleX Chatet!";
+"Thank you for installing SimpleX Chat!" = "Köszönjük, hogy telepítette a Study Messengeret!";
 
 /* No comment provided by engineer. */
 "Thanks to the users – [contribute via Weblate](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)!" = "Köszönet a felhasználóknak [a Weblate-en való közreműködésért](https://github.com/simplex-chat/simplex-chat/tree/stable#help-translating-simplex-chat)!";
@@ -6764,7 +6764,7 @@ server test failure */
 "The code you scanned is not a badge code." = "A beolvasott kód nem egy kitűző kódja.";
 
 /* No comment provided by engineer. */
-"The code you scanned is not a SimpleX link QR code." = "A beolvasott QR-kód nem egy SimpleX-hivatkozás.";
+"The code you scanned is not a SimpleX link QR code." = "A beolvasott QR-kód nem egy Study Messenger-hivatkozás.";
 
 /* conn error description */
 "The connection reached the limit of undelivered messages" = "A kapcsolat elérte a kézbesítetlen üzenetek korlátját";
@@ -6785,7 +6785,7 @@ server test failure */
 "The encryption is working and the new encryption agreement is not required. It may result in connection errors!" = "A titkosítás működik, és új titkosítási egyezményre nincs szükség. Ez kapcsolati hibákat eredményezhet!";
 
 /* No comment provided by engineer. */
-"The first network where you own\nyour contacts and groups." = "Az első hálózat, ahol Ön birtokolja\na saját kapcsolatait és csoportjait.";
+"The first network where you own\nyour contacts and groups." = "End-to-end encrypted. No phone number, no email, no account.";
 
 /* No comment provided by engineer. */
 "The hash of the previous message is different." = "Az előző üzenet kivonata különbözik.";
@@ -6842,16 +6842,16 @@ server test failure */
 "The service did not respond. Please try again." = "A szolgáltatás nem válaszolt. Próbálja meg újra.";
 
 /* alert message */
-"The SimpleX name @%@ is registered without SimpleX address. Add your SimpleX address to the name via the registration page." = "A(z) @%@ SimpleX-név SimpleX-cím nélkül lett regisztrálva. A regisztrációs oldalon adja hozzá a névhez a saját SimpleX-címét.";
+"The SimpleX name @%@ is registered without SimpleX address. Add your SimpleX address to the name via the registration page." = "A(z) @%@ Study Messenger-név Study Messenger-cím nélkül lett regisztrálva. A regisztrációs oldalon adja hozzá a névhez a saját Study Messenger-címét.";
 
 /* alert message */
-"The SimpleX name #%@ is registered without channel link. Add channel link to the name via the registration page." = "A(z) #%@ SimpleX-név csatornahivatkozás nélkül lett regisztrálva. A regisztrációs oldalon adjon hozzá a névhez egy csatornahivatkozást.";
+"The SimpleX name #%@ is registered without channel link. Add channel link to the name via the registration page." = "A(z) #%@ Study Messenger-név csatornahivatkozás nélkül lett regisztrálva. A regisztrációs oldalon adjon hozzá a névhez egy csatornahivatkozást.";
 
 /* No comment provided by engineer. */
-"The SimpleX name %@ is registered, but it has no valid link." = "A(z) %@ SimpleX-név regisztrálva van, de nem rendelkezik érvényes hivatkozással.";
+"The SimpleX name %@ is registered, but it has no valid link." = "A(z) %@ Study Messenger-név regisztrálva van, de nem rendelkezik érvényes hivatkozással.";
 
 /* No comment provided by engineer. */
-"The SimpleX name %@ is registered, but not added to profile. If you registered it, please add it to your address or channel profile." = "A(z) %@ SimpleX-név regisztrálva van, de nincs hozzáadva a profilhoz. Ha Ön regisztrálta, adja hozzá a címéhez vagy a csatornaprofiljához.";
+"The SimpleX name %@ is registered, but not added to profile. If you registered it, please add it to your address or channel profile." = "A(z) %@ Study Messenger-név regisztrálva van, de nincs hozzáadva a profilhoz. Ha Ön regisztrálta, adja hozzá a címéhez vagy a csatornaprofiljához.";
 
 /* alert message */
 "The store could not be reached." = "Az áruház nem volt elérhető.";
@@ -6863,7 +6863,7 @@ server test failure */
 "The store did not confirm this purchase." = "Az áruház nem erősítette meg ezt a vásárlást.";
 
 /* No comment provided by engineer. */
-"The text you pasted is not a SimpleX link." = "A beillesztett szöveg nem egy SimpleX-hivatkozás.";
+"The text you pasted is not a SimpleX link." = "A beillesztett szöveg nem egy Study Messenger-hivatkozás.";
 
 /* No comment provided by engineer. */
 "The uploaded database archive will be permanently removed from the servers." = "A feltöltött adatbázis-archívum véglegesen el lesz távolítva a kiszolgálókról.";
@@ -6875,7 +6875,7 @@ server test failure */
 "Then we moved online, and every platform asked for a piece of you - your name, your number, your friends. We accepted that the price of talking to others is letting someone know who we talk to. Every generation, people and tech, had it this way - telephone, email, messengers, social media. It seemed the only way possible." = "Aztán felléptünk az internetre, és minden platform kért belőlünk egy darabot - nevet, telefonszámot, baráti kapcsolatokat. Elfogadtuk, hogy a kommunikáció ára az, hogy mások megtudják, hogy kivel beszélünk. Minden generáció, az emberek és a technológia is eddig így működött - telefon, e-mail, üzenetküldő programok, közösségi média. Úgy tűnt, ez az egyetlen lehetséges mód.";
 
 /* No comment provided by engineer. */
-"There is another way. A network with no phone numbers. No usernames. No accounts. No user identities of any kind. A network that connects people and carries encrypted messages without knowing who is connected." = "De van egy másik lehetőség is. Egy hálózat, amelyben nincsenek telefonszámok. Nincsenek felhasználónevek. Nincsenek fiókok. Nincsenek semmiféle felhasználói azonosítók. Egy hálózat, amely összeköti az embereket és titkosított üzeneteket továbbít, anélkül, hogy tudná, ki csatlakozik hozzá.";
+"There is another way. A network with no phone numbers. No usernames. No accounts. No user identities of any kind. A network that connects people and carries encrypted messages without knowing who is connected." = "This app uses the open SimpleX network and its encryption, unchanged. You can talk to people who use the SimpleX Chat app too.";
 
 /* No comment provided by engineer. */
 "These conditions will also apply for: **%@**." = "Ezek a feltételek lesznek elfogadva a következő számára is: **%@**.";
@@ -6984,7 +6984,7 @@ alert subtitle */
 "This setting applies to messages in your current chat profile **%@**." = "Ez a beállítás csak az Ön jelenlegi **%@** nevű csevegési profiljában lévő üzenetekre vonatkozik.";
 
 /* No comment provided by engineer. */
-"This SimpleX name is not registered. Please check the name." = "Ez a SimpleX-név nincs regisztrálva. Ellenőrizze a nevet.";
+"This SimpleX name is not registered. Please check the name." = "Ez a Study Messenger-név nincs regisztrálva. Ellenőrizze a nevet.";
 
 /* No comment provided by engineer. */
 "Time to disappear is set only for new contacts." = "Az üzeneteltűnési idő csak az új partnerekre vonatkozik.";
@@ -7014,13 +7014,13 @@ alert subtitle */
 "To protect timezone, image/voice files use UTC." = "Az időzóna védelmének érdekében a kép-/hangfájlok UTC-t használnak.";
 
 /* No comment provided by engineer. */
-"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "A biztonsága érdekében kapcsolja be a SimpleX-zár funkciót.\nA funkció bekapcsolása előtt a rendszer felszólítja a képernyőzár beállítására az eszközén.";
+"To protect your information, turn on SimpleX Lock.\nYou will be prompted to complete authentication before this feature is enabled." = "A biztonsága érdekében kapcsolja be a Study Messenger-zár funkciót.\nA funkció bekapcsolása előtt a rendszer felszólítja a képernyőzár beállítására az eszközén.";
 
 /* No comment provided by engineer. */
 "To protect your IP address, private routing uses your SMP servers to deliver messages." = "Az IP-cím védelmének érdekében a privát útválasztás az SMP-kiszolgálókat használja az üzenetek kézbesítéséhez.";
 
 /* No comment provided by engineer. */
-"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "Adatainak védelme érdekében a SimpleX külön azonosítókat használ minden egyes kapcsolatához.";
+"To protect your privacy, SimpleX uses separate IDs for each of your contacts." = "Adatainak védelme érdekében a Study Messenger külön azonosítókat használ minden egyes kapcsolatához.";
 
 /* No comment provided by engineer. */
 "To prove to a contact or a server that you have a badge, the app generates a new proof that reveals only the badge type and the expiry date, rounded to a week." = "Ahhoz, hogy egy partnernek vagy egy kiszolgálónak bizonyítsa, hogy van kitűzője, az alkalmazás egy új bizonyítékot hoz létre, amely csak a kitűző típusát és a hétre kerekített lejárati dátumot fedi fel.";
@@ -7402,7 +7402,7 @@ alert title */
 "Verify security code" = "Biztonsági kód ellenőrzése";
 
 /* No comment provided by engineer. */
-"Verify SimpleX names" = "SimpleX-nevek ellenőrzése";
+"Verify SimpleX names" = "Study Messenger-nevek ellenőrzése";
 
 /* relay hostname */
 "via %@" = "a következőn keresztül: %@";
@@ -7570,7 +7570,7 @@ alert title */
 "When you share an incognito profile with somebody, this profile will be used for the groups they invite you to." = "Ha egy inkognitóprofilt oszt meg valamelyik partnerével, a rendszer ezt az inkognitóprofilt fogja használni azokban a csoportokban, ahová az adott partnere meghívja Önt.";
 
 /* No comment provided by engineer. */
-"Why SimpleX is built." = "Miért jött létre a SimpleX.";
+"Why SimpleX is built." = "How your privacy works";
 
 /* No comment provided by engineer. */
 "WiFi" = "Wi-Fi";
@@ -7747,7 +7747,7 @@ alert title */
 "You can share a link or a QR code - anybody will be able to join the group. You won't lose members of the group if you later delete it." = "Megoszthat egy hivatkozást vagy QR-kódot – így bárki csatlakozhat a csoporthoz. Ha a csoporthivatkozást később törli, akkor nem fogja elveszíteni a csoport meglévő tagjait.";
 
 /* No comment provided by engineer. */
-"You can share this address with your contacts to let them connect with **%@**." = "Megoszthatja ezt a SimpleX-címet a partnereivel, hogy kapcsolatba léphessenek vele: **%@**.";
+"You can share this address with your contacts to let them connect with **%@**." = "Megoszthatja ezt a Study Messenger-címet a partnereivel, hogy kapcsolatba léphessenek vele: **%@**.";
 
 /* No comment provided by engineer. */
 "You can start chat via app Settings / Database or by restarting the app" = "A csevegés elindítható az alkalmazás „Beállítások / Adatbázis” menüjében vagy az alkalmazás újraindításával";
@@ -7759,7 +7759,7 @@ alert title */
 "You can support SimpleX later in Settings." = "Később támogathatja a SimpleXet a beállításokban.";
 
 /* No comment provided by engineer. */
-"You can turn on SimpleX Lock via Settings." = "A SimpleX-zár az „Adatvédelem és biztonság” menüben kapcsolható be.";
+"You can turn on SimpleX Lock via Settings." = "A Study Messenger-zár az „Adatvédelem és biztonság” menüben kapcsolható be.";
 
 /* No comment provided by engineer. */
 "You can use markdown to format messages:" = "Üzenetek formázása a szövegbe szúrt speciális karakterekkel:";
@@ -8032,10 +8032,10 @@ alert title */
 "Your settings" = "Beállítások";
 
 /* No comment provided by engineer. */
-"Your SimpleX address" = "Profil SimpleX-címe";
+"Your SimpleX address" = "Profil Study Messenger-címe";
 
 /* No comment provided by engineer. */
-"Your SimpleX name" = "Saját SimpleX-név";
+"Your SimpleX name" = "Saját Study Messenger-név";
 
 /* alert title */
 "Your subscription ended" = "Lejárt az előfizetése";

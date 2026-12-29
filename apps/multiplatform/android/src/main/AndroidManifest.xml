@@ -83,7 +83,8 @@
 
         <data android:scheme="simplexchat" />
       </intent-filter>
-      <intent-filter android:autoVerify="true">
+      <!-- STUDY: these sites belong to SimpleX, so Android cannot verify this app for them -->
+      <intent-filter android:autoVerify="false">
         <action android:name="android.intent.action.VIEW" />
 
         <category android:name="android.intent.category.DEFAULT" />
@@ -233,6 +234,16 @@
         android:exported="false">
       <intent-filter>
         <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+
+    <!-- STUDY: reminders for deadlines, made on this device -->
+    <receiver
+        android:name="chat.simplex.common.study.StudyReminderReceiver"
+        android:enabled="true"
+        android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
       </intent-filter>
     </receiver>
 

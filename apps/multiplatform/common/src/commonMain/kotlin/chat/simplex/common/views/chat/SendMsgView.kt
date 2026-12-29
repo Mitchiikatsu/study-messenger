@@ -483,7 +483,7 @@ private fun SendMsgButton(
     Icon(
       icon,
       stringResource(MR.strings.icon_descr_send_message),
-      tint = Color.White,
+      tint = MaterialTheme.colors.onPrimary, // STUDY
       modifier = Modifier
         .size(sizeDp.value.dp)
         .padding(4.dp)

@@ -1,9 +1,9 @@
 /* Bundle display name */
-"CFBundleDisplayName" = "SimpleX NSE";
+"CFBundleDisplayName" = "Study Messenger NSE";
 
 /* Bundle name */
-"CFBundleName" = "SimpleX NSE";
+"CFBundleName" = "Study Messenger NSE";
 
 /* Copyright (human-readable) */
-"NSHumanReadableCopyright" = "ลิขสิทธิ์ © 2022 SimpleX Chat สงวนลิขสิทธิ์";
+"NSHumanReadableCopyright" = "ลิขสิทธิ์ © 2022 Study Messenger สงวนลิขสิทธิ์";
 
