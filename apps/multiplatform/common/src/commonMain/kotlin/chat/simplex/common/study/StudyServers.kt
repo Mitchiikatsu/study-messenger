@@ -36,3 +36,9 @@ fun withStudyServers(all: List<UserOperatorServers>, smp: List<String>, xftp: Li
   return all.filter { it.operator != null }.map { it.copy(smpServers = ours(it.smpServers, smp).filter { s -> s.server !in smp || s.serverId != null }, xftpServers = ours(it.xftpServers, xftp).filter { s -> s.server !in xftp || s.serverId != null }) } +
       own.copy(smpServers = ours(own.smpServers, smp), xftpServers = ours(own.xftpServers, xftp))
 }
+
+/** The core puts SimpleX's own support contact in every new profile. They do not support this app, so it is hidden until someone connects to it. */
+fun withoutPresetContact(chats: List<Chat>): List<Chat> = chats.filterNot {
+  val info = it.chatInfo
+  info is ChatInfo.Direct && info.contact.activeConn == null && info.contact.profile.displayName == "Ask SimpleX Team"
+}

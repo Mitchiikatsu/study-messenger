@@ -46,3 +46,10 @@ func withStudyServers(_ all: [UserOperatorServers], _ smp: [String], _ xftp: [St
         return g
     }
 }
+
+/// The core puts SimpleX's own support contact in every new profile. They do not support this app, so it is hidden until someone connects to it.
+func withoutPresetContact(_ chats: [ChatData]) -> [ChatData] {
+    chats.filter {
+        if case let .direct(contact) = $0.chatInfo { contact.activeConn != nil || contact.profile.displayName != "Ask SimpleX Team" } else { true }
+    }
+}

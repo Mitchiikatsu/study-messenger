@@ -439,7 +439,7 @@ func apiGetChatsAsync() async throws -> [ChatData] {
 }
 
 private func apiChatsResponse(_ r: ChatResponse0) throws -> [ChatData] {
-    if case let .apiChats(_, chats) = r { return chats }
+    if case let .apiChats(_, chats) = r { return withoutPresetContact(chats) } // STUDY
     throw r.unexpected
 }
 
