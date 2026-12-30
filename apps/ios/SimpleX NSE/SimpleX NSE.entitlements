@@ -4,11 +4,11 @@
 <dict>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.app.studymessenger.placeholder</string>
+		<string>group.app.studymessenger.chat</string>
 	</array>
 	<key>keychain-access-groups</key>
 	<array>
-		<string>$(AppIdentifierPrefix)app.studymessenger.placeholder</string>
+		<string>$(AppIdentifierPrefix)app.studymessenger.chat</string>
 	</array>
 </dict>
 </plist>

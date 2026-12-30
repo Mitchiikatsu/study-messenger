@@ -2301,7 +2301,7 @@
 				LLVM_LTO = YES_THIN;
 				MARKETING_VERSION = 7.1.10;
 				OTHER_LDFLAGS = "-Wl,-stack_size,0x1000000";
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat";
 				PRODUCT_NAME = SimpleX;
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -2352,7 +2352,7 @@
 				LLVM_LTO = YES;
 				MARKETING_VERSION = 7.1.10;
 				OTHER_LDFLAGS = "-Wl,-stack_size,0x1000000";
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat";
 				PRODUCT_NAME = SimpleX;
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -2372,7 +2372,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.Tests-iOS";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat.Tests-iOS";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -2392,7 +2392,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.Tests-iOS";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat.Tests-iOS";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -2411,7 +2411,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.snapshots";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat.snapshots";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -2429,7 +2429,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.snapshots";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat.snapshots";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -2465,7 +2465,7 @@
 				);
 				LLVM_LTO = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleX-NSE";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat.SimpleX-NSE";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
@@ -2502,7 +2502,7 @@
 				);
 				LLVM_LTO = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleX-NSE";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat.SimpleX-NSE";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
@@ -2550,7 +2550,7 @@
 				);
 				LLVM_LTO = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleXChat";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat.SimpleXChat";
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -2602,7 +2602,7 @@
 				);
 				LLVM_LTO = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleXChat";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat.SimpleXChat";
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -2644,7 +2644,7 @@
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleX-SE";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat.SimpleX-SE";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -2678,7 +2678,7 @@
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 7.1.10;
-				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.placeholder.SimpleX-SE";
+				PRODUCT_BUNDLE_IDENTIFIER = "app.studymessenger.chat.SimpleX-SE";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;

@@ -3,7 +3,7 @@
 A private study-group messenger based on SimpleX Chat. Fork point: upstream tag `v7.1.10`
 (`3d1abbbb916dc742f3fec82fe2901d813be73a40`). Work happens on branch `study-main`; the upstream remote is `upstream`.
 
-Working name: **Study Messenger** (placeholder). Android ID `app.studymessenger.placeholder` (placeholder).
+Name: **Study Messenger**. Android and iOS ID: `app.studymessenger.chat`. Both are final: changing the ID later makes it a different app.
 Both live in `study/brand.properties` and must be final before anyone installs a build.
 
 ## Architecture

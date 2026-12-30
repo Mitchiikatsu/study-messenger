@@ -87,7 +87,7 @@ public enum StationerySize {
 public enum StudyBrand {
     public static let name = "Study Messenger"
     public static let sourceURL = "https://github.com/Mitchiikatsu/study-messenger"
-    public static let bundleId = "app.studymessenger.placeholder"
+    public static let bundleId = "app.studymessenger.chat"
     /// From the build settings STUDY_SMP_SERVERS and STUDY_XFTP_SERVERS, because they contain a password.
     public static let smpServers = Bundle.main.object(forInfoDictionaryKey: "StudySMPServers") as? String ?? ""
     public static let xftpServers = Bundle.main.object(forInfoDictionaryKey: "StudyXFTPServers") as? String ?? ""
