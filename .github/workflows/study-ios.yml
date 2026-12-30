@@ -4,13 +4,19 @@ name: study-ios
 
 on:
   workflow_dispatch:
+    inputs:
+      mac:
+        description: Kind of Mac. If GitHub has none free, try the other
+        type: choice
+        options: [macos-26, macos-15]
+        default: macos-26
 
 permissions:
   contents: read
   actions: read
 
 concurrency:
-  group: study-ios-${{ github.ref }}
+  group: study-ios-${{ inputs.mac }}-${{ github.ref }}
   cancel-in-progress: true
 
 env:
@@ -19,11 +25,11 @@ env:
   CORE_PKG: pkg-ios-aarch64-swift-json.zip
   HOMEBREW_NO_AUTO_UPDATE: 1
   HOMEBREW_NO_INSTALL_CLEANUP: 1
-  DEVELOPER_DIR: /Applications/Xcode.app/Contents/Developer
+  DEVELOPER_DIR: ${{ inputs.mac == 'macos-15' && '/Applications/Xcode_26.3.app/Contents/Developer' || '/Applications/Xcode.app/Contents/Developer' }}
 
 jobs:
   core:
-    runs-on: macos-26
+    runs-on: ${{ inputs.mac }}
     timeout-minutes: 350
     outputs:
       name: ${{ steps.name.outputs.core }}
@@ -57,7 +63,7 @@ jobs:
 
   app:
     needs: core
-    runs-on: macos-26
+    runs-on: ${{ inputs.mac }}
     timeout-minutes: 90
     strategy:
       fail-fast: false
