@@ -5,7 +5,7 @@ name: study-ios
 on:
   push:
     branches: [study-main]
-    paths: [apps/ios/**, study/scripts/ci/ios.sh, .github/workflows/study-ios.yml]
+    paths: [apps/ios/**, study/scripts/ci/**, .github/workflows/study-ios.yml]
   workflow_dispatch:
     inputs:
       mac:
@@ -31,7 +31,30 @@ env:
   DEVELOPER_DIR: ${{ (inputs.mac || 'macos-15') == 'macos-15' && '/Applications/Xcode_26.3.app/Contents/Developer' || '/Applications/Xcode.app/Contents/Developer' }}
 
 jobs:
+  # Without the core, on an Intel Mac, which GitHub has free more often: compiles everything and runs the study tests.
+  check:
+    runs-on: macos-15-intel
+    timeout-minutes: 90
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+    strategy:
+      fail-fast: false
+      matrix:
+        what: [tests, compile]
+    steps:
+      - uses: actions/checkout@v6
+      - run: study/scripts/ci/stub-core.sh
+      - run: study/scripts/ci/ios.sh ${{ matrix.what }}
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: study-ios-check-${{ matrix.what }}
+          path: ${{ runner.temp }}/out
+          retention-days: 14
+          if-no-files-found: ignore
+
   core:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ${{ inputs.mac || 'macos-15' }}
     timeout-minutes: 350
     outputs:
