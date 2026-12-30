@@ -3,20 +3,23 @@
 name: study-ios
 
 on:
+  push:
+    branches: [study-main]
+    paths: [apps/ios/**, study/scripts/ci/ios.sh, .github/workflows/study-ios.yml]
   workflow_dispatch:
     inputs:
       mac:
         description: Kind of Mac. If GitHub has none free, try the other
         type: choice
         options: [macos-26, macos-15]
-        default: macos-26
+        default: macos-15
 
 permissions:
   contents: read
   actions: read
 
 concurrency:
-  group: study-ios-${{ inputs.mac }}-${{ github.ref }}
+  group: study-ios-${{ inputs.mac || 'macos-15' }}-${{ github.ref }}
   cancel-in-progress: true
 
 env:
@@ -25,11 +28,11 @@ env:
   CORE_PKG: pkg-ios-aarch64-swift-json.zip
   HOMEBREW_NO_AUTO_UPDATE: 1
   HOMEBREW_NO_INSTALL_CLEANUP: 1
-  DEVELOPER_DIR: ${{ inputs.mac == 'macos-15' && '/Applications/Xcode_26.3.app/Contents/Developer' || '/Applications/Xcode.app/Contents/Developer' }}
+  DEVELOPER_DIR: ${{ (inputs.mac || 'macos-15') == 'macos-15' && '/Applications/Xcode_26.3.app/Contents/Developer' || '/Applications/Xcode.app/Contents/Developer' }}
 
 jobs:
   core:
-    runs-on: ${{ inputs.mac }}
+    runs-on: ${{ inputs.mac || 'macos-15' }}
     timeout-minutes: 350
     outputs:
       name: ${{ steps.name.outputs.core }}
@@ -63,7 +66,7 @@ jobs:
 
   app:
     needs: core
-    runs-on: ${{ inputs.mac }}
+    runs-on: ${{ inputs.mac || 'macos-15' }}
     timeout-minutes: 90
     strategy:
       fail-fast: false
