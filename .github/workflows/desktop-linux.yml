@@ -252,7 +252,7 @@ jobs:
         working-directory: apps/multiplatform
         run: |
           ./gradlew --no-daemon --console=plain -Psimplex.assets.dir=../../assets -Pkotlin.daemon.jvmargs=-Xmx4g :desktop:createDistributable
-          app=release/main/app/simplex
+          app=release/main/app/study-messenger
           ls -la "$app/bin" "$app/lib/app/resources"
           du -sh "$app"
           LD_LIBRARY_PATH="$app/lib/app/resources" ldd "$app/lib/app/resources/libapp-lib.so"
@@ -260,7 +260,7 @@ jobs:
       # a tarball keeps the app's file modes, which an artifact drops
       - name: Pack app
         if: ${{ !cancelled() && steps.build.outcome == 'success' }}
-        run: tar -czf "$RUNNER_TEMP/desktop-app.tar.gz" -C apps/multiplatform/release/main/app simplex
+        run: tar -czf "$RUNNER_TEMP/desktop-app.tar.gz" -C apps/multiplatform/release/main/app study-messenger
 
       - name: Upload app
         if: ${{ !cancelled() && steps.build.outcome == 'success' }}
@@ -292,11 +292,13 @@ jobs:
         env:
           BACKEND: ${{ steps.backend.outcome }}
         run: |
-          if [ "$BACKEND" = success ]; then
-            export NAMES_SERVER=$(cat "$RUNNER_TEMP/backend/names-server")
-            cases=backend
-          fi
-          scripts/ci/desktop-linux/smoke-test.sh apps/multiplatform/release/main/app/simplex "$RUNNER_TEMP/smoke-test" ${cases:-}
+          # STUDY: only opens the app. The full smoke test would accept the operators' conditions on someone's behalf.
+          export UI_OUT="$RUNNER_TEMP/smoke-test"
+          ui=scripts/ci/desktop-linux/ui
+          "$ui" start apps/multiplatform/release/main/app/study-messenger
+          sleep 20
+          "$ui" shot first-screen
+          "$ui" stop
 
       - name: Stop test backend
         if: ${{ !cancelled() && steps.backend.outcome != 'skipped' }}

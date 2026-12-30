@@ -38,6 +38,7 @@ unset CLAUDE_CODE_OAUTH_TOKEN
 export DISPLAY=${UI_DISPLAY:-:99}
 state=${UI_STATE:-${RUNNER_TEMP:-/tmp}/ui}
 here=$(cd "$(dirname "$0")" && pwd)
+brand() { sed -n "s/^$1=//p" "$here/../../../study/brand.properties"; } # STUDY
 mkdir -p "$UI_OUT" "$state/ocr"
 
 log() {
@@ -65,7 +66,7 @@ stop_process() {
 }
 
 start() {
-  local app_dir settings=$state/config/simplex/settings.properties
+  local app_dir settings=$state/config/$(brand app.id)/settings.properties
   app_dir=$(cd "$1" && pwd)
   shift
   if running app; then
@@ -95,10 +96,10 @@ start() {
     XDG_CONFIG_HOME="$state/config" \
     JAVA_TOOL_OPTIONS="-Djava.io.tmpdir=$state/tmp -Dskiko.renderApi=SOFTWARE" \
     LD_LIBRARY_PATH="$app_dir/lib/app/resources" \
-    setsid "$app_dir/bin/simplex" < /dev/null >> "$UI_OUT/app.log" 2>&1 &
+    setsid "$app_dir/bin/study-messenger" < /dev/null >> "$UI_OUT/app.log" 2>&1 &
   echo $! > "$state/app.pid"
 
-  if ! timeout 120 xdotool search --sync --onlyvisible --name '^SimpleX$' > "$state/window"; then
+  if ! timeout 120 xdotool search --sync --onlyvisible --name "^$(brand app.name)$" > "$state/window"; then
     echo "error: no app window after 120 s"
     return 1
   fi

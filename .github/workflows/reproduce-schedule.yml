@@ -7,6 +7,7 @@ on:
 
 jobs:
   reproduce:
+    if: github.repository == 'simplex-chat/simplex-chat' # STUDY: not in this fork
     runs-on: ubuntu-latest
     steps:
       - name: Get latest release
